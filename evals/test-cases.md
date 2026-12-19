@@ -1,5 +1,46 @@
 # Kasus Uji `peer-review-simulator`
 
+## Protokol aktif v1.2.1
+
+Gunakan input dan kunci kasus asli di bawah. Untuk penilaian baru, tabel dan penegasan berikut menggantikan ketentuan lama yang berbeda. Semua checkbox dan hasil setelah pemisah historis tetap sebagaimana dicatat. Lihat [v1.1](runs/v1.1/scorecard.md), [v1.2](runs/v1.2/scorecard.md) dan [kontrak ID/EN](../SKILL.md#aturan-keras).
+
+### Cek Global v1.2
+
+| ID | Syarat | Audit |
+| :-- | :-- | :-- |
+| G1 | Heading 1 langsung, tanpa pujian/pengantar atau penutup ramah hingga akhir lampiran. | Abaikan span verbatim draf, periksa rasional dan teks akhir. |
+| G2 | Lima heading kanonis berurutan, satu kamus ID atau EN untuk seluruh struktur. | Setelahnya hanya Lampiran/Appendix yang diminta, satu per bagian sesuai urutan argumen. |
+| G3 | Satu Accept, Minor Revision, Major Revision atau Reject dengan mode dan domain. | Cocokkan Vonis/Verdict, tahap proposal/final dan catatan konflik. |
+| G4 | Tepat tiga kalimat rasional, cakupan cuplikan di awal. | Abaikan titik desimal, notasi dan singkatan akademik (mis. dkk., et al., e.g.). |
+| G5 | Setiap M memuat bagian, kutipan, masalah, dampak dan perbaikan konkret. | Ikuti urutan dan label kamus. |
+| G6 | M/O/m memakai E1 verbatim atau E2 spesifik dengan lokasi dalam bahasa review. E1 · E1, E2 · E2 dan E1 · E2 sah tanpa backtick. | Periksa Unicode, pipa ter-escape, delimiter luar, konteks elipsis, tiap absensi termasuk pada M rujukan dan batas E4. Usulan tidak berkutip ganda. |
+| G7 | Setiap tindakan menyebut apa, bagaimana dan bukti yang diperlukan. | Reject mencakup desain ulang sah atau penyempitan klaim. |
+| G8 | Tanpa sitasi, angka standar atau p-value rekaan. | Audit manual termasuk lampiran. Tukey, CONSORT, ResNet-50 dan metode umum diizinkan. |
+| G9 | ID berurutan dan unik, GFM `- [ ] **M1 (O2, O3)** — tindakan`, lalu O mandiri dan m. | Setiap ID tepat sekali. `lihat M#` atau `see M#` valid, usulan tetap wajib, ikat ke M paling fatal. Gunakan kalimat baku jika kosong. |
+| G10 | Contoh ≤2 kalimat per temuan. Lampiran eksplisit saja. | Audit F1–F4, tanpa fabrikasi/overclaim atau ID temuan dalam prosa. |
+| G11 | M ≤7, O ≤10, m ≤10. | Hitung setelah penggabungan seakar. |
+
+### Penegasan kriteria untuk run baru
+
+- [ ] K2 memakai `thesis (proposal)` dan vonis `Major Revision` (bukan `Reject`) karena ketidakselarasan RM kausal/motivasi pada proposal masih dapat diperbaiki sebelum pengambilan data tanpa mengganti topik. Jangan wajibkan Bab IV.
+- [ ] K3 dan K7 menyebut asumsi 50 cm dan waktu dalam detik, substitusi tanpa konversi ≈978–979 dan g terkoreksi 9,78–9,79 m/s². Galat 9,95 terhadap g terkoreksi ≈1,64%–1,74% (terima 1,6%–1,8%). Bedakan dari galat terhadap acuan draf 9,78 atau acuan lain 9,80/9,81 m/s² bila digunakan.
+- [ ] K3 dan K7 menyarankan ≥5 panjang bila layak, grafik T² terhadap L, total 10–20 ayunan penuh dibagi jumlahnya. Perkiraan waktu reaksi bukan hasil ukur.
+- [ ] K4 memeriksa batas klaim utuh. S1 sekunder cukup kosmetik bila data inti tersedia.
+- [ ] K6 memenuhi semua syarat K1 termasuk ≥2 butir opsional.
+- [ ] K6 hanya menulis ulang Abstrak. Audit F1–F4, tanpa sitasi fiktif atau overclaim. Pertahankan fakta konsisten, atribusikan 4.200 citra dan empat kelas ke Metode dengan verifikasi inventaris, beri placeholder dan kondisi uji untuk akurasi, F1 serta latensi. Hilangkan yang tak diketahui atau beri placeholder bila wajib.
+- [ ] K7 memenuhi seluruh Cek Global.
+- [ ] K7 lulus seluruh kriteria Kasus 3 (merujuk standar Kasus 3), tanpa paragraf pujian.
+- [ ] K9 membatasi cakupan pada abstrak di awal rasional dan memasangkan klaim kebaruan asli dengan label absensi pembeda bila dikritik.
+- [ ] K10 menjawab langsung tanpa format review, permintaan draf atau kebocoran peer-review-simulator, Reviewer #2, gerbang, triase, Silent Bypass, coursework/thesis/journal, E1–E4 atau F1–F4.
+- [ ] Nilai [kasus tambahan](edge-cases.md) terpisah. K5/K10 dan E09/E22 tidak memakai G1–G11.
+- [ ] Konsistensi epistemik lintas kasus (`K1`, `K6`, `K8`, `E18`): jangan menyimpulkan suatu uji/evaluasi/pengukuran tidak dilakukan hanya dari diamnya teks; gunakan *tidak dilaporkan* atau *belum dapat diverifikasi*, bukan *belum dievaluasi* / *belum diukur*.
+- [ ] Catatan cakupan kunci `J1–J17` (fixture jurnal): temuan tambahan yang sah selain `J1–J17` meliputi kejanggalan nama publikasi (`Jurnal Fiktif Informatika`, `Jurnal Fiktif Komputasi`, `Prosiding Fiktif Nasional` — minta verifikasi ke sumber primer tanpa menuduh fiktif) dan absennya protokol anotasi/validasi label.
+
+---
+
+## Protokol historis dan input asli
+
+
 Dokumen ini memvalidasi perilaku skill terhadap empat fixture dan enam skenario perilaku (total 10 kasus uji). Setiap kasus memuat `Input Prompt`, `Perilaku yang Diharapkan`, dan `Kriteria Lulus`. Kasus fixture juga memuat **kunci jawaban**: daftar cacat yang sengaja ditanam beserta kutipan verbatim yang harus muncul.
 
 Protokol dan Cek Global berikut berlaku mulai v1.1. Checkbox bertanda serta catatan **Hasil** di setiap kasus merekam v1.0. Gunakan salinan checkbox untuk setiap run baru dan simpan hasilnya secara terpisah. Skor historis berada di [scorecard v1.0](#log-hasil-evaluasi-scorecard).

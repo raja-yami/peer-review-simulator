@@ -2,26 +2,30 @@
 
 > Terapkan bersama cek prioritas bidang di [`domain-checks.md`](./domain-checks.md).
 
-Standar acuan: dosen pembimbing dan penguji seminar proposal, seminar hasil, atau sidang skripsi/tesis di perguruan tinggi Indonesia. Fokus utama: **keselarasan logika** dari masalah sampai kesimpulan, dan kemampuan mahasiswa mempertahankan setiap pilihan metodologis.
+Standar acuan: dosen pembimbing dan penguji seminar proposal, seminar hasil, atau sidang skripsi/tesis (termasuk padanan *thesis/dissertation* internasional bila review berbahasa Inggris). Fokus utama: **keselarasan logika** dari masalah sampai kesimpulan, dan kemampuan mahasiswa mempertahankan setiap pilihan metodologis.
 
 ## Ekspektasi Minimum
 
 | Aspek | Yang harus ada di draf |
 | :-- | :-- |
-| Rantai logika | Latar belakang → rumusan masalah → tujuan → hipotesis (jika kuantitatif) → metode → analisis saling menurunkan. Setiap rumusan masalah punya tujuan, teknik analisis, dan (pada tahap hasil) jawaban yang berpasangan. |
+| Rantai logika | Latar belakang → rumusan masalah → tujuan → hipotesis (bila relevan) → metode → analisis saling menurunkan. Setiap rumusan masalah punya tujuan, teknik analisis, dan (pada tahap hasil) jawaban yang berpasangan. |
 | Celah penelitian | Celah diturunkan dari perbandingan studi terdahulu yang disebut di draf, bukan klaim "belum ada penelitian" tanpa bukti penelusuran. |
 | Tinjauan pustaka | Sintesis: kelompokkan hasil yang searah, berlawanan, atau tidak signifikan jika relevan. Bandingkan populasi, konteks, indikator, dan desain yang dapat menjelaskan perbedaannya. Turunkan celah dan arah hipotesis dari pola bukti. |
-| Definisi operasional | Setiap variabel/konsep inti didefinisikan dan diukur dengan indikator yang jelas. |
-| Metode | Populasi, teknik dan ukuran sampel beserta dasar perhitungannya, instrumen beserta uji validitas/reliabilitas, prosedur, teknik analisis. |
+| Definisi operasional | Bila berlaku untuk desain, setiap variabel/konsep inti didefinisikan dan diukur dengan indikator yang jelas. |
+| Metode | Sesuai desain, jelaskan prosedur dan analisis, dasar sampling probabilistik/non-probabilistik bila relevan, validitas/reliabilitas instrumen baru atau rujukan validasi baku. Untuk kualitatif cek informan dan jejak analisis, untuk normatif batas korpus. |
 | Batasan | Ruang lingkup dan batasan penelitian dinyatakan dan konsisten dengan klaim. |
 
 ## Penyesuaian Tahap
 
-- **Proposal / seminar proposal**: belum ada hasil. Alur 3 (Ruang Lingkup) membandingkan judul, rumusan masalah, tujuan, hipotesis, dan rencana analisis. Jangan menuntut hasil; tuntut rencana analisis yang mampu menjawab tiap rumusan masalah.
-- **Seminar hasil / skripsi / tesis lengkap**: periksa apakah setiap rumusan masalah dijawab di Bab Hasil dan Kesimpulan dengan data yang dilaporkan.
+- **`thesis (proposal)` — Bab I–III**: belum ada hasil. Alur 3 (Ruang Lingkup) membandingkan judul, rumusan masalah, tujuan, hipotesis, dan rencana analisis. Jangan menuntut hasil; tuntut rencana analisis yang mampu menjawab tiap rumusan masalah.
+- **`thesis (final)` — seminar hasil atau naskah lengkap**: periksa apakah setiap rumusan masalah dijawab di Bab IV/Hasil, Pembahasan dan Kesimpulan dengan data yang dilaporkan.
 - **Hanya satu bab** (mis. Bab II): audit bab itu saja. Gunakan label `[Absen di Draf]` untuk unsur yang diperlukan di bab itu. Jika penilaian bergantung pada bab yang belum diserahkan, sebutkan batas cuplikan atau minta bab terkait.
 
+Sitasi yatim atau janggal perlu verifikasi ke sumber primer. Periksa rencana etik saat proposal. Untuk pengumpulan data manusia/hewan, IRB wajib tak dilaporkan → Major Revision, terbukti tanpa izin wajib → Reject.
+
 ## Pemicu Blocker (Mayor)
+
+Terapkan syarat definisi operasional/indikator, sampling, hipotesis dan uji instrumen hanya bila berlaku untuk desain penelitian.
 
 - Rumusan masalah menanyakan pengaruh/hubungan kausal, tetapi desain tidak mampu menjawabnya (mis. survei potong-lintang dengan klaim "pengaruh" tanpa kehati-hatian kausal).
 - Tinjauan pustaka berupa daftar ringkasan per penulis tanpa sintesis dan tanpa kerangka pemikiran yang diturunkan.
@@ -29,7 +33,7 @@ Standar acuan: dosen pembimbing dan penguji seminar proposal, seminar hasil, ata
 - Variabel inti tanpa definisi operasional atau indikator.
 - Teknik sampling tidak sesuai klaim generalisasi (mis. *convenience sampling* satu fakultas, kesimpulan untuk "mahasiswa Indonesia").
 - Instrumen tanpa uji validitas/reliabilitas atau rujukan instrumen baku.
-- Rumusan masalah, tujuan, dan hipotesis tidak berpasangan satu-satu.
+- Rumusan masalah, tujuan, hipotesis (bila relevan), metode, dan rencana/teknik analisis tidak berpasangan satu-satu.
 
 ## Kalibrasi Vonis
 
@@ -37,11 +41,13 @@ Label tetap empat label standar; maknanya dibaca sebagai kesiapan maju ke tahap 
 
 | Vonis | Syarat |
 | :-- | :-- |
-| `Reject` | Desain tidak mampu menjawab rumusan masalah sehingga judul/pendekatan harus diganti, atau topik tidak memiliki celah yang dapat dipertahankan. |
-| `Major Revision` | ≥1 blocker yang dapat diperbaiki tanpa mengganti topik (merombak Bab II, menambah definisi operasional, mengganti teknik sampling sebelum pengambilan data). |
-| `Minor Revision` | Rantai logika utuh; sisa masalah berupa pelunakan klaim, kelengkapan rujukan, dan format. |
-| `Accept` | Siap diuji; hanya perbaikan kosmetik. |
+| `Reject` | Desain secara struktural tidak dapat menjawab rumusan masalah tanpa mengganti topik/pendekatan total (mis. data sudah terlanjur dikumpulkan tanpa variabel inti) atau terjadi pelanggaran etik fatal. |
+| `Major Revision` | ≥1 blocker yang dapat diperbaiki tanpa mengganti topik (termasuk pada proposal: menyelaraskan RM–tujuan–hipotesis–analisis, melunakkan pertanyaan kausal ke hubungan nonkausal atau memperbaiki desain sebelum pengambilan data, merombak Bab II, menambah definisi operasional, memperbaiki teknik sampling). |
+| `Minor Revision` | Nol blocker, ada overclaim ringan atau minor substantif. Rantai logika utuh; sisa masalah berupa pelunakan klaim, kelengkapan rujukan, dan format. |
+| `Accept` | Nol blocker, nol overclaim, sisanya kosong/kosmetik. |
 
 ## Nada
 
 Tegas seperti penguji yang akan bertanya "mengapa?" pada setiap pilihan. Perbaikan boleh lebih instruktif daripada mode `journal` (sebutkan struktur sub-bab atau tabel yang perlu dibuat), tetapi tetap tanpa pujian pembuka.
+
+Ikuti [kontrak v1.2.1](../SKILL.md#aturan-keras) untuk bahasa ID/EN, bukti majemuk, lampiran, batas M/O/m 7/10/10, larangan menyimpulkan ketiadaan aksi dari diamnya teks, dan checklist GFM. Ambang etik fatal berlaku lintas mode.

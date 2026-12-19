@@ -6,26 +6,26 @@ Standar acuan: jurnal atau konferensi terindeks bereputasi (Q1/Q2). Reviewer mem
 
 ## Ekspektasi Minimum
 
-| Aspek | Yang harus ada di draf |
+| Aspek | Yang harus ada bila berlaku untuk desain |
 | :-- | :-- |
 | Kontribusi | Pernyataan eksplisit apa yang baru dibanding studi terdekat, dengan pembanding yang disebut. |
 | Reproduksibilitas | Sumber data, ukuran sampel per kelompok/split, prosedur, parameter, versi perangkat lunak, dan cara memperoleh kode/data (atau alasan tidak dibagikan). |
-| Pembanding | Minimal satu baseline atau kontrol yang relevan dan diukur dengan protokol yang sama. |
+| Pembanding | Bila komparatif/eksperimental, minimal satu baseline atau kontrol yang relevan dan diukur dengan protokol yang sama. |
 | Statistik | Ukuran ketidakpastian (SD, CI, atau galat baku), uji yang sesuai desain, dan ukuran efek; bukan hanya nilai rata-rata atau *p*-value. |
 | Keterbatasan | Bagian keterbatasan yang menyebut ancaman validitas nyata, bukan formalitas. |
 | Konsistensi | Angka, jumlah sampel, dan klaim identik di Abstrak, Metode, Hasil, Kesimpulan. |
-| Etika/izin | Untuk data manusia/hewan: persetujuan etik dan *informed consent*. |
+| Etika/izin | Izin etik manusia/hewan, privasi dan persetujuan partisipan atau pengecualian sesuai desain. |
 
 ## Pemicu Blocker (Mayor)
 
-- Kebocoran data atau kontaminasi antara data latih dan uji, atau pemilihan model memakai data uji.
-- Tidak ada baseline/kontrol sehingga klaim "lebih baik" atau "efektif" tidak dapat diuji.
+- Pada ML/pemodelan prediktif, kebocoran data atau kontaminasi antara data latih dan uji, atau pemilihan model memakai data uji.
+- Pada desain komparatif/eksperimental, tidak ada baseline/kontrol sehingga klaim "lebih baik" atau "efektif" tidak dapat diuji.
 - Selisih angka inti antarbagian (jumlah sampel, metrik utama, jumlah kelas/kelompok).
 - Klaim generalisasi (populasi, wilayah, kondisi nyata) yang tidak diuji oleh desain.
 - Desain tidak mampu menjawab pertanyaan penelitian (mis. klaim kausal dari data observasional potong-lintang tanpa strategi identifikasi).
 - Prosedur inti tidak dapat direproduksi dari teks.
 - Kontribusi tidak dibedakan dari pekerjaan terdahulu.
-- Data manusia tanpa pernyataan etik.
+- Persetujuan etik/IRB wajib tak dilaporkan → Major Revision, minta dokumentasi. Pengumpulan terbukti tanpa persetujuan wajib → Reject.
 
 Untuk abstrak saja, nilai apakah kontribusi, lingkup evaluasi, dan batas generalisasi diringkas secukupnya untuk mendukung klaim abstrak. Ikuti aturan bukti di [skill](../SKILL.md#aturan-keras) saat unsur penting absen di cuplikan atau memerlukan naskah lengkap.
 
@@ -35,11 +35,15 @@ Pada hasil yang mendukung kesimpulan dengan cakupan terbatas, perlakukan dokumen
 
 | Vonis | Syarat |
 | :-- | :-- |
-| `Reject` | Klaim utama hanya bisa diselamatkan dengan data baru atau desain ulang (mis. kebocoran data yang membatalkan metrik utama, sampel tidak mampu menjawab pertanyaan), **atau** kontribusi tidak dapat dibedakan dari pekerjaan terdahulu. |
-| `Major Revision` | ≥1 blocker yang dapat diperbaiki dengan analisis ulang, eksperimen tambahan berskala kecil, pembanding baru, atau penulisan ulang bagian. |
+| `Reject` | Klaim utama hanya bisa diselamatkan dengan data baru atau desain ulang total (mis. kebocoran data ketika data asli/split independen tidak tersedia atau terkontaminasi permanen, sampel tidak mampu menjawab pertanyaan), atau terbukti tanpa kebaruan atau terjadi pelanggaran etik fatal. |
+| `Major Revision` | ≥1 blocker yang dapat diperbaiki dari data yang sudah ada atau eksperimen tambahan berskala kecil (termasuk kebocoran data praproses/augmentasi bila data asli masih tersedia untuk split dan uji ulang), pembanding baru, atau penulisan ulang bagian. |
 | `Minor Revision` | Nol blocker; overclaim ringan yang cukup dilunakkan dan/atau masalah minor. |
 | `Accept` | Nol blocker, nol overclaim; minor hanya kosmetik. Jarang pada submisi pertama, tetapi sah jika draf memang memenuhi semua ekspektasi. |
+
+Baca pembatas seluruh kalimat. Salah rujuk gambar sekunder dengan data inti tersedia cukup kosmetik (Accept bila hanya itu), klarifikasi substantif berarti Minor Revision. Maksimal 10 O seakar setelah penggabungan. Untuk `lihat M1` / `see M1`, isi usulan dan ikat sekali ke M paling fatal dengan `- [ ] **M1 (O1)** — tindakan`.
 
 ## Nada
 
 Datar dan teknis. Kritik menyasar teks, bukan penulis. Tidak ada kata penghibur di depan atau di belakang kritik.
+
+Ikuti [kontrak v1.2.1](../SKILL.md#aturan-keras) untuk bahasa ID/EN, bukti majemuk, lampiran, batas M/O/m 7/10/10, larangan menyimpulkan ketiadaan aksi dari diamnya teks, dan checklist GFM. Ambang etik fatal berlaku lintas mode.

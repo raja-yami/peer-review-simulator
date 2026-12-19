@@ -1,20 +1,24 @@
 # Cek Sadar-Domain (Berlaku untuk Semua Mode)
 
-Pilih baris yang sesuai domain draf. Jika domain campuran, gabungkan.
+Gabungkan baris relevan sesuai desain. Di luar daftar gunakan empat alur umum di [SKILL.md](../SKILL.md).
 
 | Domain | Cek prioritas |
 | :-- | :-- |
-| Pembelajaran mesin / data | Pemisahan train/val/test sebelum augmentasi atau normalisasi; split per subjek/lokasi/waktu jika data berkelompok; baseline sederhana dan *state-of-the-art*; *seed*, jumlah run, varians antar-run; metrik yang sesuai ketidakseimbangan kelas; klaim "real-time"/"ringan" harus disertai perangkat, satuan waktu, dan ukuran model. |
-| Klinis / kesehatan | Persetujuan etik; kriteria inklusi/eksklusi; *blinding* dan randomisasi; *drop-out*; luaran primer ditetapkan sebelum analisis; pedoman pelaporan (CONSORT, STROBE, PRISMA) sesuai desain. |
-| Sosial kuantitatif / survei | Teknik sampling dan kerangka sampel; validitas dan reliabilitas instrumen (mis. Cronbach's α, CFA); bias respons; desain potong-lintang tidak mendukung klaim "pengaruh" kausal; uji asumsi regresi. |
-| Kualitatif | Kriteria pemilihan informan; saturasi; prosedur koding; triangulasi atau *member checking*; posisi peneliti. |
+| Pembelajaran mesin / data | Split data asli latih/validasi/uji per grup subjek/lokasi, waktu atau stratifikasi sebelum transformasi terpelajar dan augmentasi. Fit dan augmentasi hanya pada latih, early stopping pada validasi. Latih ulang baseline pada split dan protokol sama. Cek parameter, PR-AUC/F1 makro untuk kelas timpang, jumlah run dan varians antar-seed, ukuran model, perangkat serta satuan latensi. |
+| Klinis / biomedis | IRB/izin etik manusia atau hewan, consent atau pengecualian, privasi; kriteria inklusi/eksklusi; *blinding* dan randomisasi; *drop-out*; luaran primer ditetapkan sebelum analisis; pedoman pelaporan (CONSORT, STROBE, PRISMA) sesuai desain. |
+| Sosial kuantitatif / survei | Teknik sampling dan kerangka sampel; validitas dan reliabilitas instrumen (mis. α Cronbach, CFA); bias respons; desain potong-lintang tidak mendukung klaim "pengaruh" kausal; uji asumsi regresi. |
+| Kualitatif | Kriteria pemilihan informan; saturasi; prosedur koding; triangulasi atau *member checking*; refleksivitas dan jejak audit keputusan/kode. |
 | Teknik / fisika eksperimental | Satuan SI konsisten; ketidakpastian pengukuran dan perambatannya; kalibrasi alat; jumlah pengulangan; asumsi model (linearitas, sudut kecil, kondisi batas). |
 | Kimia / biologi laboratorium | Replikasi biologis vs teknis; kontrol positif/negatif; kurva kalibrasi dan LOD/LOQ; kondisi penyimpanan dan suhu. |
 | Komputasi / sistem | Spesifikasi perangkat keras; beban kerja uji; *warm-up* dan pengulangan pengukuran; perbandingan dengan sistem pembanding pada konfigurasi setara. |
+| Systematic review | Protokol, basis data, kueri, tanggal, seleksi ganda bila relevan, eksklusi, risiko bias, heterogenitas dan PRISMA sesuai desain. |
+| Hukum / humaniora | Posisi normatif, hierarki dan versi sumber primer, yurisdiksi, batas korpus, kontraargumen dan metode interpretasi. |
 
-## Bandul sederhana pada eksperimen relasi panjang–periode
+## Fisika eksperimental
 
-- Bila tujuan menilai relasi T–L dengan regresi, rekomendasikan sedikitnya lima panjang efektif berbeda jika rancangan dan modul memungkinkan. Ulangi pengukuran pada setiap panjang (mis. tiga ulangan jika layak). Satu nilai panjang hanya mendukung analisis pada kondisi tersebut.
-- Untuk stopwatch, catat waktu total 10–20 ayunan penuh pada tiap ulangan lalu bagi waktu total dengan jumlah ayunan. Ini mengurangi pengaruh waktu reaksi terhadap estimasi per periode. Pisahkan perkiraan pengaruh waktu reaksi dari ketidakpastian yang dihitung atau diukur.
-- Gunakan simpangan kecil, ukur panjang efektif dari titik tumpu ke pusat massa, dan catat cara pelepasan, satuan SI, serta resolusi alat. Laporkan data ulangan dan perambatan ketidakpastian. Plot T² (s²) terhadap L (m), laporkan kemiringan regresi dan ketidakpastiannya, lalu interpretasikan hasil menurut asumsi model. Bila menghitung g, tampilkan substitusi dalam SI dan bedakan ketidakpastian dari galat relatif terhadap acuan.
-- Jika modul menetapkan protokol lain atau pengukuran ulang tidak memungkinkan, jelaskan keterbatasan dan revisi cakupan tujuan serta kesimpulan. Untuk eksperimen dengan tujuan lain, nilai rancangan berdasarkan tujuan yang benar-benar diuji.
+- Untuk regresi hubungan kontinu, sarankan ≥5 nilai variabel bebas dan ulangan per nilai bila waktu/modul memungkinkan. Plot linearisasi teoretis dalam SI, regresi, kemiringan dan ketidakpastian. Satu titik tidak menguji hubungan.
+- Stopwatch manual: ukur total 10–20 siklus penuh per ulangan lalu bagi jumlah siklus. Pisahkan perkiraan waktu reaksi dari hasil ukur. Cek resolusi alat, sebaran, perambatan ketidakpastian dan galat terhadap acuan.
+- Bandul: simpangan kecil, pelepasan tanpa dorongan, panjang efektif dari tumpu ke pusat massa, plot T² (s²) terhadap L (m), substitusi g dalam SI.
+- Hormati batas modul (termasuk satu atau tiga panjang). Bila tak dapat mengulang, sesuaikan tujuan dan simpulan dengan data tersedia.
+
+Ikuti [kontrak v1.2.1](../SKILL.md#aturan-keras) untuk bahasa ID/EN, bukti majemuk, lampiran, batas M/O/m 7/10/10, larangan menyimpulkan ketiadaan aksi dari diamnya teks, dan checklist GFM. Ambang etik fatal berlaku lintas mode.
