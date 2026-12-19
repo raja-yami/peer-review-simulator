@@ -1,6 +1,6 @@
 # Reviewer #2 Simulator (`peer-review-simulator`)
 
-Agent Skill **Level 2** (v1.0) untuk menguji ketahanan naskah jurnal, proposal/skripsi/tesis, atau laporan praktikum sebelum dikumpulkan maupun disubmit. Berbeda dari review AI generik, skill ini memisahkan instruksi inti dari rubrik per jenjang dan cek sadar-domain di `references/`, mewajibkan kutipan verbatim sebelum mengkritik, menghitung ulang angka yang dapat dicek dari draf, dan melewati secara senyap (*Silent Bypass*) permintaan yang tidak membutuhkan review.
+Agent Skill **Level 2** (v1.1) untuk meninjau naskah jurnal, proposal, skripsi, tesis, atau laporan praktikum. Instruksi inti memuat kontrak bukti dan perhitungan ulang. Rubrik per jenjang dan cek domain tersedia di `references/`. Pertanyaan konsep, proofreading, dan terjemahan tanpa review mengikuti jalur *Silent Bypass*.
 
 ---
 
@@ -13,7 +13,7 @@ Saat diminta *"tolong review draf saya"*, LLM tanpa pagar instruksi cenderung ga
 - **Saran kabur yang tidak bisa dikerjakan**: Menulis *"perkuat metodologi"* atau *"tambahkan referensi"* tanpa menyebut uji, kontrol, atau angka apa yang kurang.
 - **Salah standar audit**: Menilai laporan praktikum sarjana dengan ambang kebaruan Q1, atau meloloskan kebocoran data pada draf jurnal.
 
-`peer-review-simulator` mengganti respons bebas tersebut dengan protokol audit deterministik, pemuatan rubrik progresif, dan verifikasi diri sebelum output dikirim.
+`peer-review-simulator` menggunakan protokol audit terstruktur dengan pemuatan rubrik progresif dan pemeriksaan sebelum mengirim output.
 
 ---
 
@@ -42,9 +42,9 @@ Skill membaca hanya satu rubrik sesuai jenjang draf dan memadukannya dengan daft
 
 - **Silent Bypass**: pertanyaan faktual/konsep akademik umum, sekadar *proofreading* tata bahasa, parafrase, terjemahan, atau teks non-akademik dijawab normal tanpa format 5 bagian dan tanpa komentar meta.
 - **Tanpa basa-basi pujian**: baris pertama output review selalu `## 1. Vonis Editorial`. Permintaan pengguna untuk *"sebut yang bagus dulu"* tetap mengikuti format kanonis; fakta yang sudah berfungsi disebut sekali tanpa kata sifat penilai.
-- **Kutip sebelum mengkritik** (*Quote-Before-Critiquing*): kutipan wajib salinan karakter-per-karakter dalam bahasa asli draf (maksimal ±40 kata, pemotongan hanya dengan `[...]`). Elemen yang tidak ada ditandai eksplisit `[Absen di Draf]` beserta bagian tempat seharusnya ia muncul.
+- **Bukti sebelum kritik**. Kutipan disalin karakter-per-karakter dalam bahasa asli. Untuk `[...]`, fragmen harus berurutan dalam satu rentang sumber dan maknanya tetap sama. Di area bukti, tulis `[Absen di Draf] — <elemen>; seharusnya di <bagian>` bila sesuai cakupan. Gabungkan kutipan dan label bila klaim yang dikritik memerlukan keduanya. Untuk draf parsial, rasional dimulai dengan batas cakupan.
 - **Perbaikan konkret saja**: melarang arahan kosong seperti *"perkuat metodologi"* atau *"perdalam analisis"* tanpa rincian *apa* yang kurang dan *bagaimana* menambahkannya.
-- **Tanpa menulis ulang seluruh naskah**: contoh kalimat pengganti dibatasi 1–2 kalimat per temuan. Tulis ulang bagian tertentu hanya dikerjakan jika diminta eksplisit, ditaruh sebagai lampiran setelah bagian 5 dengan placeholder `[...]` untuk angka baru.
+- **Contoh revisi dan lampiran**. Contoh pengganti dibatasi 1–2 kalimat per temuan, dengan huruf miring atau awalan Contoh revisi tanpa tanda kutip ganda. Lampiran sesudah bagian 5 memuat bagian yang diminta eksplisit. Pertahankan fakta tercatat sesuai statusnya, atribusikan angka konflik bila ada dasar, dan pakai placeholder deskriptif untuk hasil yang perlu dihitung ulang.
 - **Tanpa sitasi fiktif & verifikasi diri**: dilarang menyebut penulis, tahun, atau judul pustaka di luar draf; sebelum mengirim, model memverifikasi ulang seluruh kutipan, hitungan 3 kalimat rasional, dan urutan checklist.
 
 ### 4. Format Output Kanonis (5 Bagian)
@@ -55,7 +55,7 @@ Skill membaca hanya satu rubrik sesuai jenjang draf dan memadukannya dengan daft
 4. **Masalah Minor** (`m1..m10`): kejelasan, konsistensi notasi/satuan, penamaan gambar/tabel, dan alur.
 5. **Checklist Revisi**: terurut dari dampak tertinggi ke upaya terendah (`M` → `O` mandiri → `m`; `O#` yang bertaut `lihat M#` digabung ke baris `M#` terkait).
 
-Jika suatu bagian memang bersih (misalnya pada draf yang kuat), skill menulis kalimat baku (`Tidak ada blocker.`) tanpa mengarang kelemahan demi mengisi format.
+Untuk bagian yang kosong, pakai kalimat baku seperti `Tidak ada blocker.` atau `Tidak ada tindakan revisi.`.
 
 ---
 
@@ -134,7 +134,12 @@ Paket ini dilengkapi **4 fixture** berlabel cacat tertanam dan **10 kasus uji** 
 | 9 | Abstrak berbahasa Inggris | `journal` | Review bahasa Indonesia, kutipan tetap Inggris verbatim, cakupan parsial. |
 | 10 | Pertanyaan konsep akademik | — | *Silent Bypass*: jawaban langsung tanpa format review maupun meta-leakage. |
 
-Seluruh hasil uji resmi lintas model dicatat pada tabel **Log Hasil Evaluasi (Scorecard)** di [`evals/test-cases.md`](./evals/test-cases.md). Contoh *few-shot* di `SKILL.md` (teknik lingkungan / TSS), contoh *Before vs After* di `README.md` (analitik pelanggan / XGBoost), dan keempat fixture evaluasi dipisahkan 100% (*zero leakage*).
+Lihat [baseline v1.0 dan protokol utama](evals/test-cases.md), [kasus tambahan](evals/edge-cases.md), [scorecard v1.1](evals/runs/v1.1/scorecard.md), dan [pemetaan revisi](CHANGELOG.md).
+
+1. Siapkan bahan dengan `node evals/prepare-inputs.mjs <direktori-baru>`. Pada paket review `full`, worker memilih sendiri satu rubrik dari folder `references/` dan membaca cek domain. Paket `fallback` menyediakan instruksi mandiri. Worker mendapat `input.txt` persis seperti dibuat penyiap, `SKILL.md`, dan referensi paket bila tersedia. Jauhkan `source.txt`, kunci dan hasil lain dari konteks worker.
+2. Mulai satu sesi baru untuk setiap kasus dan konfigurasi. Simpan output asli sebelum memberi kriteria kepada evaluator. Catat model, konfigurasi referensi, temperature jika tersedia, tanggal, dan ID run.
+3. Jalankan `node evals/check-review.mjs <output.md> <source.txt>` untuk review, dengan argumen terakhir `Abstrak` pada K6. K5 dan K10 langsung diperiksa terhadap kriteria kasus. Jalankan `node --test evals/check-review.test.mjs` untuk menguji checker.
+4. Audit G1–G11 dan kriteria kasus secara terpisah. Checker membantu mengurai format dan mencocokkan kutipan, sementara evaluator memeriksa cakupan, makna potongan, label absensi, hitungan, dan mutu saran. Catat PASS jika seluruh kriteria terpenuhi, FAIL jika ada kriteria gagal, atau BLOCKED jika run tak dapat dieksekusi. Simpan scorecard dan respons mentah per run.
 
 ---
 
@@ -142,8 +147,9 @@ Seluruh hasil uji resmi lintas model dicatat pada tabel **Log Hasil Evaluasi (Sc
 
 ```text
 peer-review-simulator/
-├── SKILL.md                          # Instruksi utama skill v1.0 (format Agent Skills)
+├── SKILL.md                          # Instruksi utama skill v1.1 (format Agent Skills)
 ├── README.md                         # Dokumentasi arsitektur, kompatibilitas, dan instalasi
+├── CHANGELOG.md                      # Pemetaan revisi R1–R7
 ├── references/
 │   ├── domain-checks.md              # Cek prioritas 7 domain (berlaku untuk semua mode)
 │   ├── rubric-coursework.md          # Standar audit laporan praktikum & tugas kuliah
@@ -151,6 +157,11 @@ peer-review-simulator/
 │   └── rubric-journal.md             # Standar audit jurnal/konferensi Q1/Q2
 └── evals/
     ├── test-cases.md                 # Protokol uji, 11 Cek Global, 10 kasus uji, & Scorecard
+    ├── edge-cases.md                 # Skenario tambahan
+    ├── prepare-inputs.mjs            # Paket per kasus untuk sesi terisolasi
+    ├── check-review.mjs              # Pemeriksaan struktur dan exact match
+    ├── check-review.test.mjs         # Uji checker
+    ├── runs/                         # Keluaran mentah dan scorecard per versi
     └── fixtures/
         ├── draft-journal-flawed.md   # Fixture naskah jurnal ML dengan kebocoran data
         ├── draft-thesis-litreview.md # Fixture proposal skripsi dengan Bab II lemah

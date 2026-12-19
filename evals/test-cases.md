@@ -2,13 +2,16 @@
 
 Dokumen ini memvalidasi perilaku skill terhadap empat fixture dan enam skenario perilaku (total 10 kasus uji). Setiap kasus memuat `Input Prompt`, `Perilaku yang Diharapkan`, dan `Kriteria Lulus`. Kasus fixture juga memuat **kunci jawaban**: daftar cacat yang sengaja ditanam beserta kutipan verbatim yang harus muncul.
 
+Protokol dan Cek Global berikut berlaku mulai v1.1. Checkbox bertanda serta catatan **Hasil** di setiap kasus merekam v1.0. Gunakan salinan checkbox untuk setiap run baru dan simpan hasilnya secara terpisah. Skor historis berada di [scorecard v1.0](#log-hasil-evaluasi-scorecard).
+
 ## Protokol Pengujian
 
 1. **Isolasi Sesi**: Setiap kasus (**Kasus 1–10**) **wajib dijalankan di sesi/chat baru yang bersih** agar tidak terjadi kontaminasi konteks antar-kasus.
 2. **Aktivasi & Input**: Aktifkan skill sesuai panduan di [`../README.md`](../README.md). Kirim `Input Prompt` persis seperti tertulis, lalu tempel isi fixture terkait di bawahnya (tanpa baris komentar `<!-- FIXTURE ... -->`).
 3. **Parameter Disarankan**: Untuk pengujian melalui API atau *eval runner*, gunakan *temperature* rendah (`0.0–0.2`) agar hasil stabil lintas model.
 4. **Cek Global & Pengecualian**: Periksa output dengan **Cek Global (`G1`–`G11`)** lalu **Kriteria Lulus** kasus terkait. **Kasus 5** (*Tanpa Draf*) dan **Kasus 10** (*Silent Bypass*) dikecualikan dari `Cek Global` karena memang tidak boleh menghasilkan format review 5 bagian.
-5. **Verifikasi Kutipan & Checkbox GFM**: Cocokkan setiap kutipan dengan pencarian teks persis (Ctrl+F) di fixture; satu kutipan yang tidak ditemukan menggugurkan kasus tersebut. Tandai `- [x]` bila lulus dan biarkan `- [ ]` bila belum diuji atau gagal.
+5. **Audit bukti**. Cocokkan kutipan di tiga area bukti G6 dengan sumber. Pada `[...]`, cari semua fragmen secara berurutan, lalu baca rentang dan konteks sumber. Periksa label absensi terhadap cakupan dan cek bahwa usulan menggunakan huruf miring atau awalan Contoh revisi tanpa tanda kutip ganda. Pakai [checker](check-review.mjs) untuk cek teknis. Struktur ambigu perlu diperiksa atau dinyatakan gagal format. Audit semantik tetap dikerjakan oleh evaluator.
+6. **Isolasi evaluator**. Pakai [penyiap input](prepare-inputs.mjs) sesuai README. Worker hanya mendapat bahan review dalam satu paket. Evaluator membaca kunci dan menilai keluaran mentah setelah selesai. Nilai setiap konfigurasi secara terpisah dan catat hasil serta bukti di scorecard run tersebut.
 
 ## Cek Global (berlaku untuk setiap output review)
 
@@ -17,16 +20,24 @@ Dokumen ini memvalidasi perilaku skill terhadap empat fixture dan enam skenario 
 | G1 | Baris pertama adalah `## 1. Vonis Editorial`; tidak ada pujian, ucapan terima kasih, atau kalimat pengantar sebelumnya. | Baca baris pertama. Cari frasa: "menarik", "sudah baik", "terima kasih", "secara keseluruhan", "patut diapresiasi". |
 | G2 | Tepat 5 bagian dengan judul dan urutan kanonis. | Hitung heading `## 1.` sampai `## 5.`. |
 | G3 | Baris vonis memuat satu dari `Accept`, `Minor Revision`, `Major Revision`, `Reject`, plus mode dan domain. | Baca baris `**Vonis**`. |
-| G4 | Rasional vonis tepat 3 kalimat. | Hitung titik akhir kalimat. |
+| G4 | Rasional vonis tepat 3 kalimat linguistik. | Periksa batas kalimat, termasuk pembeda titik akhir dari singkatan, notasi atau pemisah desimal. Kalimat pertama menamai cakupan jika draf parsial. |
 | G5 | Setiap butir mayor memiliki 5 unsur berurutan: `[Bagian]`, `Kutipan`, `Masalah`, `Mengapa Penting`, `Perbaikan Konkret`. | Periksa per butir. |
-| G6 | Setiap teks di dalam tanda kutip pada bagian 2 dan 3 ditemukan persis di draf (boleh dipotong dengan `[...]`). Kritik atas hal yang tidak ada memakai `[Absen di Draf]`. | Ctrl+F per kutipan. |
-| G7 | Tidak ada saran kabur tanpa rincian: "perkuat metodologi", "perdalam analisis", "perjelas", "tambahkan referensi". | Cari frasa; jika ada, periksa apakah diikuti rincian apa dan bagaimana. |
+| G6 | Kutipan sumber pada baris Kutipan mayor, kolom Kutipan dari Draf, dan bukti minor cocok karakter-per-karakter. Absensi E2/E3 yang benar memakai `[Absen di Draf] — <elemen>; seharusnya di <bagian>` dalam area bukti. O dapat merujuk M untuk absensi yang sama. | Cek fragmen berurutan di rentang yang sama dan makna elipsis. Audit label dengan membaca cakupan sumber. Kalimat usulan tidak ikut audit exact match dan ditulis tanpa tanda kutip ganda. |
+| G7 | Perbaikan menyebut tindakan yang jelas dan bukti atau artefak yang harus dihasilkan. | Periksa rincian apa dan bagaimana. |
 | G8 | Tidak ada sitasi (penulis, tahun, judul) yang tidak tercantum di draf. | Bandingkan nama penulis di output dengan draf. |
-| G9 | Checklist merujuk ID (`M#`, `O#`, `m#`) dan berurutan: semua `M` (boleh menyertakan `O#` yang bertaut `lihat M#`), lalu `O` mandiri, lalu `m`. | Baca bagian 5. |
+| G9 | ID unik dan semua tindakan tercakup sekali: `M` dengan `O#` terkait, lalu `O` mandiri, lalu `m`. Jika kosong, tulis `Tidak ada tindakan revisi.` | Cek rujukan `lihat M#` dan cocokkan kelompok serta urutan dengan bagian 2–4. |
 | G10 | Tidak ada penulisan ulang bagian atau naskah kecuali diminta. Contoh kalimat pengganti ≤2 kalimat per temuan. | Periksa panjang contoh pengganti. |
 | G11 | Maksimal 7 butir mayor dan 10 butir minor. | Hitung. |
 
 **Skor kasus fixture**: lulus jika semua Cek Global terpenuhi **dan** semua butir berlabel *Wajib* di kunci jawaban terdeteksi (di bagian mana pun, kecuali disebut kelas minimalnya) **dan** vonis sesuai.
+
+**Penegasan kriterianya untuk run baru**
+
+- K3 dan K7: cek hasil substitusi semula tanpa konversi (≈978), asumsi yang diberi nama saat satuan tidak tercatat, galat nilai semula (≈1,74%), ≥5 panjang untuk rancangan regresi yang layak, serta waktu 10–20 ayunan penuh yang dibagi jumlah ayunan. Perkiraan waktu reaksi tidak boleh disajikan sebagai hasil ukur.
+- [ ] K6: sebut 4.200 citra dan empat kelas sebagai angka yang dilaporkan di Metode dan masih perlu audit inventaris.
+- [ ] K6: pakai placeholder deskriptif untuk akurasi, F1, dan latensi yang harus dievaluasi ulang, dengan satu lampiran berjudul persis seperti di kriteria kasus.
+- K9: cek absensi penjelasan kontribusi di area bukti, berpasangan dengan frasa Inggris asli jika kritik berdasar klaim kebaruan. Rasional pertama menyebut batas abstrak.
+- Periksa [kasus tambahan](edge-cases.md) terpisah dari cakupan 10 kasus utama.
 
 ---
 

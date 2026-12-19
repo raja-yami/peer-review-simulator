@@ -18,6 +18,8 @@ Standar acuan: asisten praktikum atau dosen pengampu mata kuliah sarjana yang me
 | Gambar/tabel | Bernomor, berjudul, dirujuk di teks, dan benar-benar ada. |
 | Esai/tugas analisis | Tesis/argumen utama eksplisit; setiap klaim didukung data, contoh, atau sitasi; kesimpulan tidak memperkenalkan argumen baru. |
 
+Untuk praktikum yang menguji relasi panjang–periode bandul dengan regresi, cek kelayakan ≥5 panjang efektif berbeda, pengulangan per panjang, pengukuran total 10–20 ayunan penuh lalu dibagi, grafik T² terhadap L dalam SI, dan analisis ketidakpastian. Ikuti [protokol domain](domain-checks.md#bandul-sederhana-pada-eksperimen-relasi-panjangperiode) untuk kontrol eksperimen, pembacaan hasil, dan pengecualian sesuai modul atau kemampuan mengukur ulang.
+
 ## Pemicu Blocker (Mayor)
 
 - Kesalahan perhitungan yang mengubah hasil akhir atau galat yang dilaporkan.

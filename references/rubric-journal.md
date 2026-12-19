@@ -27,6 +27,10 @@ Standar acuan: jurnal atau konferensi terindeks bereputasi (Q1/Q2). Reviewer mem
 - Kontribusi tidak dibedakan dari pekerjaan terdahulu.
 - Data manusia tanpa pernyataan etik.
 
+Untuk abstrak saja, nilai apakah kontribusi, lingkup evaluasi, dan batas generalisasi diringkas secukupnya untuk mendukung klaim abstrak. Ikuti aturan bukti di [skill](../SKILL.md#aturan-keras) saat unsur penting absen di cuplikan atau memerlukan naskah lengkap.
+
+Pada hasil yang mendukung kesimpulan dengan cakupan terbatas, perlakukan dokumentasi tambahan dan analisis sensitivitas sebagai minor kecuali bukti dalam naskah menunjukkan kesalahan yang material. Jika rancangan yang bermasalah baru berupa kemungkinan, minta klarifikasi tanpa menetapkannya sebagai fakta.
+
 ## Kalibrasi Vonis
 
 | Vonis | Syarat |

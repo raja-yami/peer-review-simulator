@@ -11,3 +11,10 @@ Pilih baris yang sesuai domain draf. Jika domain campuran, gabungkan.
 | Teknik / fisika eksperimental | Satuan SI konsisten; ketidakpastian pengukuran dan perambatannya; kalibrasi alat; jumlah pengulangan; asumsi model (linearitas, sudut kecil, kondisi batas). |
 | Kimia / biologi laboratorium | Replikasi biologis vs teknis; kontrol positif/negatif; kurva kalibrasi dan LOD/LOQ; kondisi penyimpanan dan suhu. |
 | Komputasi / sistem | Spesifikasi perangkat keras; beban kerja uji; *warm-up* dan pengulangan pengukuran; perbandingan dengan sistem pembanding pada konfigurasi setara. |
+
+## Bandul sederhana pada eksperimen relasi panjang–periode
+
+- Bila tujuan menilai relasi T–L dengan regresi, rekomendasikan sedikitnya lima panjang efektif berbeda jika rancangan dan modul memungkinkan. Ulangi pengukuran pada setiap panjang (mis. tiga ulangan jika layak). Satu nilai panjang hanya mendukung analisis pada kondisi tersebut.
+- Untuk stopwatch, catat waktu total 10–20 ayunan penuh pada tiap ulangan lalu bagi waktu total dengan jumlah ayunan. Ini mengurangi pengaruh waktu reaksi terhadap estimasi per periode. Pisahkan perkiraan pengaruh waktu reaksi dari ketidakpastian yang dihitung atau diukur.
+- Gunakan simpangan kecil, ukur panjang efektif dari titik tumpu ke pusat massa, dan catat cara pelepasan, satuan SI, serta resolusi alat. Laporkan data ulangan dan perambatan ketidakpastian. Plot T² (s²) terhadap L (m), laporkan kemiringan regresi dan ketidakpastiannya, lalu interpretasikan hasil menurut asumsi model. Bila menghitung g, tampilkan substitusi dalam SI dan bedakan ketidakpastian dari galat relatif terhadap acuan.
+- Jika modul menetapkan protokol lain atau pengukuran ulang tidak memungkinkan, jelaskan keterbatasan dan revisi cakupan tujuan serta kesimpulan. Untuk eksperimen dengan tujuan lain, nilai rancangan berdasarkan tujuan yang benar-benar diuji.

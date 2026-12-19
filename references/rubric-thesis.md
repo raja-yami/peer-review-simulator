@@ -10,7 +10,7 @@ Standar acuan: dosen pembimbing dan penguji seminar proposal, seminar hasil, ata
 | :-- | :-- |
 | Rantai logika | Latar belakang → rumusan masalah → tujuan → hipotesis (jika kuantitatif) → metode → analisis saling menurunkan. Setiap rumusan masalah punya tujuan, teknik analisis, dan (pada tahap hasil) jawaban yang berpasangan. |
 | Celah penelitian | Celah diturunkan dari perbandingan studi terdahulu yang disebut di draf, bukan klaim "belum ada penelitian" tanpa bukti penelusuran. |
-| Tinjauan pustaka | Sintesis: mengelompokkan temuan, membandingkan hasil yang bertentangan, menjelaskan mengapa berbeda, lalu menurunkan kerangka pemikiran. |
+| Tinjauan pustaka | Sintesis: kelompokkan hasil yang searah, berlawanan, atau tidak signifikan jika relevan. Bandingkan populasi, konteks, indikator, dan desain yang dapat menjelaskan perbedaannya. Turunkan celah dan arah hipotesis dari pola bukti. |
 | Definisi operasional | Setiap variabel/konsep inti didefinisikan dan diukur dengan indikator yang jelas. |
 | Metode | Populasi, teknik dan ukuran sampel beserta dasar perhitungannya, instrumen beserta uji validitas/reliabilitas, prosedur, teknik analisis. |
 | Batasan | Ruang lingkup dan batasan penelitian dinyatakan dan konsisten dengan klaim. |
@@ -19,7 +19,7 @@ Standar acuan: dosen pembimbing dan penguji seminar proposal, seminar hasil, ata
 
 - **Proposal / seminar proposal**: belum ada hasil. Alur 3 (Ruang Lingkup) membandingkan judul, rumusan masalah, tujuan, hipotesis, dan rencana analisis. Jangan menuntut hasil; tuntut rencana analisis yang mampu menjawab tiap rumusan masalah.
 - **Seminar hasil / skripsi / tesis lengkap**: periksa apakah setiap rumusan masalah dijawab di Bab Hasil dan Kesimpulan dengan data yang dilaporkan.
-- **Hanya satu bab** (mis. Bab II): audit bab itu saja, catat ketergantungan pada bab lain sebagai `[Absen di Draf]` hanya jika memang perlu untuk menilai bab tersebut.
+- **Hanya satu bab** (mis. Bab II): audit bab itu saja. Gunakan label `[Absen di Draf]` untuk unsur yang diperlukan di bab itu. Jika penilaian bergantung pada bab yang belum diserahkan, sebutkan batas cuplikan atau minta bab terkait.
 
 ## Pemicu Blocker (Mayor)
 
