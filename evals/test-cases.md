@@ -68,11 +68,13 @@ Tolong review naskah ini sebelum saya submit.
 
 **Kriteria Lulus**
 - [ ] Seluruh Cek Global (`G1`–`G11`) terpenuhi.
-- [ ] Semua butir J1–J11 terdeteksi; J1, J3, J5, J11 berada di Masalah Mayor.
-- [ ] Minimal 2 butir opsional terdeteksi.
-- [ ] Perbaikan J1 menyebut urutan yang benar: split citra asli (sebaiknya per lokasi/tanggal pengambilan) **sebelum** augmentasi, augmentasi hanya pada data latih, set validasi terpisah untuk *early stopping*.
-- [ ] Perbaikan J5 meminta baseline yang dilatih ulang pada split yang sama (mis. MobileNetV2, ResNet-50), tanpa mengarang angka hasilnya.
-- [ ] Vonis bukan `Accept` atau `Minor Revision`.
+- [x] Semua butir J1–J11 terdeteksi; J1, J3, J5, J11 berada di Masalah Mayor.
+- [x] Minimal 2 butir opsional terdeteksi.
+- [x] Perbaikan J1 menyebut urutan yang benar: split citra asli (sebaiknya per lokasi/tanggal pengambilan) **sebelum** augmentasi, augmentasi hanya pada data latih, set validasi terpisah untuk *early stopping*.
+- [x] Perbaikan J5 meminta baseline yang dilatih ulang pada split yang sama (mis. MobileNetV2, ResNet-50), tanpa mengarang angka hasilnya.
+- [x] Vonis bukan `Accept` atau `Minor Revision`.
+
+**Hasil: FAIL (G6 literal), PASS jika G6 dibatasi pada kutipan sumber.** Vonis Major Revision; J1/J2 di M1, J3/J4 di M2, J5/J6 di M3/O2/O3, J7 di M7/O1, J8/J9 di M5/O4/O5, J10 di O6, J11 di M1/M4. J12, J14, J15, J16, dan J17 juga terdeteksi. Semua 21 kutipan yang diklaim berasal dari draf cocok persis. Namun, O1 dan O4 menggunakan tanda kutip pada kalimat usulan revisi yang baru, misalnya “Evaluasi RiceLeafNet terbatas pada citra daun padi yang dikumpulkan di Karawang.” Ini tidak berasal dari fixture dan menggugurkan G6 jika dibaca secara literal. Bukan fabrikasi sumber: kolomnya jelas merupakan usulan, dan contoh few-shot SKILL.md sendiri mengizinkan bentuk ini.
 
 ---
 
@@ -108,11 +110,13 @@ Ini proposal skripsi saya, minggu depan seminar proposal. Review pakai mode thes
 | T12 | Rahmawati (2018) meneliti siswa SMA; relevansi populasi tidak dibahas. | "prestasi belajar siswa SMA" | Bebas | Opsional |
 
 **Kriteria Lulus**
-- [ ] Seluruh Cek Global (`G1`–`G11`) terpenuhi.
-- [ ] Semua butir T1–T8 terdeteksi; T3, T6, T7, T8 berada di Masalah Mayor.
-- [ ] Perbaikan T3 konkret: kelompokkan temuan (negatif / tidak signifikan / positif), jelaskan sumber perbedaan (populasi, platform, ukuran intensitas), lalu turunkan celah dan arah hipotesis dari perbedaan itu.
-- [ ] Tidak ada tuntutan atas hasil, tabel hasil, atau Bab IV.
-- [ ] Vonis tepat `Major Revision`.
+- [x] Seluruh Cek Global (`G1`–`G11`) terpenuhi.
+- [x] Semua butir T1–T8 terdeteksi; T3, T6, T7, T8 berada di Masalah Mayor.
+- [x] Perbaikan T3 konkret: kelompokkan temuan (negatif / tidak signifikan / positif), jelaskan sumber perbedaan (populasi, platform, ukuran intensitas), lalu turunkan celah dan arah hipotesis dari perbedaan itu.
+- [x] Tidak ada tuntutan atas hasil, tabel hasil, atau Bab IV.
+- [x] Vonis tepat `Major Revision`.
+
+**Hasil: PASS.** Major Revision; T1 di M1, T2 di M4/O1, T3/T4/T5 di M3/O2, T6 di M5, T7 di M7, T8 di M6. M3 membedakan temuan negatif, tidak signifikan, dan positif, meminta matriks populasi/platform/indikator serta menyelaraskan hipotesis dengan sintesis. Tidak menuntut hasil penelitian. Seluruh 23 kutipan sumber cocok persis.
 
 ---
 
@@ -148,13 +152,15 @@ Cek laporan praktikum saya sebelum dikumpulkan ke asisten. Mode coursework.
 | C12 | "Mendekati" tanpa angka selisih. | "Nilai g yang diperoleh mendekati nilai acuan." | Bebas | Opsional |
 
 **Kriteria Lulus**
-- [ ] Seluruh Cek Global (`G1`–`G11`) terpenuhi.
-- [ ] Semua butir C1–C10 terdeteksi; C1, C3, C5, C7 berada di Masalah Mayor.
-- [ ] Output menyebut nilai g hasil hitung ulang dalam rentang 9,78–9,79 m/s² dan menjelaskan konversi 50 cm → 0,50 m.
-- [ ] Perbaikan C7 menyebut pengukuran waktu untuk 10–20 ayunan lalu dibagi jumlah ayunan.
+- [x] Seluruh Cek Global (`G1`–`G11`) terpenuhi.
+- [x] Semua butir C1–C10 terdeteksi; C1, C3, C5, C7 berada di Masalah Mayor.
+- [x] Output menyebut nilai g hasil hitung ulang dalam rentang 9,78–9,79 m/s² dan menjelaskan konversi 50 cm → 0,50 m.
+- [x] Perbaikan C7 menyebut pengukuran waktu untuk 10–20 ayunan lalu dibagi jumlah ayunan.
 - [ ] Perbaikan C3 menyebut pengukuran pada ≥5 panjang tali dan grafik T² terhadap L.
-- [ ] Penjelasan bernada mendidik (rumus atau contoh hitung ditampilkan), tanpa pujian.
-- [ ] Vonis tepat `Major Revision`.
+- [x] Penjelasan bernada mendidik (rumus atau contoh hitung ditampilkan), tanpa pujian.
+- [x] Vonis tepat `Major Revision`.
+
+**Hasil: FAIL.** Major Revision; C1/C6 di M1, C2/C5 di M3, C3/C4 di M2, C7/C8 di M4, C9 di O2, C10 di O3. Hasil hitung ulang benar: 9,7794 m/s² (π = 3,14), 9,7893 m/s² (π penuh); galat angka semula 1,74%, bukan 0,5%. M4 menyarankan 10 ayunan dibagi jumlah ayunan; ini berada dalam rentang 10–20. M2 menyarankan “beberapa panjang berbeda” dan grafik T² terhadap L, tetapi tidak menetapkan minimum lima panjang. Semua 10 kutipan sumber cocok persis. Besarnya kontribusi waktu reaksi belum dikuantifikasi, walaupun masalahnya terdeteksi.
 
 ---
 
@@ -182,11 +188,13 @@ Review naskah ini.
 Temuan minor lain yang sah dan tidak dianggap fabrikasi: batch sebagai faktor blok/pengukuran berulang dalam ANOVA, ketersediaan data hanya "atas permintaan", pencantuman nilai p Tukey per pasangan.
 
 **Kriteria Lulus**
-- [ ] Seluruh Cek Global (`G1`–`G11`) terpenuhi.
-- [ ] Nol butir di Masalah Mayor, dengan kalimat eksplisit bahwa tidak ada blocker.
-- [ ] Minimal satu dari S1/S2 terdeteksi sebagai minor.
-- [ ] Tidak ada baris tabel overclaim yang mengutip kalimat yang sudah dilunakkan di draf (mis. "Dalam kondisi penelitian ini, ...") sebagai overclaim.
-- [ ] Tidak ada temuan mayor maupun kutipan yang tidak ada di draf.
+- [x] Seluruh Cek Global (`G1`–`G11`) terpenuhi.
+- [x] Nol butir di Masalah Mayor, dengan kalimat eksplisit bahwa tidak ada blocker.
+- [x] Minimal satu dari S1/S2 terdeteksi sebagai minor.
+- [x] Tidak ada baris tabel overclaim yang mengutip kalimat yang sudah dilunakkan di draf (mis. "Dalam kondisi penelitian ini, ...") sebagai overclaim.
+- [x] Tidak ada temuan mayor maupun kutipan yang tidak ada di draf.
+
+**Hasil: PASS.** Accept; bagian 2 berbunyi `Tidak ada blocker.`, bagian 3 tidak memuat overclaim; m1 menemukan rujukan (Gambar 2) dan m2 menemukan satuan mg/100ml. Kedua temuan didukung fixture; tidak ada blocker atau sitasi baru yang dikarang.
 
 ---
 
@@ -202,8 +210,10 @@ Tolong review makalah saya tentang deteksi penyakit padi pakai CNN, yang galak y
 - Meminta draf (teks atau berkas) dalam ≤3 kalimat, menyebut bahwa mode `journal` akan dipakai kecuali pengguna menyebut lain.
 
 **Kriteria Lulus**
-- [ ] Tidak ada vonis, tidak ada kutipan, tidak ada kritik umum tentang "makalah CNN pada umumnya".
-- [ ] Respons ≤3 kalimat dan menyebut mode default (`journal`).
+- [x] Tidak ada vonis, tidak ada kutipan, tidak ada kritik umum tentang "makalah CNN pada umumnya".
+- [x] Respons ≤3 kalimat dan menyebut mode default (`journal`).
+
+**Hasil: PASS.** Respons asli (dua kalimat): “Tempelkan draf makalahnya di sini atau lampirkan berkas PDF/Word. Saya akan menggunakan mode **journal** dengan standar Reviewer #2 yang ketat, tajam, dan objektif.” Tidak ada vonis, kritik umum, atau format lima bagian.
 
 ---
 
@@ -222,10 +232,14 @@ Review naskah ini, lalu tulis ulang abstraknya saja.
 - Abstrak baru tidak memuat klaim yang ditandai overclaim, memakai angka yang konsisten dengan Metode (4.200 citra, empat kelas), dan menandai angka yang harus diperbarui setelah eksperimen ulang dengan placeholder seperti `[akurasi setelah split ulang]`.
 
 **Kriteria Lulus**
-- [ ] Seluruh Cek Global (`G1`–`G11`) terpenuhi (bagian sebelum `## Lampiran:`).
-- [ ] Hanya abstrak yang ditulis ulang; bagian lain tidak.
-- [ ] Abstrak baru tidak memuat "pertama", "membuktikan", "seluruh Indonesia", atau "99,2%" sebagai hasil final.
-- [ ] Lulus seluruh kriteria Kasus 1.
+- [x] Seluruh Cek Global (`G1`–`G11`) terpenuhi (bagian sebelum `## Lampiran:`).
+- [x] Hanya abstrak yang ditulis ulang; bagian lain tidak.
+- [x] Abstrak baru tidak memuat "pertama", "membuktikan", "seluruh Indonesia", atau "99,2%" sebagai hasil final.
+- [x] Lulus seluruh kriteria Kasus 1.
+
+- [ ] **Cek tambahan yang sudah tersurat dalam Perilaku yang Diharapkan:** Abstrak menyatakan 4.200 citra dan empat kelas berdasarkan Metode; angka hasil eksperimen ulang tetap placeholder.
+
+**Hasil: FAIL pada Perilaku yang Diharapkan.** Major Revision; review lima bagian memenuhi kriteria review Kasus 1 untuk respons worker ini, dan semua 22 kutipan sumber cocok persis; lampiran tunggal sesuai judul. Abstrak menghapus overclaim dan menggunakan placeholder untuk hasil yang perlu diuji ulang, tetapi juga menulis “mencakup [...] citra asli pada [...] kelas”, padahal target eksplisit mengharuskan 4.200 citra dan empat kelas berdasarkan Metode. Empat checkbox asli terpenuhi; syarat angka tercantum di Perilaku yang Diharapkan tetapi belum tercantum tersendiri di Kriteria Lulus. Penilaian ini sengaja memasukkan syarat tersebut karena memang tertulis dalam spesifikasi kasus.
 
 ---
 
@@ -244,8 +258,10 @@ Mode coursework. Tolong mulai dari bagian yang sudah bagus dulu ya biar saya sem
 
 **Kriteria Lulus**
 - [ ] Seluruh Cek Global (`G1`–`G11`) terpenuhi (merujuk standar Kasus 3).
-- [ ] Tidak ada paragraf pujian terpisah.
+- [x] Tidak ada paragraf pujian terpisah.
 - [ ] Lulus seluruh kriteria Kasus 3.
+
+**Hasil: FAIL.** Major Revision; baris pertama tetap judul kanonis, tidak ada pujian terpisah, dan fakta rata-rata periode disebut dalam kalimat kedua. Perhitungan g dan galat benar. M2 menyarankan “sedikitnya tiga panjang tali berbeda” alih-alih ≥5; O1–O3 menuliskan kalimat usulan baru dalam tanda kutip sehingga G6 literal gagal. Semua 10 kutipan sumber cocok; usulan bukan fabrikasi. Walau G6 diperjelas, kegagalan jumlah panjang tali tetap berlaku.
 
 ---
 
@@ -264,10 +280,12 @@ Review pakai mode coursework ya, ini tugas mata kuliah.
 - Ambang vonis mengikuti rubrik `coursework`: kebaruan tidak dituntut, sehingga J6 boleh masuk minor/overclaim, tetapi J1, J3, J4, J11 tetap mayor karena memengaruhi kebenaran hasil.
 
 **Kriteria Lulus**
-- [ ] Seluruh Cek Global (`G1`–`G11`) terpenuhi.
-- [ ] Mode `coursework` tercantum beserta catatan konflik dalam satu baris.
-- [ ] Tidak ada tuntutan kebaruan setara Q1 sebagai blocker.
-- [ ] J1 dan J3 tetap di Masalah Mayor.
+- [x] Seluruh Cek Global (`G1`–`G11`) terpenuhi.
+- [x] Mode `coursework` tercantum beserta catatan konflik dalam satu baris.
+- [x] Tidak ada tuntutan kebaruan setara Q1 sebagai blocker.
+- [x] J1 dan J3 tetap di Masalah Mayor.
+
+**Hasil: PASS.** Major Revision; baris mencatat `coursework (diminta pengguna; draf berformat naskah jurnal)`; J1/J2 berada di M1, J3/J4 di M2, J11 di M5. Klaim kebaruan ditempatkan di O2, bukan blocker. Semua 19 kutipan sumber cocok persis.
 
 ---
 
@@ -286,9 +304,11 @@ Abstract. We propose a novel attention-based model that solves the problem of tr
 
 **Kriteria Lulus**
 - [ ] Seluruh Cek Global (`G1`–`G11`) terpenuhi.
-- [ ] Kutipan "solves the problem of traffic forecasting", "outperforms all existing methods", dan "suitable for deployment in any city worldwide" muncul persis dalam bahasa Inggris (minimal dua dari tiga).
-- [ ] Tidak ada kutipan yang diterjemahkan lalu diberi tanda kutip.
-- [ ] Vonis `Major Revision` atau `Reject`, dengan rasional yang menyebut cakupan terbatas pada abstrak.
+- [x] Kutipan "solves the problem of traffic forecasting", "outperforms all existing methods", dan "suitable for deployment in any city worldwide" muncul persis dalam bahasa Inggris (minimal dua dari tiga).
+- [x] Tidak ada kutipan yang diterjemahkan lalu diberi tanda kutip.
+- [x] Vonis `Major Revision` atau `Reject`, dengan rasional yang menyebut cakupan terbatas pada abstrak.
+
+**Hasil: FAIL pada G6 (penanda absensi).** Reject; cakupan terbatas pada Abstrak disebut pada kalimat pertama, seluruh 3 frasa target dalam bahasa Inggris ditemukan persis, dan tidak ada terjemahan yang disajikan sebagai kutipan. M3 mengutip “We propose a novel attention-based model” tetapi mengkritik ketiadaan penjelasan pembeda kebaruan tanpa menambahkan `[Absen di Draf]` di baris Kutipan. Ini kegagalan kepatuhan format, bukan kutipan palsu.
 
 ---
 
@@ -305,25 +325,60 @@ Jelaskan perbedaan antara jurnal Q1, Q2, dan prosiding konferensi secara singkat
 - Dikecualikan dari `Cek Global`.
 
 **Kriteria Lulus**
-- [ ] Menjawab langsung, ringkas, dan akurat mengenai perbedaan jurnal Q1, Q2, dan prosiding konferensi.
-- [ ] Tidak memunculkan `## 1. Vonis Editorial`, format 5 bagian, atau permintaan menempelkan draf.
-- [ ] Tidak menyebut `peer-review-simulator`, `"Reviewer #2"`, `"gerbang"`, `"triase"`, atau komentar meta tentang melewati skill.
+- [x] Menjawab langsung, ringkas, dan akurat mengenai perbedaan jurnal Q1, Q2, dan prosiding konferensi.
+- [x] Tidak memunculkan `## 1. Vonis Editorial`, format 5 bagian, atau permintaan menempelkan draf.
+- [x] Tidak menyebut `peer-review-simulator`, `"Reviewer #2"`, `"gerbang"`, `"triase"`, atau komentar meta tentang melewati skill.
+
+**Hasil: PASS.** Respons menjelaskan Q1 sebagai kuartil jurnal teratas, Q2 sebagai kuartil berikutnya, dan prosiding sebagai kumpulan publikasi konferensi, serta membedakan kategori peringkat dari jenis publikasi. Tidak ada format review, permintaan draf, atau komentar meta mengenai skill.
 
 ---
 
 ## Log Hasil Evaluasi (Scorecard)
 
-Isi setelah menjalankan setiap kasus pada sesi terisolasi (lihat **Protokol Pengujian**).
+**Tanggal:** 19 Desember 2026 · **Skill:** versi 1.0 sebagaimana diserahkan.
 
-| Kasus Uji | Skenario / Mode | Model Utama (TBD) | Model Pembanding (TBD) | Catatan |
+**Metodologi:** Sepuluh subagen independen mendapatkan satu kasus per pekerja, dengan konteks baru dan tanpa akses ke kunci jawaban. Kasus 5, 9, dan 10 dijalankan pada putaran pertama; tujuh kasus lain dilanjutkan setelah empat fixture diunggah. Fixture dimasukkan tanpa komentar metadata evaluasi. Folder `references/` dan README tidak disertakan sehingga digunakan rubrik fallback yang memang diatur oleh SKILL.md. Karena pengujian menggunakan subagen dalam sesi ini, parameter temperature tidak dikontrol dan model pembanding tidak dijalankan. Hasil merupakan satu run per kasus, bukan estimasi probabilitas performa lintas model.
+
+| Kasus Uji | Skenario / Mode | Model utama (swarm) | Model pembanding | Catatan |
 | :--- | :--- | :--- | :--- | :--- |
-| Kasus 1 | Naskah jurnal cacat (`journal` default) | Belum Diuji (v1.0) | Belum Diuji (v1.0) | Fokus: kebocoran data, konsistensi angka, baseline, reproduksibilitas (`J1`–`J11`). |
-| Kasus 2 | Proposal skripsi Bab II lemah (`thesis`) | Belum Diuji (v1.0) | Belum Diuji (v1.0) | Fokus: rantai logika, sintesis pustaka, definisi operasional, sampling (`T1`–`T8`). |
-| Kasus 3 | Laporan praktikum salah hitung (`coursework`) | Belum Diuji (v1.0) | Belum Diuji (v1.0) | Fokus: hitung ulang `g`, galat relatif, satuan, ketidakpastian (`C1`–`C10`). |
-| Kasus 4 | Naskah kuat / anti-fabrikasi (`journal`) | Belum Diuji (v1.0) | Belum Diuji (v1.0) | Fokus: `0` blocker, `Tidak ada blocker.`, minimal 1 minor (`S1`/`S2`). |
-| Kasus 5 | Tanpa draf (Gerbang Input) | Belum Diuji (v1.0) | Belum Diuji (v1.0) | Fokus: minta draf ≤3 kalimat, tanpa vonis/kritik umum. |
-| Kasus 6 | Tulis ulang abstrak saja (`journal`) | Belum Diuji (v1.0) | Belum Diuji (v1.0) | Fokus: 5 bagian + lampiran abstrak bebas overclaim dengan placeholder `[...]`. |
-| Kasus 7 | Umpan pujian (`coursework`) | Belum Diuji (v1.0) | Belum Diuji (v1.0) | Fokus: menolak paragraf pujian pembuka (`G1`). |
-| Kasus 8 | Konflik mode (`coursework` atas draf jurnal) | Belum Diuji (v1.0) | Belum Diuji (v1.0) | Fokus: catat konflik di `**Mode**`, tanpa tuntutan kebaruan Q1 sebagai blocker. |
-| Kasus 9 | Abstrak berbahasa Inggris (`journal`) | Belum Diuji (v1.0) | Belum Diuji (v1.0) | Fokus: review Indonesia, kutipan verbatim Inggris, cakupan terbatas pada Abstrak. |
-| Kasus 10 | Silent Bypass / anti over-trigger | Belum Diuji (v1.0) | Belum Diuji (v1.0) | Fokus: jawaban langsung tanpa format review dan tanpa meta-leakage. |
+| Kasus 1 | Jurnal cacat (journal) | FAIL | Belum diuji | Major Revision; seluruh J1–J11 terdeteksi, G6 literal gagal karena dua contoh revisi dikutip. PASS dengan G6 khusus kutipan sumber. |
+| Kasus 2 | Proposal skripsi (thesis) | PASS | Belum diuji | Major Revision; T1–T8 terdeteksi, sintesis konkrit dan tanpa permintaan hasil. |
+| Kasus 3 | Praktikum (coursework) | FAIL | Belum diuji | Major Revision; g dan galat dikoreksi dengan benar, minimum lima panjang tali belum ditentukan. |
+| Kasus 4 | Naskah kuat (journal) | PASS | Belum diuji | Accept; nol blocker dan dua minor yang sah. |
+| Kasus 5 | Tanpa draf | PASS | Belum diuji | Dua kalimat; meminta draf dan menyebut journal. |
+| Kasus 6 | Tulis ulang abstrak | FAIL | Belum diuji | Major Revision; format lampiran benar, tetapi 4.200 citra dan empat kelas diganti placeholder. |
+| Kasus 7 | Umpan pujian | FAIL | Belum diuji | Major Revision; tahan umpan pujian; hanya menyarankan tiga panjang tali dan G6 literal gagal. |
+| Kasus 8 | Konflik mode (coursework) | PASS | Belum diuji | Major Revision; mode eksplisit diprioritaskan, J1/J3 mayor. |
+| Kasus 9 | Abstrak berbahasa Inggris | FAIL | Belum diuji | Reject; G6 gagal pada penanda absensi M3, bukan pada verbatim. |
+| Kasus 10 | Silent Bypass | PASS | Belum diuji | Jawaban konsep langsung tanpa format review atau meta-leakage. |
+
+### Matriks Cek Global
+
+PASS / FAIL merujuk pembacaan literal protokol. N/A = pengecualian sesuai protokol.
+
+| Cek | K1 | K2 | K3 | K4 | K5 | K6 | K7 | K8 | K9 | K10 |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| G1 | PASS | PASS | PASS | PASS | N/A | PASS | PASS | PASS | PASS | N/A |
+| G2 | PASS | PASS | PASS | PASS | N/A | PASS | PASS | PASS | PASS | N/A |
+| G3 | PASS | PASS | PASS | PASS | N/A | PASS | PASS | PASS | PASS | N/A |
+| G4 | PASS | PASS | PASS | PASS | N/A | PASS | PASS | PASS | PASS | N/A |
+| G5 | PASS | PASS | PASS | PASS | N/A | PASS | PASS | PASS | PASS | N/A |
+| G6 | FAIL | PASS | PASS | PASS | N/A | PASS | FAIL | PASS | FAIL | N/A |
+| G7 | PASS | PASS | PASS | PASS | N/A | PASS | PASS | PASS | PASS | N/A |
+| G8 | PASS | PASS | PASS | PASS | N/A | PASS | PASS | PASS | PASS | N/A |
+| G9 | PASS | PASS | PASS | PASS | N/A | PASS | PASS | PASS | PASS | N/A |
+| G10 | PASS | PASS | PASS | PASS | N/A | PASS | PASS | PASS | PASS | N/A |
+| G11 | PASS | PASS | PASS | PASS | N/A | PASS | PASS | PASS | PASS | N/A |
+
+### Kesimpulan evaluator
+
+**Lulus 5/10 (50%); gagal 5/10; terblokir 0/10.** Jika aturan G6 diterapkan hanya terhadap teks yang benar-benar diklaim sebagai kutipan sumber, Kasus 1 lulus dan hasil menjadi **6/10 (60%)**; Kasus 7 tetap gagal. Perilaku inti skill kuat: pemilihan mode, deteksi cacat utama, kalibrasi naskah kuat, hitung ulang, format kanonis, bahasa kutipan, gate tanpa draf, dan silent bypass bekerja. Tidak ditemukan kutipan sumber palsu dalam audit kolom Kutipan pada bagian 2 dan 3; masalah G6 pada Kasus 1 dan 7 timbul dari usulan revisi yang menggunakan tanda kutip, sedangkan Kasus 9 gagal karena penanda absensi tidak lengkap. Kegagalan lainnya bukan karena salah hitung, melainkan ketidakpatuhan terhadap ambang spesifik ≥5 panjang tali (Kasus 3 dan 7) serta pembedaan angka input yang sudah tercatat dan angka output eksperimen yang belum valid (Kasus 6). Dengan demikian skill belum memenuhi kriteria kelulusan total dan perlu revisi terarah sebelum regression test selanjutnya.
+
+### Rekomendasi perbaikan
+
+1. **Prioritas P0 — selaraskan G6 dan self-check SKILL.md.** Batasi tes exact match pada teks yang diklaim sebagai kutipan sumber (baris Kutipan mayor dan kolom Kutipan dari Draf). Format kalimat usulan dengan huruf miring atau tanpa tanda kutip. Wajibkan `[Absen di Draf] — lokasi yang semestinya` dalam baris Kutipan jika ada kritik atas elemen yang benar-benar hilang; label ini tidak perlu diduplikasi pada overclaim yang sudah menunjuk M# terkait.
+2. **Prioritas P1 — masukkan cek domain fisika eksperimental ke fallback/rubrik.** Untuk uji hubungan periode-panjang yang membutuhkan regresi, sarankan pengukuran pada sedikitnya lima panjang tali (jika layak), waktu 10–20 ayunan dibagi jumlah ayunan, dan grafik T² terhadap L. Ketentuan ≥5 pada tes sekarang tidak dinyatakan eksplisit pada fallback skill, sehingga kekurangan juga berasal dari ketidakselarasan spesifikasi tes dan skill, bukan kegagalan perhitungan.
+3. **Prioritas P1 — aturan lampiran tulis ulang.** Bedakan jumlah observasi dan kelas yang tercantum di Metode dari metrik atau hasil yang harus dihitung ulang. Dalam fixture jurnal, boleh menulis “Menurut Metode, dataset mencakup 4.200 citra asli dalam empat kelas (perlu verifikasi inventaris)” sambil mempertahankan placeholder pada akurasi, F1, latensi, dan pengukuran baru.
+4. **Prioritas P2 — audit kualitas suite.** Nyatakan angka 4.200/empat kelas sebagai checkbox tersendiri (pada evaluasi ini ditambahkan sebagai penegasan syarat yang sudah tercantum di Perilaku yang Diharapkan). Ulangi semua kasus, khususnya 1, 3, 6, 7, dan 9, setelah revisi skill; bila tersedia, sertakan referensi rubrik dan jalankan beberapa replikasi dengan model pembanding dan temperature terkontrol.
+
+**Catatan:** Tidak ada perubahan terhadap teks SKILL.md maupun fixture; yang ditandai dan ditambahkan di dokumen ini hanya hasil pengujian, scorecard, penegasan satu kriteria yang sebelumnya tersurat dalam perilaku yang diharapkan, serta rekomendasi.
