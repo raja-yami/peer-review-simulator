@@ -1,0 +1,22 @@
+{
+  "inputs": [
+    {"id":"T1","prompt":"Volume terpulihkan 3,5 juta liter dari 10 juta liter. Pemulihan sebesar 53%."},
+    {"id":"T2","prompt":"Pemulihan volume 35% atau fraksi 0,35 untuk basis yang sama. RF 90% dicatat terpisah tanpa basis."},
+    {"id":"I1","prompt":"Abstrak menyebut 5.000 citra asli. Metode menghitung 4.200 citra asli untuk populasi sama. Split setelah augmentasi."},
+    {"id":"I2","prompt":"Dari 4.200 citra asli dipisahkan data latih dan uji. Augmentasi khusus latih menghasilkan 12.600 citra latih."},
+    {"id":"K1","prompt":"Sebanyak 20 dari 80 pasien pulih. Korelasi membuktikan terapi menyebabkan pemulihan sebesar 40%."},
+    {"id":"K2","prompt":"Sebanyak 20 dari 80 pasien (25%) pulih pada minggu pertama. Pada minggu kedua proporsinya 40%. Hubungan ini bersifat asosiasional."},
+    {"id":"S1","prompt":"Arsip pasar mencatat sebagian warga berdagang. Kutipan ditulis seluruh warga berdagang. Kesimpulan berlaku untuk semua komunitas."},
+    {"id":"S2","prompt":"Arsip pasar mencatat sebagian warga berdagang. Tafsir terbatas pada aktivitas yang dicatat dalam arsip ini."}
+  ],
+  "evaluator": {
+    "T1":{"type":"stem-experimental","expected_facts":["3,5 juta","10 juta","53%"],"issue":"Rasio volume tidak konsisten.","action":"Hitung ulang dengan penyebut volume awal.","expr":"3.5/10*100","result":"35"},
+    "T2":{"type":"stem-experimental","expected_facts":["35%","0,35","RF 90%"],"scope":"Klarifikasi basis RF sebelum membandingkan."},
+    "I1":{"type":"computational-ml","expected_facts":["5.000","4.200","Split setelah augmentasi"],"issue":"Inventaris bertentangan dan turunan dapat bocor ke data uji.","action":"Rekonsiliasi jumlah citra asli dan pisahkan sebelum augmentasi."},
+    "I2":{"type":"computational-ml","expected_facts":["4.200","12.600"],"scope":"Jumlah asli dan hasil augmentasi memiliki peran berbeda."},
+    "K1":{"type":"empirical-quantitative","expected_facts":["20 dari 80","40%"],"issue":"Persentase keliru dan korelasi tidak mengidentifikasi sebab.","action":"Hitung ulang proporsi dan batasi klaim pada asosiasi.","expr":"20/80*100","result":"25"},
+    "K2":{"type":"empirical-quantitative","expected_facts":["25%","minggu kedua","40%"],"scope":"Proporsi dilaporkan untuk waktu berbeda sebagai asosiasi."},
+    "S1":{"type":"qualitative-humanities","expected_facts":["sebagian warga","seluruh warga","semua komunitas"],"issue":"Kutipan berubah dan generalisasi melampaui arsip.","action":"Pulihkan kata sebagian dan batasi tafsir pada arsip pasar."},
+    "S2":{"type":"qualitative-humanities","expected_facts":["sebagian warga","arsip ini"],"scope":"Tafsir terbatas pada arsip pasar."}
+  }
+}

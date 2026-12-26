@@ -1,7 +1,9 @@
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 
-const output = process.argv[2];
+const [output, flag, ...extra] = process.argv.slice(2);
+if (extra.length || (flag && flag !== '--hybrid')) throw new Error('Gunakan DIR [--hybrid]');
+const hybrid = flag === '--hybrid';
 if (!output) throw new Error('Penggunaan: node evals/prepare-inputs.mjs <direktori-baru>');
 const read = (path) => readFile(new URL(path, import.meta.url), 'utf8');
 const suite = await read('test-cases.md');
@@ -29,6 +31,8 @@ for (const line of edge.split(/\r?\n/)) {
 const expected = 'E05 E06 E07 E08 E09 E10 E11 E12 E14 E15 E16 E17a E17b E18 E19 E20 E21 E22a E22b';
 if (inputs.slice(10).map(([id]) => id).join(' ') !== expected) throw new Error('Daftar edge tidak lengkap.');
 
+const passOne = skill.slice(skill.indexOf('### Full'), skill.indexOf('### Self-Healing'));
+const fallback = skill.slice(skill.indexOf('### Fallback untuk'), skill.indexOf('**Fallback bila rubrik'));
 const target = resolve(output);
 await mkdir(target);
 for (const [id, prompt] of inputs) {
@@ -48,7 +52,13 @@ for (const [id, prompt] of inputs) {
     const dir = join(target, profile, id);
     await mkdir(dir, { recursive: true });
     await writeFile(join(dir, 'SKILL.md'), skill);
-    await writeFile(join(dir, 'input.txt'), input);
+    let prefix = '';
+    if (hybrid && !bypassCases.has(id)) {
+      prefix = profile === 'full'
+        ? passOne + 'Simulasi Pass 1 teks lokal. Gunakan P001 untuk seluruh draf, tanpa bukti PDF. Keluarkan JSON saja.\n\n'
+        : fallback;
+    }
+    await writeFile(join(dir, 'input.txt'), prefix + input);
     if (profile === 'full' && !bypassCases.has(id)) {
       const ref = join(dir, 'references');
       await mkdir(ref);

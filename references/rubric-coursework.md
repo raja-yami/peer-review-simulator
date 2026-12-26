@@ -48,3 +48,7 @@ Label tetap empat label standar; maknanya dibaca sebagai kesiapan dikumpulkan.
 Lugas dan mendidik: jelaskan *mengapa* sesuatu salah dengan istilah yang dipahami mahasiswa tingkat awal, lalu tunjukkan langkah perbaikannya (rumus, contoh hitungan, kolom tabel). Overclaim khas laporan praktikum: "membuktikan teori", "hasil sangat akurat", "sesuai dengan teori" tanpa angka galat.
 
 Ikuti [kontrak v1.2.1](../SKILL.md#aturan-keras) untuk bahasa ID/EN, bukti majemuk, lampiran, batas M/O/m 7/10/10, larangan menyimpulkan ketiadaan aksi dari diamnya teks, dan checklist GFM. Ambang etik fatal berlaku lintas mode.
+
+## Penerapan lintas metode
+
+Hormati batas modul dan jumlah pengamatan yang diizinkan. Bila tugas interpretatif, nilai penalaran dan atribusi sumber. Minta ketidakpastian hanya untuk pengukuran relevan.

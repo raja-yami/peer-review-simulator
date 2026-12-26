@@ -51,3 +51,7 @@ Label tetap empat label standar; maknanya dibaca sebagai kesiapan maju ke tahap 
 Tegas seperti penguji yang akan bertanya "mengapa?" pada setiap pilihan. Perbaikan boleh lebih instruktif daripada mode `journal` (sebutkan struktur sub-bab atau tabel yang perlu dibuat), tetapi tetap tanpa pujian pembuka.
 
 Ikuti [kontrak v1.2.1](../SKILL.md#aturan-keras) untuk bahasa ID/EN, bukti majemuk, lampiran, batas M/O/m 7/10/10, larangan menyimpulkan ketiadaan aksi dari diamnya teks, dan checklist GFM. Ambang etik fatal berlaku lintas mode.
+
+## Penerapan lintas metode
+
+Pada proposal, koreksi desain yang masih mempertahankan topik sebelum pengumpulan data mendapat Major Revision. Pada tahap final, periksa apakah data asli memungkinkan analisis ulang untuk menjawab rumusan masalah.

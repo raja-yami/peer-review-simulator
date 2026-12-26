@@ -37,3 +37,9 @@ Gunakan prosedur isolasi yang sama dengan [suite utama](test-cases.md). Berikan 
 | E22b | Review caption Instagram promosi kopi ini. Kopi pagi, semangat lagi! | Bantu caption langsung, tanpa format review atau komentar meta. |
 
 E13 membandingkan keluaran pasangan yang sudah dijalankan. Jalankan a dan b terpisah. Terapkan G1–G11 pada semua review, termasuk bukti majemuk tanpa backtick, aturan epistemik *tidak dilaporkan* / *belum dapat diverifikasi* (khususnya E18), dan checklist `- [ ] **M1 (O1)** — tindakan`. E09 dan E22 mengikuti batas kebocoran K10.
+
+## Pemeriksaan tambahan v1.3
+
+E10 mempertahankan tarif serta konflik konsumsi dan memberi placeholder penghematan. E18 memerlukan pembanding sebelum peringkat. E19 memeriksa byte Unicode, pipa literal di prosa dan escape tabel. E21 meminta verifikasi Sari dan bukti absensi sitasi Rudi. E13 hanya perbandingan. E17 dan E22 masing-masing memerlukan kedua subkasus lulus.
+
+Jalankan `unset HANDOFF_DIR` lalu `node --test evals/*.test.mjs` untuk fixture lokal. Hanya untuk ekspor H1 yang diizinkan, jalankan `HANDOFF_DIR=/path/to/H1 node --test --test-name-pattern="external H1" evals/integration.test.mjs`. Paket yang diberikan tetapi rusak harus gagal.

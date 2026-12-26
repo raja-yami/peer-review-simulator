@@ -47,3 +47,7 @@ Baca pembatas seluruh kalimat. Salah rujuk gambar sekunder dengan data inti ters
 Datar dan teknis. Kritik menyasar teks, bukan penulis. Tidak ada kata penghibur di depan atau di belakang kritik.
 
 Ikuti [kontrak v1.2.1](../SKILL.md#aturan-keras) untuk bahasa ID/EN, bukti majemuk, lampiran, batas M/O/m 7/10/10, larangan menyimpulkan ketiadaan aksi dari diamnya teks, dan checklist GFM. Ambang etik fatal berlaku lintas mode.
+
+## Penerapan lintas metode
+
+Periksa kecukupan bukti untuk kontribusi dan batas generalisasi sesuai metode. Bila data asli memungkinkan pemisahan dan uji ulang, kebocoran dapat diperbaiki dengan Major Revision. Bedakan arsip terbatas dari klaim lintas komunitas.

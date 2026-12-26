@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.3 — 26 Desember 2026
+
+- Full dua pass dengan Handoff v1, kutipan byte asli dan verifier Node 24. Rumus mendukung sqrt, abs, ln, log10, exp dan round. Aturan opsional memakai `--bounds custom-bounds.json`.
+- Agent mengoreksi hanya draf pada exit 1, maksimal dua retry. Fallback mencatat Variable Ledger tanpa menyatakan verifikasi Node.
+- Empat arketipe metode, paket evaluasi `--hybrid` dan regresi sintetis. [Scorecard](evals/runs/v1.3/scorecard.md) memisahkan hasil lokal dari inferensi dan ekspor nyata.
+
 ## v1.2.1 — 20 Desember 2026
 
 Perbaikan pasca-audit 3 putaran (tercatat di [`revisi satu.md`](revisi%20satu.md)). Artefak historis `evals/runs/v1.1/` dan `evals/runs/v1.2/` dipertahankan tanpa diubah.

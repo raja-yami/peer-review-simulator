@@ -1,6 +1,6 @@
 # Reviewer #2 Simulator (`peer-review-simulator`)
 
-Agent Skill **Level 2** (v1.2.1) untuk meninjau naskah jurnal, proposal, skripsi, tesis, atau laporan praktikum. Instruksi inti memuat kontrak bukti dan perhitungan ulang. Rubrik per jenjang dan cek domain tersedia di `references/`. Pertanyaan konsep, proofreading, dan terjemahan tanpa review mengikuti jalur *Silent Bypass*.
+Agent Skill **Level 2** (v1.3) untuk meninjau naskah jurnal, proposal, skripsi, tesis, atau laporan praktikum. Instruksi inti memuat kontrak bukti dan perhitungan ulang. Rubrik per jenjang dan cek domain tersedia di `references/`. Pertanyaan konsep, proofreading, dan terjemahan tanpa review mengikuti jalur *Silent Bypass*.
 
 ---
 
@@ -153,7 +153,7 @@ Lihat [baseline v1.0 dan protokol utama](evals/test-cases.md), [kasus tambahan](
 
 ```text
 peer-review-simulator/
-├── SKILL.md                          # Instruksi utama skill v1.2.1 (format Agent Skills)
+├── SKILL.md                          # Instruksi utama skill v1.3 (format Agent Skills)
 ├── README.md                         # Dokumentasi arsitektur, kompatibilitas, dan instalasi
 ├── CHANGELOG.md                      # Pemetaan revisi R1–R20
 ├── references/
@@ -174,3 +174,101 @@ peer-review-simulator/
         ├── draft-coursework-lab.md   # Fixture laporan praktikum fisika dengan salah hitung
         └── draft-solid-clean.md      # Fixture naskah kuat (uji anti-fabrikasi)
 ```
+
+## Verifikasi lokal dua pass (v1.3)
+
+Gunakan Node 24 dari root repo. Tidak perlu npm, model, atau jaringan.
+Pass 1 disimulasikan oleh [draf JSON buatan tangan](evals/fixtures/review-draft.json).
+Pass 2 memeriksa draf dan menghasilkan Markdown UTF-8 LF. Gunakan nama keluaran
+baru di luar paket. Verifier menolak penimpaan file yang sudah ada.
+
+```bash
+unset HANDOFF_DIR
+node --test evals/*.test.mjs
+d=evals/fixtures/hybrid
+work=$(mktemp -d)
+node scripts/verify-and-render.mjs --handoff "$d" --draft evals/fixtures/review-draft.json --out "$work/review.md"
+node evals/check-review.mjs "$work/review.md" "$d/manuscript.md"
+node scripts/verify-and-render.mjs --handoff "$d" --draft evals/fixtures/review-draft.json --out "$work/replay.md"
+cmp "$work/review.md" "$work/replay.md"
+```
+
+Kode keluar 0 berarti review valid, termasuk review kritis. Kode 1 menunjukkan
+kesalahan draf dan 2 menunjukkan masalah input, konfigurasi atau I/O.
+Baca `code` dan `id` di stderr. Agent memeriksa file hasil setelah exit 0. Hanya exit 1 mengizinkan
+perbaikan pada `review-draft.json`, maksimal dua retry dengan perintah sama.
+Setelah tiga kegagalan laporkan kode, ID dan jumlah percobaan. Exit 2 atau
+kegagalan lain menghentikan proses segera. Jangan mengubah sumber atau aturan.
+
+### Aturan pengguna dan Fallback
+
+Tambahkan `--bounds custom-bounds.json` di luar paket bila ada rujukan.
+[Contoh sintetis](evals/fixtures/custom-bounds.json) memakai JSON dengan
+`version` 1 dan array `rules`. Setiap aturan membutuhkan `quantity`, `basis`,
+`context`, `unit`, `source` dan angka finite `min` ≤ `max`. Pada fakta yang
+sesuai, isi tiga field pertama secara eksplisit. Unit yang didukung adalah
+mm/cm/m/km, g/kg, s/min/h, mL/L, fraksi/%, dan poin persentase terpisah.
+Pencocokan persis dengan konversi sejenis menghasilkan permintaan verifikasi
+bersumber jika nilai di luar rentang. Vonis tetap. Tidak ada ambang bawaan.
+
+Full menggunakan paket dan Node. Fallback untuk teks langsung atau ketika
+prasyarat Full tidak tersedia mencatat Variable Ledger setelah tiga kalimat
+rasional, sebelum temuan. Jangan mengklaim pemeriksaan Node pada Fallback.
+Gunakan satu [arketipe metode](references/domain-checks.md) dan, untuk metode
+campuran, satu pemeriksaan tambahan.
+
+### Evaluasi v1.3
+
+```bash
+unset HANDOFF_DIR
+run=$(mktemp -d)
+node evals/prepare-inputs.mjs "$run/legacy"
+node evals/prepare-inputs.mjs "$run/hybrid" --hybrid
+```
+
+Keduanya menghasilkan 29 paket per profil. Mode hybrid menyisipkan kontrak
+Pass 1 untuk Full dan instruksi ledger untuk Fallback pada kasus review.
+Gunakan direktori evaluator hanya untuk penilaian. Lihat
+[scorecard v1.3](evals/runs/v1.3/scorecard.md) untuk pemisahan simulasi
+lokal, kepatuhan model, dan smoke test eksternal.
+
+### Paket Handoff v1
+
+Simpan persis tiga file reguler UTF-8 LF tanpa BOM seperti di
+[fixture fisika](evals/fixtures/hybrid). Pertahankan LF saat checkout.
+`manuscript.md` memuat blok bertag. Offset `locations` dalam
+`preflight-audit.json` menghitung byte dari nol sebelum tanda kurung pembuka.
+`claim-packets.jsonl` boleh kosong. Cakupan hanya menghitung kalimat bersitasi
+yang diekstrak. Batas bawaan 40 klaim, minimum enam kata isi, dan filter
+kutipan dominan berlaku saat ekspor. Nilai nol untuk `max_claims` meniadakan
+pemotongan setelah filter. Periksa `privacy_warnings` sebelum berbagi data.
+Verifier lokal tidak mengunggah apa pun.
+
+### Menyiapkan draf
+
+- Ikuti field contoh. Gunakan `language` berupa `id` atau `en`, satu kalimat
+  per elemen `summary`, dan ID berurutan per kelompok M, O, m. Setiap ID
+  memiliki satu status di `epistemic_status`. Gunakan `REPORTED`,
+  `NOT_REPORTED`, `EXPLICITLY_NOT_DONE`, `CONTRADICTED` atau `UNKNOWN`.
+  Untuk absensi isi `missing` dan `expected_section`. Kosongkan `anchor`
+  jika seluruh bukti berupa absensi. Hubungkan O melalui `linked_major_ids`.
+- Pilih kutipan satu baris hingga 40 kata dalam satu blok. Byte eksak
+  diprioritaskan. Jika perlu, isi `occurrence` mulai 1. Pencarian cadangan
+  menyamakan spasi Unicode, tanda minus dan tanda kutip. Hasil tetap diambil
+  dari sumber. Gunakan `[...]` untuk penghilangan berurutan. Rujuk PDF melalui
+  `evidence_ids` agar halaman diambil dari paket.
+- Simpan nilai desimal mesin bertitik dalam string. `fact_ledger` dan
+  `calculations` boleh kosong. Gunakan `compare_key` dengan field `variable`,
+  `entity`, `time`, `scenario`, `denominator`, `role` untuk membandingkan
+  interval pembulatan antarblok. Konteks tidak lengkap atau satuan asing
+  menghasilkan `needs_review`. Rujuk kedua fakta yang bertentangan dalam
+  `fact_ids` pada temuan tanpa memilih pemenang.
+- Tulis satu entri per langkah. Ekspresi memakai satuan asli, ID fakta,
+  kurung, operator `+ - * / ^`, serta `sqrt`, `abs`, `ln`, `log10`, `exp`,
+  `round`. Konversikan satuan eksplisit satu kali. `reported` adalah hasil
+  reviewer dengan `decimals` 0–8. Gunakan `source_fact_id` untuk membandingkan
+  angka naskah dalam satuan yang sama dan rujuk selisih melalui `fact_ids`.
+- Lampiran opsional memakai `appendices` berupa daftar objek `name` dan
+  `text`. Berikan placeholder deskriptif terpisah untuk tiap nama dalam
+  `invalid_metrics`. Pola bahasa hanya memeriksa sebagian bentuk klaim.
+  Makna kutipan, kesetaraan konteks, dan dukungan sumber tetap perlu diaudit.

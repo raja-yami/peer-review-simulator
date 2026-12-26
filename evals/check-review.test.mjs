@@ -278,3 +278,12 @@ test('v1.2.1 regression: G1 hidden closing/praise, prose ellipsis, and G7/G10 au
   assert.deepEqual(appAudit.errors, []);
   assert.ok(appAudit.audit.some(a => a.check === 'G10'));
 });
+
+test('E1 hybrid: hasil render fisika mengikuti format kanonis', async () => {
+  const { verify } = await import('../scripts/verify-and-render.mjs');
+  const read = name => readFileSync(new URL('fixtures/' + name, import.meta.url));
+  const manuscript = read('hybrid/manuscript.md');
+  const review = verify(manuscript, JSON.parse(read('hybrid/preflight-audit.json')),
+    [], JSON.parse(read('review-draft.json')));
+  assert.deepEqual(checkReview(review, manuscript.toString()).errors, []);
+});

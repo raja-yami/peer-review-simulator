@@ -434,3 +434,9 @@ PASS / FAIL merujuk pembacaan literal protokol. N/A = pengecualian sesuai protok
 4. **Prioritas P2 — audit kualitas suite.** Nyatakan angka 4.200/empat kelas sebagai checkbox tersendiri (pada evaluasi ini ditambahkan sebagai penegasan syarat yang sudah tercantum di Perilaku yang Diharapkan). Ulangi semua kasus, khususnya 1, 3, 6, 7, dan 9, setelah revisi skill; bila tersedia, sertakan referensi rubrik dan jalankan beberapa replikasi dengan model pembanding dan temperature terkontrol.
 
 **Catatan:** Tidak ada perubahan terhadap teks SKILL.md maupun fixture; yang ditandai dan ditambahkan di dokumen ini hanya hasil pengujian, scorecard, penegasan satu kriteria yang sebelumnya tersurat dalam perilaku yang diharapkan, serta rekomendasi.
+
+## Protokol v1.3
+
+Jalankan `node evals/prepare-inputs.mjs DIR` untuk replay dan tambahkan `--hybrid` untuk simulasi Full Pass 1 atau Fallback dengan ledger. Pertahankan gerbang untuk K5, K10, E09 dan kedua E22. Berikan hanya folder profil kasus terkait pada sesi independen. Untuk delapan kasus lintas jurusan, kirim hanya teks `inputs[].prompt` dari `fixtures/all-majors.json`. Simpan `evaluator` terpisah.
+
+Mulai dengan K1, K2, K3, K4, K6, K8, K9, E10, E18, E19 dan E21 pada kedua profil. Periksa perbaikan sebelum menjalankan K1–K10, E05–E22 dan delapan input baru. Nilai 11/11 historis, 8/8 baru, nol blocker palsu dan minimal 27/28 per profil sebagai target internal. Laporkan hasil teknis, semantik, bypass, abstain dan false positive secara terpisah. Simpan hasil pertama serta setelah koreksi. Jangan menyimpulkan akurasi populasi dari simulasi.

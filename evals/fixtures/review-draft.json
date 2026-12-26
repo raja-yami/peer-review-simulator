@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "mode": "coursework",
+  "stage": "unknown",
+  "archetype": "stem-experimental",
+  "language": "id",
+  "domain": "Fisika",
+  "verdict": "Major Revision",
+  "summary": [
+    "Laporan menyajikan panjang tali dan periode ayunan.",
+    "Ketidakpastian panjang tidak dilaporkan.",
+    "Pembaca memerlukan informasi ini untuk menilai ketelitian percepatan gravitasi."
+  ],
+  "fact_ledger": [
+    {"id":"L","location":"P001","anchor":"50 cm","value":"50","unit":"cm","compare_key":null},
+    {"id":"T","location":"P001","anchor":"1,42 s","value":"1.42","unit":"s","compare_key":null}
+  ],
+  "calculations": [
+    {"id":"A1","expr":"4*3.14^2*(L/100)/T^2","reported":"9.7794","decimals":4,"unit":"m/s²"}
+  ],
+  "epistemic_status": {"M1":"NOT_REPORTED"},
+  "findings": [
+    {
+      "id":"M1","location":"P001","anchor":"L = 50 cm.",
+      "missing":["ketidakpastian panjang"],"expected_section":"Hasil",
+      "title":"Ketelitian panjang tali",
+      "problem":"Nilai panjang disajikan tanpa rentang ketidakpastian.",
+      "impact":"Kontribusi galat panjang terhadap percepatan gravitasi belum dapat dinilai.",
+      "action":"Laporkan resolusi alat dan ketidakpastian panjang.",
+      "linked_major_ids":[]
+    }
+  ]
+}

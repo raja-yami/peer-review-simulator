@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "profile": "laporan_praktikum",
+  "mode": "coursework",
+  "stage": "unknown",
+  "locations": {"P001": 0},
+  "issues": [],
+  "privacy_warnings": [],
+  "metrics": {"source_grounding_number_present_lexical": 0},
+  "coverage": {
+    "max_claims": 40, "extracted": 0, "filtered": 0, "truncated": 0,
+    "selected": 0, "source_unavailable": 0, "packets": 0,
+    "with_evidence": 0, "partial": 0, "tables_exported": 0,
+    "limitations": []
+  }
+}
