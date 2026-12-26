@@ -3,6 +3,19 @@ import assert from 'node:assert/strict';
 import { checkReview } from './check-review.mjs';
 import { readFileSync } from 'node:fs';
 
+test('Fallback ledger placement and G4', () => {
+  const ledger = '**Variable Ledger**: 1.250 (Abstrak)';
+  const valid = clean.replace('\n\nAbstrak', '\n' + ledger + '\n\nAbstrak');
+  const check = s => checkReview(s, source, undefined, { requireLedger: true });
+  assert.deepEqual(check(valid).errors, []);
+  assert.ok(check(valid).audit.some(x => x.check === 'G4'));
+  for (const s of [clean, valid.replace(ledger, '**Variable Ledger**: '),
+    valid.replace(ledger, ledger+'\n'+ledger), clean+ledger, valid.replace(ledger, '**Ledger Variabel**: x'),
+    valid.replace(/Abstrak menjelaskan.*/, ''), valid+'## Extra', valid.replace(ledger,ledger+' terima kasih')]) {
+    assert.ok(check(s).errors.length, s);
+  }
+});
+
 const source = 'The method works in one city. Reported data are provisional.\n\nTable: observed | control.';
 const clean = `## 1. Vonis Editorial
 **Vonis**: Accept · **Mode**: journal · **Domain**: transportasi

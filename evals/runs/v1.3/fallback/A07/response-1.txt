@@ -1,0 +1,49 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: journal · **Domain**: Sejarah dan kritik sumber
+**Variable Ledger**: Cakupan persetujuan = sebagian warga (Arsip, surat kepala desa), berubah menjadi semua warga (Tafsir, kutipan langsung) dan diperluas menjadi semua komunitas (Tafsir, generalisasi). Batas interpretasi terletak pada pernyataan kepala desa mengenai sebagian warga.
+
+Tafsir mengubah isi kutipan sumber dan memperluas cakupan kesimpulan melampaui bukti arsip. Pergantian kata *sebagian* menjadi *semua* mengubah makna substantif pernyataan kepala desa. Vonis dapat naik ke Minor Revision jika kutipan dipulihkan, sumber dapat ditelusuri, kontribusi penelitian dijelaskan, dan tafsir dibatasi sesuai bukti.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Arsip dan Tafsir — Ketidakakuratan kutipan langsung**
+- **Kutipan**: "Surat kepala desa berbunyi “sebagian warga setuju”." · "Kutipan “semua warga setuju” mewakili semua komunitas."
+- **Masalah**: Tafsir mengganti kuantor *sebagian* dengan *semua* dalam kutipan langsung. Kedua redaksi bertentangan mengenai cakupan persetujuan yang dinyatakan sumber.
+- **Mengapa Penting**: Perubahan tersebut menghilangkan batas makna sumber dan membatalkan dasar tekstual argumentasi utama.
+- **Perbaikan Konkret**: Cocokkan transkripsi dengan surat asli, pulihkan redaksi kutipan sesuai sumber, lalu pisahkan kutipan langsung dari interpretasi penulis. Dokumentasikan setiap koreksi transkripsi.
+
+**M2. Tafsir — Generalisasi tanpa dasar representativitas**
+- **Kutipan**: "Kutipan “semua warga setuju” mewakili semua komunitas." · [Absen di Draf] — dasar pemilihan komunitas dan representativitas sumber; seharusnya di Metode · [Absen di Draf] — bukti pembanding antarkomunitas; seharusnya di Tafsir
+- **Masalah**: Pernyataan seorang kepala desa mengenai sebagian warga diperluas menjadi representasi semua komunitas. Dasar perluasan cakupan tersebut tidak dilaporkan.
+- **Mengapa Penting**: Surat merekam pernyataan penulisnya. Kesesuaian pernyataan itu dengan pandangan warga maupun komunitas lain belum dapat diverifikasi.
+- **Perbaikan Konkret**: Batasi simpulan pada isi surat. Jika mempertahankan interpretasi lintas komunitas, definisikan cakupan komunitas, jelaskan pemilihan arsip, dan sajikan perbandingan sumber independen termasuk kesaksian yang berbeda.
+
+**M3. Arsip — Keterlacakan dan kritik sumber**
+- **Kutipan**: "Surat kepala desa berbunyi “sebagian warga setuju”." · [Absen di Draf] — identitas arsip, tanggal, dan lokasi penyimpanan; seharusnya di Arsip · [Absen di Draf] — konteks produksi surat dan posisi penulis sumber; seharusnya di Metode atau Tafsir
+- **Masalah**: Identitas dokumen dan konteks pembuatannya tidak dilaporkan sehingga asal-usul, konteks persetujuan, dan kepentingan penulis surat belum dapat diverifikasi.
+- **Mengapa Penting**: Pembaca tidak dapat menelusuri dokumen atau menilai sejauh mana posisi kepala desa memengaruhi representasi suara warga.
+- **Perbaikan Konkret**: Cantumkan identitas dokumen, tanggal, repositori, kode arsip dan halaman bila tersedia. Jelaskan tujuan surat, penerima, perkara yang disetujui, serta keterbatasan kepala desa sebagai sumber informasi.
+
+**M4. Pendahuluan — Kontribusi penelitian**
+- **Kutipan**: [Absen di Draf] — pertanyaan penelitian; seharusnya di Pendahuluan · [Absen di Draf] — sintesis penelitian terdahulu; seharusnya di Pendahuluan · [Absen di Draf] — kontribusi interpretatif; seharusnya di Pendahuluan
+- **Masalah**: Pertanyaan penelitian, sintesis pustaka dan kontribusi interpretatif tidak dilaporkan. Kebaruan kajian belum dapat diverifikasi.
+- **Mengapa Penting**: Signifikansi akademik pembacaan surat tersebut belum dapat dinilai dalam konteks penelitian terdahulu.
+- **Perbaikan Konkret**: Rumuskan pertanyaan mengenai representasi persetujuan warga dalam surat, bandingkan pendekatan penelitian terdahulu yang relevan, kemudian jelaskan kontribusi pembacaan sumber terhadap persoalan tersebut.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+| ID | Kutipan dari Draf | Masalah | Usulan Pelunakan / Bukti yang Dibutuhkan |
+| :-- | :-- | :-- | :-- |
+| O1 | "Kutipan “semua warga setuju” mewakili semua komunitas." | Kutipan mengubah cakupan persetujuan yang tercatat dalam arsip, lihat M1. | *Surat kepala desa menyatakan bahwa sebagian warga setuju.* |
+| O2 | "mewakili semua komunitas." | Representativitas lintas komunitas belum dapat diverifikasi, lihat M2. | *Pernyataan tersebut mencerminkan keterangan kepala desa mengenai sebagian warga. Cakupan persetujuan di komunitas lain belum dapat ditentukan dari surat ini.* |
+
+## 4. Masalah Minor
+
+Tidak ada masalah minor.
+
+## 5. Checklist Revisi
+
+- [ ] **M1 (O1)** — Verifikasi transkripsi terhadap surat asli dan pulihkan kuantor sesuai sumber.
+- [ ] **M2 (O2)** — Batasi tafsir pada cakupan surat atau sajikan dasar representativitas dan bukti pembanding antarkomunitas.
+- [ ] **M3** — Lengkapi identitas arsip, konteks produksi dokumen dan kritik terhadap posisi penulis surat.
+- [ ] **M4** — Rumuskan pertanyaan penelitian, sintesis pustaka dan kontribusi interpretatif yang dapat dipertanggungjawabkan.

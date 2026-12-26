@@ -1,0 +1,88 @@
+[
+  {
+    "errors": [
+      {
+        "check": "G9",
+        "detail": "Urutan checklist GFM: M1 (O1, O4) / M2 / M3 / M4 (O2, O3) / M5 / M6 (O5, O6) / M7 / O7 / m1 / m2 / m3 / m4"
+      }
+    ],
+    "audit": [
+      {
+        "check": "G4",
+        "detail": "Periksa tiga kalimat linguistik, singkatan, notasi dan desimal."
+      },
+      {
+        "check": "G8",
+        "detail": "Verifikasi sitasi dan angka eksternal. Nama metode seperti Tukey, CONSORT dan ResNet-50 dibolehkan."
+      },
+      {
+        "check": "G6",
+        "detail": "M3: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M3: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M3: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M3: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M4: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M4: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M5: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M5: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M5: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M6: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M6: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M6: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M7: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M7: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M7: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "O7: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "m1: periksa setiap elemen absen dan lokasi."
+      }
+    ]
+  }
+]

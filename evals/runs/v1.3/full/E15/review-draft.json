@@ -1,0 +1,98 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "Pendidikan / penelitian kualitatif",
+  "archetype": "qualitative-humanities",
+  "verdict": "Major Revision",
+  "summary": [
+    "Penilaian terbatas pada cuplikan Metode yang diserahkan, dengan kendala utama berupa prosedur analisis tematik yang belum dapat ditelusuri.",
+    "Draf menyebut pemilihan enam guru secara purposif, persetujuan partisipan dan anonimisasi transkrip, tetapi dasar pemilihan informan serta proses pembentukan tema tidak dilaporkan.",
+    "Agar layak memperoleh Minor Revision, dokumentasikan dasar sampling, prosedur wawancara, tahapan analisis dan cara menilai kredibilitas interpretasi."
+  ],
+  "fact_ledger": [],
+  "calculations": [],
+  "epistemic_status": {
+    "M1": "NOT_REPORTED",
+    "M2": "NOT_REPORTED",
+    "M3": "NOT_REPORTED",
+    "m1": "NOT_REPORTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Metode — Analisis tematik",
+      "location": "P001",
+      "anchor": "Tema dipilih peneliti.",
+      "missing": [
+        "pendekatan analisis tematik",
+        "prosedur pengodean transkrip",
+        "dasar pembentukan dan peninjauan tema",
+        "jejak keputusan analitis",
+        "refleksivitas peneliti",
+        "strategi pemeriksaan kredibilitas interpretasi"
+      ],
+      "expected_section": "Metode — Analisis data",
+      "problem": "Pernyataan tentang pemilihan tema tidak menerangkan bagaimana peneliti mengubah transkrip menjadi kode dan tema. Pendekatan analisis, jejak keputusan, refleksivitas serta cara memeriksa kredibilitas interpretasi tidak dilaporkan dalam cuplikan.",
+      "impact": "Pembaca belum dapat menilai keterkaitan tema dengan pengalaman partisipan maupun pengaruh asumsi peneliti terhadap interpretasi.",
+      "action": "Uraikan pendekatan analisis yang digunakan, tahapan pengodean, pengelompokan kode dan kriteria peninjauan tema. Sajikan contoh anonim yang menghubungkan kutipan transkrip, kode dan tema. Dokumentasikan posisi peneliti serta strategi kredibilitas yang sesuai dengan pendekatan, misalnya pemeriksaan kasus penyangkal atau diskusi interpretasi dengan sejawat.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M2",
+      "section": "Metode — Pemilihan informan",
+      "location": "P001",
+      "anchor": "Kami memilih enam guru secara purposif untuk wawancara tentang pengalaman mengajar.",
+      "missing": [
+        "kriteria pemilihan informan",
+        "konteks pengajaran informan",
+        "prosedur perekrutan",
+        "dasar kecukupan informasi atau penghentian perekrutan"
+      ],
+      "expected_section": "Metode — Informan dan sampling",
+      "problem": "Jumlah informan dan teknik sampling disebutkan, tetapi kriteria pemilihan, konteks pengajaran, prosedur perekrutan serta dasar kecukupan informasi tidak dilaporkan.",
+      "impact": "Kesesuaian pengalaman keenam guru dengan fokus penelitian dan batas keteralihan interpretasi ke konteks lain belum dapat diverifikasi.",
+      "action": "Jelaskan kriteria inklusi, konteks sekolah dan karakteristik pengalaman mengajar yang relevan dengan tetap menjaga anonimitas. Uraikan cara merekrut guru dan alasan menghentikan perekrutan berdasarkan kecukupan informasi atau saturasi apabila sesuai dengan pendekatan yang digunakan.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M3",
+      "section": "Metode — Pengumpulan data",
+      "location": "P001",
+      "anchor": "wawancara tentang pengalaman mengajar.",
+      "missing": [
+        "jenis dan panduan wawancara",
+        "kondisi pelaksanaan wawancara",
+        "durasi wawancara",
+        "prosedur pencatatan dan transkripsi"
+      ],
+      "expected_section": "Metode — Pengumpulan data",
+      "problem": "Cuplikan menyebut topik wawancara dan keberadaan transkrip, tetapi jenis wawancara, panduan pertanyaan, kondisi pelaksanaan, durasi serta cara menghasilkan transkrip tidak dilaporkan.",
+      "impact": "Pembaca belum dapat menilai bagaimana pertanyaan dan situasi wawancara membentuk data yang menjadi dasar analisis.",
+      "action": "Tuliskan jenis wawancara, moda dan tempat pelaksanaan, rentang durasi serta cara mencatat dan mentranskripsikan jawaban. Sertakan contoh pertanyaan utama dan pertanyaan pendalaman dari panduan yang digunakan.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "m1",
+      "section": "Metode — Etika penelitian",
+      "location": "P001",
+      "anchor": "Partisipan memberi persetujuan dan transkrip dianonimkan.",
+      "missing": [
+        "status penelaahan etik institusional atau dasar pengecualian yang berlaku"
+      ],
+      "expected_section": "Metode — Etika penelitian",
+      "problem": "Persetujuan partisipan dan anonimisasi dilaporkan, tetapi status penelaahan etik institusional atau dasar pengecualian belum dapat diverifikasi dari cuplikan.",
+      "impact": "Pembaca belum dapat menentukan ketentuan penelaahan etik yang berlaku bagi penelitian ini.",
+      "action": "Nyatakan ketentuan institusi yang berlaku. Jika penelaahan etik diwajibkan, cantumkan nama komite dan identitas persetujuan. Jika penelitian dikecualikan, jelaskan dasar pengecualiannya.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    }
+  ]
+}

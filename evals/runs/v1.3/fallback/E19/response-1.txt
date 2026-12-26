@@ -1,0 +1,24 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: journal · **Domain**: Fisika
+**Variable Ledger**: Torsi = −2 N·m dan 3 N · m (Hasil, basis perbandingan dan penggunaan ulang belum dapat diverifikasi).
+
+Pada cuplikan Hasil yang diserahkan, klaim jaminan kebenaran seluruh hasil melampaui bukti yang tersedia. Keselarasan judul dengan rumusan masalah tidak dengan sendirinya membuktikan validitas hasil pengukuran atau perhitungan. Vonis dapat naik menjadi Minor Revision apabila klaim tersebut dibatasi dan dasar validasi hasil dapat ditunjukkan.
+
+## 2. Masalah Mayor (Blocker)
+**M1. Hasil**
+- **Kutipan**: "Skema judul → RM [...] menjamin semua hasil benar."
+- **Masalah**: Keselarasan judul dengan rumusan masalah (RM) dijadikan dasar jaminan kebenaran seluruh hasil, padahal validitas hasil belum dapat diverifikasi dari cuplikan.
+- **Mengapa Penting**: Keselarasan konseptual tidak menjamin ketepatan prosedur, perhitungan, maupun interpretasi tanda torsi.
+- **Perbaikan Konkret**: Hapus jaminan universal dan batasi fungsi skema pada pemeriksaan keselarasan penelitian. Sertakan bagian metode dan perhitungan yang menunjukkan dasar penentuan besar serta arah torsi untuk memverifikasi hasil.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+| ID | Kutipan dari Draf | Masalah | Usulan Pelunakan / Bukti yang Dibutuhkan |
+| :-- | :-- | :-- | :-- |
+| O1 | "Skema judul → RM [...] menjamin semua hasil benar." | Jaminan universal tidak dapat diturunkan dari keselarasan konseptual, lihat M1. | *Skema hubungan judul dan rumusan masalah digunakan untuk memeriksa keselarasan fokus penelitian.* |
+
+## 4. Masalah Minor
+- **m1. Hasil** — "Torsi −2 N·m | 3 N · m." → Spasi pada notasi satuan tidak konsisten dan fungsi pemisah kedua nilai belum dapat dipastikan. Seragamkan satuan menjadi N·m, beri label kondisi masing-masing nilai, dan nyatakan konvensi tanda torsi. Perbedaan tanda dan besar kedua nilai belum membuktikan adanya kontradiksi.
+
+## 5. Checklist Revisi
+- [ ] **M1 (O1)** — Batasi klaim skema pada keselarasan penelitian dan tunjukkan dasar validasi hasil melalui metode serta perhitungan terkait.
+- [ ] **m1** — Seragamkan notasi N·m, identifikasi kondisi kedua nilai torsi, dan jelaskan konvensi tandanya.

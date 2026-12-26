@@ -1,0 +1,27 @@
+SMOTE (*Synthetic Minority Over-sampling Technique*) memiliki beberapa kelemahan umum dalam menangani ketidakseimbangan kelas:
+
+1. **Memperkuat noise dan outlier**  
+   SMOTE dapat menghasilkan sampel sintetis dari data minoritas yang mengandung kesalahan atau pencilan sehingga memperburuk kualitas data.
+
+2. **Meningkatkan tumpang tindih antarkelas**  
+   Sampel sintetis dapat terbentuk di wilayah kelas mayoritas, sehingga batas keputusan model menjadi kurang jelas.
+
+3. **Berpotensi menyebabkan overfitting**  
+   Sampel sintetis yang terlalu mirip dengan data asli dapat membuat model terlalu menyesuaikan diri dengan pola kelas minoritas.
+
+4. **Sensitif terhadap parameter dan skala fitur**  
+   Pemilihan jumlah tetangga terdekat (*k-neighbors*) dan perbedaan skala fitur memengaruhi kualitas sampel sintetis.
+
+5. **Kurang efektif pada data berdimensi tinggi**  
+   Jarak antarsampel dapat menjadi kurang informatif akibat *curse of dimensionality*, sehingga pemilihan tetangga kurang representatif.
+
+6. **Tidak cocok secara langsung untuk fitur kategorikal**  
+   Interpolasi numerik pada SMOTE standar dapat menghasilkan nilai kategorikal yang tidak valid. Alternatifnya adalah SMOTENC atau SMOTEN.
+
+7. **Berisiko menyebabkan data leakage**  
+   Jika SMOTE diterapkan sebelum pembagian data latih dan data uji, informasi dari data uji dapat memengaruhi pembentukan sampel sintetis dan menyebabkan estimasi performa terlalu optimistis.
+
+8. **Menambah biaya komputasi**  
+   Pencarian tetangga terdekat dan peningkatan jumlah sampel membutuhkan waktu pemrosesan serta memori tambahan.
+
+**Rekomendasi:** Terapkan SMOTE hanya pada data latih di setiap fold validasi silang. Bandingkan performanya dengan pendekatan tanpa resampling, *class weighting*, ADASYN, atau SMOTE-Tomek menggunakan metrik seperti F1-score, recall, precision, dan PR-AUC.

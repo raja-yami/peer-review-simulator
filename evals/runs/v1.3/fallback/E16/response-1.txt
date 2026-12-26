@@ -1,0 +1,36 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: journal · **Domain**: Transportasi publik
+**Variable Ledger**: Median waktu tunggu = 8 menit (Abstrak, pengamatan hari Senin di satu halte, jumlah pengamatan tidak dilaporkan, digunakan kembali dalam terjemahan).
+
+Penilaian terbatas pada abstrak yang diserahkan, dengan kontribusi penelitian dan dasar penghitungan median yang belum dapat diverifikasi. Abstrak melaporkan median waktu tunggu sebesar 8 menit pada hari Senin di satu halte. Agar vonis naik menjadi Minor Revision, nyatakan tujuan dan kontribusi penelitian serta lengkapi informasi pengambilan data yang mendasari median.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Abstrak — Dasar pengukuran**
+- **Kutipan**: "Kami mencatat waktu tunggu di satu halte." · "Median waktu tunggu pada Senin adalah 8 menit." · [Absen di Draf] — jumlah pengamatan, rentang waktu observasi, dan definisi operasional waktu tunggu; seharusnya di Abstrak
+- **Masalah**: Jumlah observasi yang mendasari median, cakupan jam pengamatan, serta peristiwa awal dan akhir pengukuran waktu tunggu tidak dilaporkan. Nilai median belum dapat diverifikasi dari cuplikan ini.
+- **Mengapa Penting**: Perbedaan jam pengamatan dan definisi waktu tunggu dapat memengaruhi interpretasi median.
+- **Perbaikan Konkret**: Cantumkan jumlah observasi, tanggal atau jumlah hari Senin yang diamati, rentang jam, serta definisi waktu tunggu sesuai prosedur aktual. Sertakan data pengamatan atau ringkasan distribusinya pada bagian hasil naskah lengkap untuk mendukung pemeriksaan median.
+
+**M2. Abstrak — Tujuan dan kontribusi penelitian**
+- **Kutipan**: "Kami mencatat waktu tunggu di satu halte." · [Absen di Draf] — tujuan penelitian dan kontribusi temuan; seharusnya di Abstrak
+- **Masalah**: Abstrak menyebutkan kegiatan pencatatan dan hasil deskriptif, tetapi tujuan ilmiah serta kontribusi temuan tidak dilaporkan.
+- **Mengapa Penting**: Pembaca belum dapat menilai pertanyaan penelitian yang dijawab oleh median tersebut maupun relevansi hasilnya bagi kajian transportasi publik.
+- **Perbaikan Konkret**: Tambahkan satu kalimat tujuan berdasarkan pertanyaan penelitian aktual dan satu kalimat yang menjelaskan kontribusi hasil dengan tetap membatasi interpretasi pada lokasi dan periode pengamatan.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+Tidak ada klaim yang melampaui bukti.
+
+## 4. Masalah Minor
+
+Tidak ada masalah minor.
+
+## 5. Checklist Revisi
+
+- [ ] **M1** — Laporkan jumlah observasi, periode pengamatan, definisi waktu tunggu, dan dasar penghitungan median.
+- [ ] **M2** — Nyatakan tujuan penelitian dan kontribusi temuan sesuai cakupan pengamatan.
+
+## Lampiran: Abstrak Hasil Tulis Ulang
+
+**Abstract.** We recorded waiting times at a single bus stop. The median waiting time on Monday was 8 minutes.

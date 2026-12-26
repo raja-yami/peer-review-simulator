@@ -1,0 +1,69 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "Pembelajaran mesin",
+  "archetype": "computational-ml",
+  "verdict": "Major Revision",
+  "summary": [
+    "Penilaian terbatas pada abstrak yang diserahkan, dengan masalah utama berupa generalisasi kinerja model dari satu halte ke semua kota.",
+    "Metrik kinerja, cakupan evaluasi lintas kota dan kontribusi model dibandingkan penelitian terdahulu tidak dilaporkan dalam abstrak.",
+    "Batasi simpulan pada cakupan evaluasi yang dapat diverifikasi, laporkan hasil kuantitatif dan nyatakan kontribusi model secara spesifik."
+  ],
+  "fact_ledger": [],
+  "calculations": [],
+  "epistemic_status": {
+    "M1": "REPORTED",
+    "M2": "NOT_REPORTED",
+    "O1": "REPORTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Abstrak",
+      "location": "P001",
+      "anchor": "Pada data dari satu halte, model kami sempurna untuk semua kota.",
+      "missing": [
+        "metrik dan nilai kinerja model",
+        "protokol evaluasi pada data uji independen",
+        "bukti evaluasi lintas kota"
+      ],
+      "expected_section": "Abstrak",
+      "problem": "Cakupan data yang dinyatakan hanya satu halte, sedangkan simpulan mencakup semua kota. Kinerja sempurna juga belum dapat diverifikasi karena metrik, nilai kinerja dan protokol evaluasi independen tidak dilaporkan dalam abstrak.",
+      "impact": "Pembaca tidak dapat menilai ketepatan model pada lokasi asal maupun kemampuan generalisasinya ke lokasi lain.",
+      "action": "Sebutkan tugas prediksi, cakupan data uji, cara pemisahan data dan nilai metrik yang relevan. Batasi simpulan pada lokasi yang benar-benar diuji. Jika mempertahankan klaim lintas kota, ringkas hasil pengujian pada kota independen yang tidak digunakan dalam pelatihan atau pemilihan model dan nyatakan batas generalisasinya.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M2",
+      "section": "Abstrak",
+      "missing": [
+        "masalah prediksi yang ditangani",
+        "kontribusi spesifik model dibandingkan pendekatan terdahulu"
+      ],
+      "expected_section": "Abstrak",
+      "problem": "Abstrak tidak melaporkan apa yang diprediksi model atau apa yang membedakan pendekatan ini dari pekerjaan terdahulu.",
+      "impact": "Pembaca tidak dapat mengidentifikasi pertanyaan penelitian maupun menilai kontribusi ilmiah yang diklaim.",
+      "action": "Tambahkan kalimat yang menyebutkan target prediksi, pendekatan pembanding yang relevan dan perbedaan metode yang menjadi kontribusi penelitian. Jika kontribusinya berupa peningkatan kinerja, sertakan hasil pembanding dengan protokol evaluasi yang sama.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O1",
+      "section": "Abstrak",
+      "location": "P001",
+      "anchor": "Pada data dari satu halte, model kami sempurna untuk semua kota.",
+      "problem": "Kata sempurna menyatakan kinerja absolut, sedangkan frasa semua kota memperluas simpulan melampaui cakupan data yang dilaporkan.",
+      "impact": "Pembaca dapat keliru menganggap model telah menunjukkan kinerja tanpa kesalahan di seluruh kota.",
+      "action": "*Pada data dari satu halte, model memperoleh [nilai metrik pada data uji] untuk [tugas prediksi]. Generalisasi ke kota lain belum dapat dipastikan berdasarkan hasil yang dilaporkan.*",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M1"
+      ]
+    }
+  ]
+}

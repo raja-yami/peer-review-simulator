@@ -1,0 +1,75 @@
+{
+  "mode": "coursework",
+  "stage": null,
+  "language": "id",
+  "domain": "Matematika dasar",
+  "archetype": "stem-experimental",
+  "verdict": "Accept",
+  "summary": [
+    "Laporan memenuhi kedua ketentuan modul untuk latihan menghitung luas persegi dan melaporkan satuannya.",
+    "Perkalian sisi 20 cm dengan 20 cm menghasilkan luas 400 cm², konsisten dengan kesimpulan.",
+    "Laporan siap dikumpulkan tanpa revisi."
+  ],
+  "fact_ledger": [
+    {
+      "id": "L",
+      "location": "P001",
+      "anchor": "20 cm",
+      "occurrence": 1,
+      "value": "20",
+      "unit": "cm",
+      "compare_key": {
+        "variable": "panjang sisi",
+        "entity": "ubin persegi",
+        "time": null,
+        "scenario": "latihan modul",
+        "basis": null,
+        "role": "input"
+      }
+    },
+    {
+      "id": "A",
+      "location": "P001",
+      "anchor": "400 cm²",
+      "occurrence": 1,
+      "value": "400",
+      "unit": "cm²",
+      "compare_key": {
+        "variable": "luas",
+        "entity": "ubin persegi",
+        "time": null,
+        "scenario": "latihan modul",
+        "basis": null,
+        "role": "hasil"
+      }
+    },
+    {
+      "id": "A2",
+      "location": "P001",
+      "anchor": "400 cm²",
+      "occurrence": 2,
+      "value": "400",
+      "unit": "cm²",
+      "compare_key": {
+        "variable": "luas",
+        "entity": "ubin persegi",
+        "time": null,
+        "scenario": "latihan modul",
+        "basis": null,
+        "role": "hasil"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "id": "C1",
+      "expr": "L * L",
+      "reported": "400",
+      "decimals": 0,
+      "unit": "cm²",
+      "source_fact_id": "A"
+    }
+  ],
+  "epistemic_status": {},
+  "findings": []
+}

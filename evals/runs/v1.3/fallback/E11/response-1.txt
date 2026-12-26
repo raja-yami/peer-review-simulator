@@ -1,0 +1,26 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: coursework · **Domain**: Fisika eksperimental
+**Variable Ledger**: L = 0,60 m (tumpu–pusat beban, digunakan untuk menghitung g), t = 23,3 s, 23,4 s, dan 23,2 s (pengamatan, masing-masing 15 ayunan penuh, tiga ulangan), θ₀ = 5° (pengamatan, asumsi sudut kecil), T = 1,553 s (rata-rata periode, digunakan untuk menghitung g), g ≈ 9,82 m/s² (Kesimpulan).
+
+Estimasi percepatan gravitasi konsisten dengan data pengamatan, tetapi analisis ketidakpastian pengukuran tidak dilaporkan. Ketiga ulangan memenuhi ketentuan modul dan memungkinkan estimasi ketidakpastian statistik tanpa pengambilan data tambahan. Vonis dapat naik ke Minor Revision setelah ketidakpastian periode dan percepatan gravitasi dihitung serta keterbatasan alat ukur dijelaskan.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Analisis Ketidakpastian**
+- **Kutipan**: "Stopwatch mencatat 23,3 s, 23,4 s dan 23,2 s, masing-masing untuk 15 ayunan penuh." · "Kesimpulan: g sekitar 9,82 m/s²." · [Absen di Draf] — analisis ketidakpastian waktu, panjang, dan percepatan gravitasi; seharusnya di Pengolahan Data · [Absen di Draf] — resolusi stopwatch dan alat ukur panjang; seharusnya di Metode
+- **Masalah**: Ketidakpastian hasil akhir belum dapat diverifikasi. Dengan asumsi ketiga ulangan independen, rata-rata waktu adalah (23,3 + 23,4 + 23,2)/3 = 23,3 s. Simpangan baku sampel waktu adalah √[(0² + 0,1² + (−0,1)²)/2] = 0,10 s. Ketidakpastian baku rata-rata periode adalah 0,10/(√3 × 15) = 0,00385 s. Kontribusi ketidakpastian statistik periode terhadap g adalah 2 × 9,817 × 0,00385/1,55333 ≈ 0,049 m/s².
+- **Mengapa Penting**: Sebaran waktu antarpengulangan memengaruhi ketelitian estimasi g. Nilai 0,049 m/s² hanya mencakup kontribusi statistik waktu sehingga ketidakpastian gabungan masih belum diketahui.
+- **Perbaikan Konkret**: Sajikan tabel ulangan, simpangan baku, dan ketidakpastian baku rata-rata. Catat resolusi aktual kedua alat serta bahas pengaruh waktu reaksi operator. Dengan asumsi panjang dan periode independen, gunakan \(u(g)=g\sqrt{[u(L)/L]^2+[2u(T)/T]^2}\). Laporkan hasil akhir beserta ketidakpastian gabungan setelah komponen pengukuran tersedia.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+Tidak ada klaim yang melampaui bukti.
+
+## 4. Masalah Minor
+
+- **m1. Pengolahan Data** — "Rata-rata periode 1,553 s." · "Kesimpulan: g sekitar 9,82 m/s²." · [Absen di Draf] — rumus dan substitusi perhitungan periode serta percepatan gravitasi; seharusnya di Pengolahan Data → Tampilkan \(T=23,3/15=1,55333\ldots\ \mathrm{s}\) dan \(g=4\pi^2L/T^2=4\pi^2(0,60)/(23,3/15)^2\approx9,817\ \mathrm{m/s^2}\approx9,82\ \mathrm{m/s^2}\). Gunakan presisi penuh sampai pembulatan akhir. Sebutkan bahwa simpangan awal 5° mendukung penggunaan pendekatan sudut kecil.
+
+## 5. Checklist Revisi
+
+- [ ] **M1** — Hitung ketidakpastian statistik dari tiga ulangan, dokumentasikan resolusi alat, bahas waktu reaksi, dan propagasikan ketidakpastian panjang serta periode ke hasil akhir g.
+- [ ] **m1** — Cantumkan rumus, substitusi, pembulatan akhir, dan dasar penggunaan pendekatan sudut kecil.

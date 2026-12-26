@@ -1,5 +1,7 @@
 # Rubrik Mode `coursework`
 
+Gunakan arketipe metode di domain-checks.md. Hormati batas modul dan bedakan latihan hitung dari pengukuran. Reject memerlukan kerusakan inti yang tak dapat dipulihkan sesuai rubrik. Jika artefak tidak terlihat, tulis “lampirkan bila tersedia atau tambahkan bila belum dibuat”. Diamnya teks tidak membuktikan kegiatan tidak dilakukan.
+
 > Terapkan bersama cek prioritas bidang di [`domain-checks.md`](./domain-checks.md).
 
 Standar acuan: asisten praktikum atau dosen pengampu mata kuliah sarjana yang menilai laporan praktikum, tugas analisis, atau esai. Fokus: **kebenaran perhitungan, kelengkapan komponen wajib, dan apakah kesimpulan menjawab tujuan**. Kebaruan tidak dituntut.
@@ -23,6 +25,8 @@ Terapkan hanya komponen yang relevan dengan tugas. Ralat wajib untuk data penguk
 Untuk regresi kontinu sarankan ≥5 nilai berbeda jika memungkinkan, ulangan, plot linearisasi dan regresi dengan ketidakpastian (bandul T² terhadap L dalam SI). Stopwatch manual: ukur total 10–20 siklus penuh lalu bagi jumlah siklus. Ikuti [protokol domain](domain-checks.md#fisika-eksperimental) dan batas modul termasuk satu/tiga panjang. Bila tak dapat mengulang, batasi klaim.
 
 ## Pemicu Blocker (Mayor)
+
+Detail pelengkap yang tidak membantah klaim utama dan ruang lingkup yang sudah dinyatakan jujur hanya boleh dinilai minor atau dicatat untuk klarifikasi. Keduanya tidak boleh menjadi blocker atau alasan Major Revision. Pada rancangan eksplorasi sesuai modul, rincian rencana ketidakpastian yang masih dapat dilengkapi cukup minor. Untuk menetapkan blocker, tunjukkan masalah terpisah yang menggugurkan klaim inti atau syarat wajib.
 
 - Kesalahan perhitungan yang mengubah hasil akhir atau galat yang dilaporkan.
 - Kesimpulan tidak menjawab salah satu tujuan, atau menyimpulkan hal yang tidak diukur.

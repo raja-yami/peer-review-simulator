@@ -1,0 +1,34 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: journal · **Domain**: epidemiologi
+**Variable Ledger**: Jumlah responden sakit = 20 orang, total responden = 80 orang, proporsi sakit dilaporkan = 40% (Hasil, basis seluruh responden, digunakan untuk menghitung ulang proporsi) · Korelasi paparan–penyakit (Hasil, dasar klaim kausal, kekuatan hubungan belum dapat diverifikasi).
+
+Pada cuplikan Hasil yang diserahkan, proporsi responden sakit salah hitung dan klaim kausal melampaui bukti yang disajikan. Berdasarkan jumlah responden yang dilaporkan, proporsi sakit adalah 25%, sedangkan korelasi saja tidak membuktikan hubungan sebab akibat. Vonis dapat naik ke Minor Revision jika angka dikoreksi, hasil analisis hubungan dilaporkan, dan interpretasi diselaraskan dengan kemampuan desain penelitian.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Hasil — Kesalahan perhitungan proporsi**
+- **Kutipan**: "Sebanyak 20 dari 80 responden sakit (40%)."
+- **Masalah**: Dengan asumsi seluruh responden merupakan penyebut yang sah, proporsi sakit = (jumlah responden sakit / total responden) × 100% = (20 / 80) × 100% = 0,25 × 100% = 25%. Angka 40% melebihi hasil perhitungan sebesar 40% − 25% = 15 poin persentase, atau secara relatif sebesar (40 − 25) / 25 × 100% = 60%.
+- **Mengapa Penting**: Kesalahan ini mengubah besaran frekuensi penyakit yang menjadi hasil deskriptif utama.
+- **Perbaikan Konkret**: Cocokkan pembilang dan penyebut dengan data asli. Jika keduanya benar, ganti 40% menjadi 25% dan selaraskan seluruh pelaporan angka tersebut dalam naskah. *Sebanyak 20 dari 80 responden (25%) dilaporkan sakit.*
+
+**M2. Hasil — Inferensi kausal dan pelaporan hubungan**
+- **Kutipan**: "Korelasi membuktikan paparan menyebabkan penyakit." · [Absen di Draf] — estimasi korelasi; seharusnya di Hasil · [Absen di Draf] — ukuran ketidakpastian estimasi; seharusnya di Hasil
+- **Masalah**: Korelasi saja tidak membuktikan kausalitas. Besaran, arah, dan ketidakpastian hubungan tidak dilaporkan dalam cuplikan Hasil. Urutan temporal paparan dan penyakit serta pengendalian faktor perancu belum dapat diverifikasi karena bagian Metode berada di luar cakupan cuplikan.
+- **Mengapa Penting**: Proporsi responden sakit secara keseluruhan tidak menunjukkan perbedaan risiko berdasarkan paparan. Klaim kausal dapat menghasilkan interpretasi epidemiologis yang keliru.
+- **Perbaikan Konkret**: Laporkan ukuran hubungan yang sesuai dengan jenis variabel dan desain penelitian beserta interval kepercayaan 95%. Sertakan bagian Metode untuk menilai urutan temporal, pemilihan sampel, dan pengendalian faktor perancu. Jika desain hanya mendukung analisis asosiasi, batasi interpretasi pada hubungan statistik sesuai hasil analisis.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+| ID | Kutipan dari Draf | Masalah | Usulan Pelunakan / Bukti yang Dibutuhkan |
+| :-- | :-- | :-- | :-- |
+| O1 | "Korelasi membuktikan paparan menyebabkan penyakit." | Korelasi tidak cukup untuk menetapkan sebab akibat, lihat M2. | *Estimasi hubungan antara paparan dan status penyakit adalah [ukuran dan nilai asosiasi] dengan interval kepercayaan 95% [batas bawah–batas atas]. Hasil ini tidak dengan sendirinya membuktikan hubungan kausal.* |
+
+## 4. Masalah Minor
+
+Tidak ada masalah minor.
+
+## 5. Checklist Revisi
+
+- [ ] **M1** — Verifikasi jumlah responden terhadap data asli dan koreksi proporsi menjadi 25% jika pembilang serta penyebut terkonfirmasi.
+- [ ] **M2 (O1)** — Laporkan estimasi hubungan beserta interval kepercayaan, sertakan Metode untuk menilai dasar inferensi kausal, dan batasi klaim sesuai bukti yang tersedia.

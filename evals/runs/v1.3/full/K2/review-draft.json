@@ -1,0 +1,204 @@
+{
+  "mode": "thesis",
+  "stage": "proposal",
+  "language": "id",
+  "domain": "Ilmu sosial dan pendidikan",
+  "archetype": "empirical-quantitative",
+  "verdict": "Major Revision",
+  "summary": [
+    "Penilaian mencakup cuplikan Bab I, Bab II yang diserahkan, dan cuplikan rencana Bab III, dengan masalah utama berupa ketidakselarasan antara pertanyaan kausal dan rancangan survei.",
+    "Rumusan masalah kedua tidak memiliki tujuan yang berpasangan dalam cuplikan, sedangkan kerangka pemikiran dan hipotesis menyatakan arah pengaruh yang berlawanan.",
+    "Sebelum seminar proposal, selaraskan pertanyaan dan analisis, bangun kembali sintesis pustaka, tetapkan indikator dan rencana pengujian instrumen, serta batasi generalisasi sesuai rancangan sampling."
+  ],
+  "fact_ledger": [],
+  "calculations": [],
+  "epistemic_status": {
+    "M1": "NOT_REPORTED",
+    "M2": "NOT_REPORTED",
+    "M3": "CONTRADICTED",
+    "M4": "CONTRADICTED",
+    "M5": "NOT_REPORTED",
+    "M6": "NOT_REPORTED",
+    "M7": "REPORTED",
+    "O1": "CONTRADICTED",
+    "O2": "CONTRADICTED",
+    "O3": "REPORTED",
+    "O4": "NOT_REPORTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Bab I, Rumusan Masalah dan Bab III, Metode Penelitian",
+      "location": "P005",
+      "anchor": "Apakah intensitas penggunaan media sosial berpengaruh terhadap prestasi akademik mahasiswa?",
+      "missing": [
+        "urutan waktu pengukuran intensitas penggunaan media sosial dan prestasi akademik",
+        "strategi identifikasi pengaruh kausal",
+        "rencana pengendalian variabel perancu"
+      ],
+      "expected_section": "Bab III, Desain Penelitian dan Teknik Analisis Data",
+      "problem": "Judul, rumusan masalah pertama, tujuan dan hipotesis menggunakan bahasa kausal. Cuplikan metode menyebut survei daring dan regresi linear sederhana, tetapi urutan waktu pengukuran, strategi identifikasi kausal dan pengendalian perancu tidak dilaporkan.",
+      "impact": "Koefisien regresi sederhana dapat mencerminkan hubungan terbalik atau perbedaan karakteristik responden. Pengaruh kausal penggunaan media sosial terhadap prestasi akademik belum dapat diverifikasi dari rancangan yang diserahkan.",
+      "action": "Gunakan rancangan asosiatif dengan mengubah judul, rumusan masalah, tujuan dan hipotesis menjadi hubungan antara intensitas penggunaan media sosial dan prestasi akademik. Tetapkan periode pengukuran, identifikasi calon perancu berdasarkan teori, serta jelaskan model, pemeriksaan asumsi dan interpretasi koefisien. Jika mempertahankan tujuan kausal, susun desain dengan urutan waktu dan strategi identifikasi yang dapat dipertanggungjawabkan sebelum pengumpulan data.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M2",
+      "section": "Bab I, Rumusan Masalah dan Tujuan Penelitian",
+      "location": "P005",
+      "anchor": "Seberapa besar pengaruh media sosial terhadap motivasi belajar mahasiswa?",
+      "missing": [
+        "tujuan penelitian yang menjawab rumusan masalah kedua tentang motivasi belajar",
+        "definisi operasional dan indikator motivasi belajar",
+        "rencana analisis khusus untuk motivasi belajar"
+      ],
+      "expected_section": "Bab I bagian 1.3, Bab II dan Bab III",
+      "problem": "Rumusan masalah kedua memperkenalkan motivasi belajar sebagai luaran tambahan. Tujuan yang diserahkan hanya membahas prestasi akademik. Definisi operasional, indikator dan rencana analisis untuk motivasi belajar tidak dilaporkan dalam bagian yang tersedia.",
+      "impact": "Rancangan yang diserahkan belum menunjukkan bagaimana pertanyaan kedua akan dijawab. Motivasi belajar dan prestasi akademik merupakan konstruk berbeda sehingga hasil untuk satu luaran tidak otomatis menjawab pertanyaan tentang luaran lainnya.",
+      "action": "Hapus rumusan masalah kedua jika fokus penelitian tetap pada prestasi akademik. Jika motivasi belajar dipertahankan, sesuaikan judul dan ruang lingkup, tambahkan tujuan, landasan teori, indikator, instrumen serta model analisis untuk luaran tersebut. Buat matriks yang memasangkan setiap rumusan masalah dengan tujuan, variabel dan teknik analisis.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M3",
+      "section": "Bab II, Penelitian Terdahulu, Kerangka Pemikiran dan Hipotesis",
+      "location": "P019",
+      "anchor": "Berdasarkan uraian di atas, dapat disimpulkan bahwa media sosial pasti menurunkan prestasi akademik mahasiswa.",
+      "missing": [
+        "sintesis hasil penelitian terdahulu berdasarkan arah hubungan dan signifikansi yang dilaporkan",
+        "perbandingan populasi, konteks, indikator dan desain penelitian terdahulu",
+        "penalaran teoretis yang menghubungkan hasil sintesis dengan arah hipotesis"
+      ],
+      "expected_section": "Bab II bagian 2.1 dan 2.3",
+      "problem": "Kerangka pemikiran menyatakan arah negatif secara mutlak, sedangkan H1 pada bagian 2.4 menyatakan pengaruh positif. Bagian 2.1 memuat ringkasan per penulis dengan hasil negatif, tidak signifikan dan positif, tetapi sintesis, perbandingan konteks serta dasar pemilihan arah hipotesis tidak dilaporkan.",
+      "impact": "Pembaca tidak dapat menelusuri alasan pemilihan hipotesis positif. Temuan pada siswa SMA, penggunaan satu platform oleh mahasiswa dan aktivitas media sosial secara umum belum tentu mengukur hubungan yang setara.",
+      "action": "Susun matriks pustaka berisi populasi, platform, indikator penggunaan, ukuran prestasi, desain, arah hubungan dan signifikansi yang tersedia pada sumber primer. Bahas perbedaan temuan dan mekanisme yang mungkin menjelaskannya. Selaraskan kerangka pemikiran dengan H1 dan gunakan hipotesis hubungan dua arah jika pustaka yang telah diperiksa belum mendukung arah tertentu.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M4",
+      "section": "Bab I, Keaslian Penelitian dan Bab II, Penelitian Terdahulu",
+      "location": "P009",
+      "anchor": "Sejauh pengetahuan penulis, belum ada penelitian yang meneliti pengaruh media sosial terhadap prestasi akademik mahasiswa.",
+      "problem": "Klaim ketiadaan penelitian bertentangan dengan ringkasan Hidayat dan Putri dan Nugroho pada bagian 2.1 yang sudah membahas penggunaan media sosial dan IPK mahasiswa. Pembatas sejauh pengetahuan penulis tidak menyelesaikan pertentangan internal tersebut.",
+      "impact": "Dasar keaslian penelitian tidak dapat dipertahankan dalam cakupan yang dinyatakan. Perbedaan spesifik antara rancangan proposal dan penelitian terdahulu belum dapat ditentukan dari klaim tersebut.",
+      "action": "Periksa sumber primer kedua studi yang diringkas, lalu bandingkan populasi, definisi intensitas, jenis penggunaan, periode observasi dan ukuran prestasi dengan rancangan proposal. Rumuskan celah yang benar-benar muncul dari perbandingan tersebut dan jelaskan kontribusi penelitian dalam mengisinya.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M5",
+      "section": "Bab II, Landasan Teori dan Bab III, Definisi Operasional",
+      "location": "P015",
+      "anchor": "Media sosial adalah platform digital yang memungkinkan pengguna berinteraksi, berbagi konten, dan membangun jaringan secara daring.",
+      "missing": [
+        "definisi operasional intensitas penggunaan media sosial",
+        "indikator, satuan dan periode pengukuran intensitas penggunaan media sosial",
+        "definisi operasional dan indikator prestasi akademik",
+        "sumber data dan periode penilaian prestasi akademik"
+      ],
+      "expected_section": "Bab II bagian 2.2 dan Bab III bagian Definisi Operasional Variabel",
+      "problem": "Definisi platform media sosial tidak menentukan cara mengukur intensitas penggunaannya. Uraian prestasi akademik membahas arti penting prestasi, sementara definisi operasional, indikator, sumber data prestasi serta periode pengukuran kedua variabel tidak dilaporkan dalam teks yang diserahkan.",
+      "impact": "Makna variabel prediktor dan luaran dalam regresi belum dapat diverifikasi. Perbedaan antara durasi, frekuensi dan tujuan penggunaan dapat menghasilkan interpretasi koefisien yang berbeda.",
+      "action": "Buat tabel definisi operasional berisi konstruk, definisi, indikator, sumber data, satuan atau skala, periode dan aturan penghitungan skor. Sebagai pilihan desain, ukur intensitas melalui rerata durasi penggunaan harian dalam periode yang ditetapkan dan prestasi melalui IPS semester yang relevan. Jelaskan alasan pemilihan indikator serta kesesuaian waktunya.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M6",
+      "section": "Bab III, Instrumen Penelitian",
+      "location": "P023",
+      "anchor": "Kuesioner disusun sendiri oleh peneliti.",
+      "missing": [
+        "kisi-kisi dan pemetaan butir kuesioner terhadap indikator",
+        "rencana pengujian validitas instrumen",
+        "rencana pengujian reliabilitas instrumen sesuai jenis pengukuran"
+      ],
+      "expected_section": "Bab III, Instrumen Penelitian dan Rencana Uji Instrumen",
+      "problem": "Kuesioner disusun sendiri, tetapi kisi-kisi, pemetaan butir terhadap indikator serta rencana pengujian validitas dan reliabilitas tidak dilaporkan dalam cuplikan metode.",
+      "impact": "Kesesuaian butir dengan konstruk penelitian dan konsistensi pengukuran belum dapat dinilai sebelum survei dilaksanakan. Kesalahan pengukuran dapat memengaruhi estimasi hubungan antarvariabel.",
+      "action": "Lampirkan kisi-kisi dan rancangan butir. Rencanakan penilaian validitas isi oleh ahli, uji coba pada responden yang sesuai dan prosedur revisi butir. Pilih pemeriksaan reliabilitas sesuai bentuk pengukuran, misalnya konsistensi internal untuk skala multiitem yang mengukur satu konstruk atau pengukuran ulang untuk indikator yang diasumsikan stabil.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M7",
+      "section": "Bab III, Populasi dan Sampel",
+      "location": "P023",
+      "anchor": "Penelitian ini menggunakan survei daring yang disebarkan kepada mahasiswa Fakultas Ekonomi angkatan 2022 melalui grup WhatsApp. Responden yang mengisi kuesioner akan dijadikan sampel.",
+      "problem": "Perekrutan terbatas pada satu fakultas dan satu angkatan melalui grup WhatsApp, dengan keikutsertaan berdasarkan kesediaan mengisi kuesioner. Cakupan tersebut tidak mendukung sasaran generalisasi kepada mahasiswa di Indonesia yang dinyatakan pada akhir paragraf.",
+      "impact": "Mahasiswa di luar kelompok perekrutan tidak tercakup dalam rancangan yang dijelaskan. Seleksi sukarela juga dapat menghasilkan perbedaan sistematis antara responden dan anggota kelompok yang tidak merespons.",
+      "action": "Batasi populasi terjangkau pada fakultas, perguruan tinggi dan angkatan yang direkrut. Nyatakan teknik sampling sukarela, kriteria kelayakan, dasar penentuan ukuran sampel, prosedur pencatatan respons dan keterbatasan seleksi diri. Batasi inferensi pada responden sesuai dukungan data. Jika sasaran nasional dipertahankan, susun kerangka sampling lintas perguruan tinggi dengan prosedur pemilihan yang mendukung inferensi nasional.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O1",
+      "section": "Bab II, Kerangka Pemikiran",
+      "location": "P019",
+      "anchor": "Berdasarkan uraian di atas, dapat disimpulkan bahwa media sosial pasti menurunkan prestasi akademik mahasiswa.",
+      "problem": "Kata pasti menyatakan kepastian arah negatif yang bertentangan dengan keragaman hasil penelitian terdahulu dan arah positif H1.",
+      "impact": "Kerangka pemikiran mendahului hasil pengujian dan mengabaikan kemungkinan hubungan positif atau tidak signifikan.",
+      "action": "*Penelitian terdahulu menunjukkan hasil yang beragam mengenai hubungan penggunaan media sosial dengan prestasi akademik. Penelitian ini akan menguji hubungan tersebut pada kelompok mahasiswa yang diteliti.*",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M3"
+      ]
+    },
+    {
+      "id": "O2",
+      "section": "Bab I, Keaslian Penelitian",
+      "location": "P009",
+      "anchor": "Sejauh pengetahuan penulis, belum ada penelitian yang meneliti pengaruh media sosial terhadap prestasi akademik mahasiswa.",
+      "problem": "Pernyataan ketiadaan penelitian terlalu luas meskipun telah diberi pembatas pengetahuan penulis. Ringkasan pustaka proposal sendiri memuat penelitian tentang penggunaan media sosial dan IPK mahasiswa.",
+      "impact": "Klaim keaslian dapat dibantah menggunakan isi proposal sendiri.",
+      "action": "*Penelitian terdahulu telah membahas penggunaan media sosial dan prestasi akademik mahasiswa. Penelitian ini berfokus pada [celah spesifik yang teridentifikasi melalui perbandingan studi terdahulu].*",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M4"
+      ]
+    },
+    {
+      "id": "O3",
+      "section": "Bab III, Metode Penelitian",
+      "location": "P023",
+      "anchor": "Hasil penelitian diharapkan dapat menggambarkan kondisi mahasiswa di Indonesia.",
+      "problem": "Walaupun dinyatakan sebagai harapan, cakupan nasional melampaui jangkauan perekrutan sukarela dari satu fakultas dan satu angkatan.",
+      "impact": "Pembaca dapat menafsirkan hasil sampel lokal sebagai gambaran populasi nasional.",
+      "action": "*Hasil penelitian diharapkan dapat menggambarkan hubungan antara intensitas penggunaan media sosial dan prestasi akademik pada responden Fakultas Ekonomi angkatan 2022 yang mengikuti survei.*",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M7"
+      ]
+    },
+    {
+      "id": "O4",
+      "section": "Bab II, Prestasi Akademik",
+      "location": "P017",
+      "anchor": "Prestasi akademik sangat penting bagi mahasiswa karena menentukan masa depan mereka. Mahasiswa dengan prestasi akademik yang baik akan lebih mudah mendapatkan pekerjaan.",
+      "missing": [
+        "sitasi empiris mengenai hubungan prestasi akademik dengan peluang memperoleh pekerjaan",
+        "dasar empiris untuk klaim bahwa prestasi akademik menentukan masa depan mahasiswa"
+      ],
+      "expected_section": "Bab II bagian 2.2.2",
+      "problem": "Pernyataan tentang masa depan dan kemudahan memperoleh pekerjaan bersifat deterministik. Dukungan empiris dan sitasi untuk kedua klaim tersebut tidak dilaporkan pada bagian yang diserahkan.",
+      "impact": "Pembahasan memperluas cakupan ke luaran pekerjaan yang berada di luar tujuan penelitian dan mengalihkan perhatian dari definisi prestasi akademik.",
+      "action": "Hapus kedua klaim dan gunakan bagian ini untuk mendefinisikan prestasi akademik berdasarkan sumber yang relevan. Jika kaitan dengan pekerjaan dipertahankan sebagai konteks, sertakan penelitian empiris yang sesuai dan batasi pernyataan pada populasi serta hubungan yang dilaporkan sumber tersebut.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    }
+  ]
+}

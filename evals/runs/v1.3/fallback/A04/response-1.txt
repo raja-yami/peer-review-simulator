@@ -1,0 +1,26 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: journal · **Domain**: pembelajaran mesin
+**Variable Ledger**: N_asli = 4.200 citra (Metode, seluruh populasi sebelum pembagian data), N_latih_aug = 12.600 citra (Hasil, set latih setelah augmentasi), N_latih_asli = tidak dilaporkan (Metode, diperlukan sebagai penyebut faktor augmentasi).
+
+Penilaian terbatas pada cuplikan Metode dan Hasil, dengan prosedur augmentasi yang belum dapat direproduksi dari informasi yang tersedia. Jumlah 4.200 dan 12.600 citra memiliki basis berbeda sehingga tidak menunjukkan kontradiksi maupun membuktikan faktor augmentasi tiga kali. Vonis dapat naik ke Minor Revision apabila inventaris pembagian data dan prosedur augmentasi memungkinkan rekonstruksi jumlah akhir set latih.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Metode dan Hasil — Reproduksibilitas pembagian data dan augmentasi**
+- **Kutipan**: "Populasi asli 4.200 citra." · "Split per pasien sebelum augmentasi khusus train." · "Set latih setelah augmentasi berisi 12.600 citra." · [Absen di Draf] — jumlah citra dan pasien pada setiap subset sebelum augmentasi; seharusnya di Metode · [Absen di Draf] — jenis transformasi, parameter dan mekanisme pembentukan citra hasil augmentasi; seharusnya di Metode · [Absen di Draf] — rincian jumlah citra asli dan sintetis dalam set latih akhir; seharusnya di Hasil
+- **Masalah**: Pembagian berdasarkan pasien sebelum augmentasi khusus data latih dilaporkan, tetapi jumlah citra latih asli dan prosedur augmentasi tidak dilaporkan dalam cuplikan. Rasio 12.600 citra / 4.200 citra = 3 merupakan perbandingan set latih setelah augmentasi terhadap seluruh populasi asli. Faktor penggandaan set latih yang relevan adalah 12.600 / N_latih_asli dan belum dapat diverifikasi.
+- **Mengapa Penting**: Pembaca tidak dapat merekonstruksi pembentukan 12.600 citra atau memeriksa konsistensi inventaris setiap subset. Perbedaan kedua angka tersebut sendiri tidak membuktikan kebocoran data.
+- **Perbaikan Konkret**: Sajikan tabel jumlah pasien unik dan citra asli per subset, dengan total citra asli 4.200 apabila seluruh populasi dialokasikan. Dokumentasikan aturan pembagian pasien, transformasi beserta parameternya, jumlah citra yang dihasilkan, serta apakah citra asli dipertahankan. Rekonsiliasi jumlah citra latih asli yang dipertahankan dan citra sintetis hingga mencapai 12.600. Jika rincian tersebut tersedia di bagian lain naskah, sertakan bagian terkait untuk pemeriksaan.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+Tidak ada klaim yang melampaui bukti.
+
+## 4. Masalah Minor
+
+- **m1. Metode** — "Split per pasien sebelum augmentasi khusus train." → Seragamkan istilah teknis dalam bahasa Indonesia. *Data dibagi berdasarkan pasien sebelum augmentasi diterapkan secara eksklusif pada set latih.*
+
+## 5. Checklist Revisi
+
+- [ ] **M1** — Sajikan inventaris pasien dan citra per subset, dokumentasikan prosedur augmentasi, dan rekonsiliasi jumlah akhir 12.600 citra menggunakan jumlah citra latih asli sebagai basis.
+- [ ] **m1** — Seragamkan istilah *split* dan *train* menjadi pembagian data dan set latih.

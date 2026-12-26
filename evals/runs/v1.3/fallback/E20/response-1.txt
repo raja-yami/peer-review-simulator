@@ -1,0 +1,42 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: coursework · **Domain**: pengukuran eksperimental (bidang spesifik belum dapat ditentukan)
+**Variable Ledger**: Variabel pengukuran dan satuannya belum diketahui (Hasil, dirujuk melalui Tabel 2 dan Gambar 1), kenaikan = 80% (Kesimpulan, nilai awal, nilai akhir, dan basis persentase belum diketahui).
+
+Pada cuplikan Hasil dan Kesimpulan yang diserahkan, data pendukung simpulan utama tidak tersedia untuk diperiksa. Tabel 2 dan Gambar 1 dirujuk dalam teks, tetapi tren naik dan kenaikan sebesar 80% belum dapat diverifikasi. Vonis dapat naik menjadi Minor Revision jika data pengukuran, grafik, perhitungan persentase, dan analisis ketidakpastian disertakan serta simpulan diselaraskan dengan hasilnya.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Hasil — Ketersediaan data dan grafik**
+- **Kutipan**: "Semua data pengukuran ada di Tabel 2." · "Gambar 1 menunjukkan tren naik." · [Absen di Draf] — Tabel 2 beserta nilai, nama variabel, dan satuan pengukuran; seharusnya di Hasil · [Absen di Draf] — Gambar 1 beserta label dan satuan sumbu; seharusnya di Hasil
+- **Masalah**: Tabel dan gambar yang menjadi dasar interpretasi hasil tidak tersedia dalam cuplikan. Arah perubahan maupun hubungan antarvariabel belum dapat diverifikasi.
+- **Mengapa Penting**: Seluruh bukti pengukuran yang dirujuk diperlukan untuk memeriksa kesesuaian antara data, grafik, dan simpulan.
+- **Perbaikan Konkret**: Tabel 2 dan Gambar 1 tidak ada pada teks yang diserahkan, lampirkan bila ada di berkas asli atau tambahkan bila belum dibuat. Cantumkan nama variabel, nilai pengamatan, satuan, kondisi pengukuran, dan label sumbu yang sesuai.
+
+**M2. Hasil dan Kesimpulan — Perhitungan persentase kenaikan**
+- **Kutipan**: "Kenaikan mencapai 80%." · [Absen di Draf] — variabel yang mengalami kenaikan, nilai awal, nilai akhir, dan basis pembanding; seharusnya di Hasil · [Absen di Draf] — rumus dan substitusi perhitungan kenaikan; seharusnya di Hasil
+- **Masalah**: Angka 80% belum dapat dihitung ulang. Interpretasinya sebagai perubahan relatif atau selisih dalam poin persentase juga belum dapat ditentukan.
+- **Mengapa Penting**: Persentase tersebut merupakan satu-satunya hasil kuantitatif dalam simpulan. Kesalahan pemilihan penyebut dapat mengubah besarnya kenaikan.
+- **Perbaikan Konkret**: Identifikasi pasangan pengamatan yang dibandingkan. Jika yang dimaksud adalah kenaikan relatif dengan nilai awal positif, gunakan \(\frac{x_{\text{akhir}}-x_{\text{awal}}}{x_{\text{awal}}}\times100\%\). Tampilkan substitusi angka dari Tabel 2 beserta hasil antara dan hasil akhirnya. Jika yang dimaksud adalah selisih langsung antara dua persentase, gunakan poin persentase.
+
+**M3. Hasil — Ketidakpastian pengukuran**
+- **Kutipan**: "Semua data pengukuran ada di Tabel 2." · [Absen di Draf] — jumlah ulangan dan ukuran sebaran; seharusnya di Hasil · [Absen di Draf] — analisis ketidakpastian pengukuran dan pengaruhnya terhadap persentase kenaikan; seharusnya di Hasil atau Pembahasan
+- **Masalah**: Informasi mengenai pengulangan dan ketidakpastian tidak dilaporkan dalam cuplikan. Konsistensi kenaikan terhadap variasi pengukuran belum dapat dinilai.
+- **Mengapa Penting**: Besarnya perubahan perlu ditafsirkan dengan mempertimbangkan keterbatasan alat dan variasi hasil pengamatan.
+- **Perbaikan Konkret**: Sertakan jumlah ulangan, resolusi alat, serta rerata dan simpangan baku jika tersedia pengukuran berulang. Hitung ketidakpastian persentase kenaikan menggunakan propagasi ketidakpastian yang sesuai. Jika hanya tersedia pengukuran tunggal, jelaskan keterbatasannya dan gunakan informasi ketelitian alat yang dapat dipertanggungjawabkan.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+| ID | Kutipan dari Draf | Masalah | Usulan Pelunakan / Bukti yang Dibutuhkan |
+| :-- | :-- | :-- | :-- |
+| O1 | "Kenaikan mencapai 80%." | Besaran kenaikan belum dapat diverifikasi dari data dan perhitungan yang tersedia, lihat M1 dan lihat M2. | *Nilai [nama variabel] meningkat dari [nilai awal dan satuan] menjadi [nilai akhir dan satuan], dengan kenaikan relatif sebesar [persentase hasil perhitungan ulang].* |
+| O2 | "Gambar 1 menunjukkan tren naik." | Arah tren belum dapat diperiksa karena grafik dan data pendukung tidak tersedia dalam cuplikan, lihat M1. | Bukti yang dibutuhkan: Gambar 1 beserta data pembentuknya, identitas kedua variabel, dan rentang pengamatan yang mendukung interpretasi tren. |
+
+## 4. Masalah Minor
+
+Tidak ada masalah minor.
+
+## 5. Checklist Revisi
+
+- [ ] **M1 (O1, O2)** — Sertakan Tabel 2 dan Gambar 1 lengkap dengan variabel, satuan, kondisi pengamatan, dan label sumbu. Cocokkan tren serta klaim kenaikan dengan data dan perhitungan pada M2.
+- [ ] **M2** — Tetapkan basis pembanding, tampilkan rumus dan substitusi, hitung ulang kenaikan, lalu sesuaikan angka dalam Kesimpulan.
+- [ ] **M3** — Laporkan jumlah ulangan, ketelitian alat, sebaran data jika tersedia, serta ketidakpastian kenaikan dan batas interpretasinya.

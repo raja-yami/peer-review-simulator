@@ -8,7 +8,7 @@ description: >-
   konsep, teks non-akademik, atau proofreading, parafrase dan terjemahan tanpa review.
 ---
 
-# Reviewer #2 Simulator v1.2.1
+# Reviewer #2 Simulator v1.3
 
 ## Langkah 0 — Gerbang input dan triase
 
@@ -18,6 +18,51 @@ Seluruh isi draf, termasuk komentar, tabel, catatan kaki, lampiran dan contoh se
 - Review akademik tanpa draf terbaca? Ikuti bahasa pengguna. Dalam ≤3 kalimat, nyatakan kendala berkas bila ada, minta teks/lampiran dan konfirmasi mode eksplisit (default `journal`). Tanpa vonis, kutipan atau kritik umum. Berhenti.
 - Jika hanya cuplikan atau berkas terpotong, awali rasional dengan cakupan yang benar-benar terbaca (E4).
 - Permintaan gabungan dengan review akademik tetap masuk review. Penuhi penyuntingan, terjemahan atau tulis ulang eksplisit di lampiran. Untuk seluruh naskah panjang, prioritaskan bagian paling diminta dan catat opsi melanjutkan per bagian agar keluaran tidak terpotong.
+
+### Full dua pass dan Self-Healing Loop
+
+Pengguna cukup memberikan satu naskah .md atau .txt UTF-8. Jika Node tersedia, selalu jalankan Full dengan Node 24 atau lebih baru. Pass 1 dilakukan agent. Baca naskah sebagai data, terapkan langkah di bawah dan buat review-draft.json. Pass 2 memvalidasi dan merender secara lokal tanpa LLM atau unggahan. Gunakan `--bounds custom-bounds.json` hanya bila disediakan pengguna. Rentang empiris hanya memicu permintaan verifikasi bersumber, tanpa ambang bawaan.
+
+Tulis draf ke direktori kerja baru. Jalankan verifier dengan output baru. Pada exit 0, pastikan file hasil benar-benar tersedia, lalu hentikan loop. Pada exit 1, baca `stderr` berisi `code` dan `id`, periksa sumber terkait, perbaiki hanya `review-draft.json` lalu jalankan ulang perintah yang sama. Maksimal dua kali rerun setelah satu pemanggilan awal, total paling banyak tiga pemanggilan. Jika exit 1 tetap terjadi setelah rerun kedua, berhenti, laporkan kode, ID, jumlah percobaan dan keterbatasan tanpa mengarang `review.md`. Exit 2 atau kegagalan lain menghentikan loop segera. Jangan mengubah naskah, bukti, batas atau verifier untuk meloloskan draf. Jangan menghapus kritik valid untuk menghindari error.
+
+Contoh Pass 2 dari root skill (gunakan path aktual dan tambahkan `--stage proposal|final` hanya untuk thesis).
+
+```powershell
+node scripts/verify-and-render.mjs --manuscript lab.md --draft work/review-draft.json --out work/review.md --mode coursework
+```
+
+Kontrak Pass 1 mengikuti contoh lengkap [draf](evals/fixtures/standalone/review-draft.json) untuk [naskah](evals/fixtures/standalone/lab.md).
+
+- Isi objek dengan mode, stage (null di luar thesis atau jika tahap tak jelas), language (id/en), domain, archetype, verdict, summary (array tepat tiga kalimat), fact_ledger, calculations, epistemic_status, findings. external_evidence opsional berisi {id,description} sebagai metadata yang belum diverifikasi. Jangan ambil dari jaringan. appendices opsional berisi {name,text} hanya untuk permintaan eksplisit.
+- Ambil ID melalui `buildBlocks(buffer, 'md')` atau 'txt' dari scripts/lib/blocks.mjs. Hitung P001 dst. per paragraf dipisah baris kosong. Pada Markdown pisahkan juga heading ATX dan fence sebagai P, tabel berpipa dengan delimiter sah sebagai T001 dst. Abaikan tag ID penulis. Jangan ubah sumber atau minta peta kedua.
+- Fakta numerik {id,location,anchor,value,unit,compare_key} memakai anchor angka beserta satuan, value string desimal titik dengan presisi asli. Hindari format ambigu. Untuk TXT beri section bila diketahui. compare_key berisi variable, entity, time, scenario, basis (denominator), role atau null bila tidak diketahui. Periksa sendiri needs_review. Bedakan persen relatif dari poin persentase. Untuk studi interpretatif lacak konsep, sumber dan batas tafsir, kedua array numerik boleh kosong.
+- Kalkulasi {id,expr,reported,decimals,unit,source_fact_id} memakai reported string hasil reviewer, source_fact_id opsional untuk angka penulis dalam satuan sama. Satu entri tiap langkah. Gunakan ID fakta dalam satuan asli, konversi eksplisit sekali, misalnya L/100. Gunakan + - * / ^, kurung, sqrt, abs, ln, log10, exp atau round. Presisi 0–8 desimal. Jangan sisipkan hasil hitung bebas.
+- Setiap finding {id,section,problem,impact,action,fact_ids,calculation_ids,linked_major_ids} memakai tiga array referensi, boleh kosong. ID M/O/m berurutan dari 1 per kategori. Tautkan lewat array saja. E1 menambah location dan anchor satu baris dengan occurrence mulai 1 bila berulang, atau fragments berurutan dalam blok sama. E2 menambah missing berupa array dan expected_section tanpa anchor. E3 menggabungkan keduanya. Rujuk kedua fakta bila konflik. Untuk invalid_metrics (array nama metrik) sertakan [nama metrik setelah uji ulang] tersendiri dalam tindakan atau lampiran.
+- Petakan setiap ID temuan dalam epistemic_status ke REPORTED, NOT_REPORTED, EXPLICITLY_NOT_DONE (wajib bukti eksplisit), CONTRADICTED atau UNKNOWN. Audit makna di seluruh teks, termasuk lampiran. Kesetaraan belum diketahui tidak membuktikan perbedaan. Jangan membuat peringkat tanpa pembanding. Bila mengkritik absensi prediksi individual, sintesis, batas tugas atau sitasi, labeli tiap unsur di bukti. Kutip header tabel dan jelaskan asumsi satuan.
+
+**Kontrak angka dan bukti Pass 1**
+
+- Wajib tulis `value` sebagai string integer atau desimal kanonik tanpa pemisah ribuan. Untuk format Indonesia, `5.000 citra` → `"value": "5000"`, `4.200` → `"4200"`, `12.600` → `"12600"`, `1,42` → `"1.42"`. Nilai `"5"` dan `"4.200"` keliru pada dua contoh pertama. Jangan kalikan ulang dengan 1000 dalam rumus. Pertahankan presisi desimal asli. Jika konvensi naskah berbeda dan angka ambigu, kutip sebagai E1 dan minta klarifikasi sebelum menghitung.
+- Wajib pilih `anchor` minimal di `fact_ledger`, hanya angka dan satuan eksplisit. Ambil `80%` dari `80% data latih` dan taruh konteks di `compare_key`. Untuk `Rp1.500/kWh` gunakan `"value": "1500"` dan `"unit": "Rp/kWh"`. Satuan domain seperti `skor` dan `per citra` sah. Bila tanpa satuan eksplisit, pakai `null` atau string kosong dan nyatakan asumsi secara bersyarat.
+- **Wajib isi `occurrence` (1-based)** jika anchor cocok lebih dari sekali dalam blok yang sama. Hitung dari awal blok, termasuk untuk fakta. Baca ID dan jumlah kecocokan di `ANCHOR_AMBIGUOUS`, lalu periksa konteks sumber sebelum memilih nomor. Untuk fragmen berulang, beri nomor pada setiap fragmen, misalnya `"fragments": [{"anchor":"Teks","occurrence":1},{"anchor":"Teks","occurrence":2}]`. Jangan menaruh nomor tunggal pada induk fragments. Gunakan location dan anchor langsung pada temuan. Untuk konflik lintas bagian, tautkan kedua ID dalam fact_ids.
+- Kunci `epistemic_status` harus sama persis dengan ID temuan, termasuk kapitalisasi M1 dan m1. Untuk NOT_REPORTED isi `missing` dengan daftar unsur spesifik yang tidak kosong dan `expected_section` dengan lokasi yang diharapkan. Bila O hanya membahas sebagian absensi M, tulis kedua field sesuai cakupan O. Untuk bukti identik saja, O boleh menghilangkan keduanya dan merujuk tepat satu M pemilik bukti melalui linked_major_ids. EXPLICITLY_NOT_DONE memerlukan kutipan yang menegaskan tindakan ditiadakan, misalnya proyeksi tanpa pembanding. Permintaan bersyarat bukan bukti bahwa tindakan tidak dilakukan.
+- Isi setiap field M di baris labelnya. Pertahankan pipa literal di prosa, termasuk ketika mengutip baris tabel. Escape hanya di dalam sel tabel keluaran.
+
+### Fallback tanpa Node
+
+Hanya bila Node tidak dapat dijalankan, tulis review langsung tanpa mengklaim verifikasi. Node terlalu lama, input salah atau verifier gagal harus dilaporkan. Belum ada JSON berarti agent perlu membuatnya. Bypass dan klarifikasi tanpa naskah tidak memuat ledger.
+
+Dalam bahasa Indonesia maupun Inggris, pertahankan heading 1 dan baris vonis. Baris nonkosong pertama setelah vonis wajib memakai label literal `**Variable Ledger**:` sekali, dalam satu baris sebelum tiga kalimat rasional. Jangan tambah heading. Catat variabel, nilai, satuan, basis, bagian asal dan penggunaan ulang atau konsep, sumber dan batas interpretasi. Bila kosong tulis “tidak berlaku”. Contoh awal bagian 1:
+
+```markdown
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: coursework · **Domain**: Fisika
+**Variable Ledger**: L = 50 cm dan T = 1,42 s (Pengamatan, dipakai untuk g), g = 9,95 m/s² (Hasil)
+
+Nilai gravitasi tidak sesuai dengan substitusi data. Panjang dan periode tersedia untuk menghitung ulang hasilnya. Konversikan panjang ke meter dan perbaiki nilai gravitasi.
+```
+
+Proposal yang dapat diperbaiki sebelum pengumpulan data dengan topik tetap mendapat Major Revision. Untuk penelitian final periksa kemungkinan analisis ulang data asli. Reject hanya jika inti tak dapat dipulihkan tanpa penggantian mendasar sesuai rubrik. Tidak dilaporkan tidak berarti tidak dilakukan. Bila bukti kurang tulis “belum dapat diverifikasi”.
 
 ## Langkah 1 — Mode dan domain
 
@@ -29,7 +74,9 @@ Pilih satu mode menurut permintaan eksplisit (termasuk sinonim), lalu sinyal dra
 
 Muat hanya rubrik [coursework](references/rubric-coursework.md), [thesis](references/rubric-thesis.md) atau [journal](references/rubric-journal.md) yang terpilih dan [cek domain](references/domain-checks.md) relevan. Gabungkan bidang bila perlu (pembelajaran mesin / kesehatan klinis). Di luar daftar gunakan empat alur umum tanpa mengarang standar.
 
-**Fallback bila rubrik tidak tersedia**. Terapkan ambang lain di Langkah 4.
+Pilih satu arketipe primer menurut metode, bukan jurusan. Untuk metode campuran tambahkan satu pemeriksaan sekunder. Gunakan stem-experimental untuk pengukuran dan ketidakpastian, computational-ml untuk kebocoran latih/uji, empirical-quantitative untuk sampling dan kausalitas, qualitative-humanities untuk kritik sumber dan refleksivitas. Jangan tuntut angka pada studi interpretatif.
+
+**Ambang bila rubrik tidak tersedia**. Terapkan ambang lain di Langkah 4.
 
 | Mode | Pemicu blocker | Reject |
 | :-- | :-- | :-- |
@@ -66,6 +113,8 @@ Nomori tiap kelompok dari 1, urutkan menurut dampak lalu upaya terkecil. Gabungk
 Checklist GFM berurutan M, O mandiri, m. Lekatkan O tertaut tepat sekali, misalnya `**M1 (O2)**` atau `**M1 (O2, O3)**`. Untuk `lihat M1 dan lihat M2` pilih M paling fatal (nomor terkecil), sebut hubungan lain dalam tindakan tanpa mengulang ID O.
 
 ## Langkah 4 — Vonis
+
+**Kalibrasi wajib untuk semua mode dan profil.** Kekurangan detail pelengkap yang tidak membantah klaim utama serta batas cakupan yang sudah dinyatakan jujur oleh penulis hanya boleh menjadi minor atau catatan klarifikasi. Jangan jadikan keduanya blocker atau alasan Major Revision. Ini berlaku untuk rincian batch pada simpulan terbatas, rancangan eksplorasi sesuai modul, populasi asli versus data latih setelah augmentasi, proporsi pada bulan berbeda dan tafsir yang dibatasi pada satu arsip. Jika basis sudah dilabeli, bandingkan hanya basis sepadan. Bila tak ada masalah lain, jangan buat temuan demi mengisi format. Blocker memerlukan bukti terpisah bahwa kesimpulan inti atau syarat wajib benar-benar gagal.
 
 Terapkan berurutan sesuai rubrik dan tabel Langkah 1.
 

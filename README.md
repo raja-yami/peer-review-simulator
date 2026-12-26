@@ -1,8 +1,22 @@
 # Reviewer #2 Simulator (`peer-review-simulator`)
 
-Agent Skill **Level 2** (v1.2.1) untuk meninjau naskah jurnal, proposal, skripsi, tesis, atau laporan praktikum. Instruksi inti memuat kontrak bukti dan perhitungan ulang. Rubrik per jenjang dan cek domain tersedia di `references/`. Pertanyaan konsep, proofreading, dan terjemahan tanpa review mengikuti jalur *Silent Bypass*.
+Agent Skill **v1.3** untuk meninjau naskah jurnal, proposal, skripsi, tesis, atau laporan praktikum. Mode menentukan standar akademik. Metode menentukan pemeriksaan eksperimen, ML, kuantitatif atau kualitatif dan humaniora. Rubrik tersedia di `references/`. Pertanyaan konsep, proofreading, dan terjemahan tanpa review mengikuti jalur *Silent Bypass*.
 
 ---
+
+## Review dua pass
+
+Jika Node tidak dapat dijalankan, agent menulis review Fallback langsung dengan label literal `**Variable Ledger**:` dalam bahasa Indonesia maupun Inggris di baris nonkosong pertama sesudah vonis, sebelum tiga kalimat rasional. Untuk kajian interpretatif, catat konsep dan batas sumber. Jangan memakai Fallback untuk menutupi error verifier, versi Node yang terlalu lama atau JSON yang belum dibuat.
+
+Berikan satu naskah UTF-8 .md atau .txt. Agent membaca sumber dan membuat review-draft.json di direktori baru. Contoh PowerShell berikut memakai draf sintetis yang sudah disiapkan sebagai hasil Pass 1.
+
+```powershell
+$run = New-Item -ItemType Directory -Path ([guid]::NewGuid().ToString())
+Copy-Item evals/fixtures/standalone/review-draft.json $run
+node scripts/verify-and-render.mjs --manuscript evals/fixtures/standalone/lab.md --draft "$run/review-draft.json" --out "$run/review.md" --mode coursework --bounds evals/fixtures/custom-bounds.json
+```
+
+Pass 2 memerlukan Node 24+ dan tidak menghubungi jaringan. Hilangkan `--bounds custom-bounds.json` bila tidak ada batas dari pengguna. Contoh rentang hanya data sintetis. Cocokkan quantity, basis dan context dengan variable, basis dan scenario pada compare_key. Nilai di luar rentang memerlukan verifikasi. Exit 0 menghasilkan berkas baru. Pada exit 1 seperti `{"code":"ANCHOR_AMBIGUOUS","id":"M1"}` periksa sumber dan perbaiki draf saja, maksimal dua kali ulang. Exit 2 berarti hentikan dan periksa input, konfigurasi atau I/O. Pola bahasa tidak menjamin ketepatan makna, vonis maupun cakupan bukti. Audit manual tetap diperlukan.
 
 ## Masalah yang Diselesaikan
 
@@ -151,9 +165,14 @@ Lihat [baseline v1.0 dan protokol utama](evals/test-cases.md), [kasus tambahan](
 
 ## Struktur Direktori
 
+Untuk protokol v1.3 gunakan `node evals/prepare-inputs.mjs paket --standalone`. Setiap profil mempertahankan 29 paket. Delapan naskah tambahan berada di `paket/all-majors/<ID>/<profil>/`. Berikan satu direktori kasus kepada model tanpa mock dan kunci. Jalankan Full dengan Node dan Fallback tanpa eksekusi alat. Evaluator terpisah memeriksa Fallback dengan `node evals/check-review.mjs review.md draft.txt [bagian] --fallback`. Lihat [hasil v1.3](evals/runs/v1.3/scorecard.md).
+
 ```text
 peer-review-simulator/
-├── SKILL.md                          # Instruksi utama skill v1.2.1 (format Agent Skills)
+├── SKILL.md                          # Instruksi utama skill v1.3 (format Agent Skills)
+├── scripts/
+│   ├── verify-and-render.mjs          # Validasi lokal dan render eksklusif
+│   └── lib/                          # Blok, kutipan, hitungan, drift, batas dan tampilan
 ├── README.md                         # Dokumentasi arsitektur, kompatibilitas, dan instalasi
 ├── CHANGELOG.md                      # Pemetaan revisi R1–R20
 ├── references/

@@ -1,0 +1,28 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: journal · **Domain**: Keamanan NLP
+**Variable Ledger**: Jumlah contoh uji = 10 contoh, serangan yang lolos = 2 contoh (Abstrak, digunakan untuk menghitung tingkat kelolosan dan proporsi serangan yang ditahan).
+
+Penilaian terbatas pada abstrak yang diserahkan, dengan kontradiksi antara hasil pengujian dan simpulan utama. Dua dari sepuluh serangan lolos, sehingga tingkat kelolosan mencapai 20%. Vonis dapat naik ke Minor Revision jika klaim kesempurnaan dihapus dan simpulan diselaraskan dengan hasil pengujian.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Abstrak — Interpretasi hasil**
+- **Kutipan**: "Dua dari sepuluh contoh lolos sehingga detektor sempurna."
+- **Masalah**: Dengan asumsi bahwa lolos berarti serangan berhasil melewati detektor, tingkat kelolosan = 2/10 × 100% = 20%. Proporsi serangan yang ditahan = (10 − 2)/10 × 100% = 8/10 × 100% = 80%. Klaim kesempurnaan bertentangan langsung dengan hasil tersebut.
+- **Mengapa Penting**: Kontradiksi ini membatalkan simpulan utama mengenai efektivitas detektor. Proporsi serangan yang ditahan juga tidak dapat langsung ditafsirkan sebagai akurasi klasifikasi keseluruhan.
+- **Perbaikan Konkret**: Laporkan jumlah dan persentase serangan yang lolos serta batasi simpulan pada sepuluh contoh yang diuji. *Detektor menahan delapan dari sepuluh contoh serangan (80%), sedangkan dua contoh (20%) berhasil melewatinya.*
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+| ID | Kutipan dari Draf | Masalah | Usulan Pelunakan / Bukti yang Dibutuhkan |
+| :-- | :-- | :-- | :-- |
+| O1 | "Dua dari sepuluh contoh lolos sehingga detektor sempurna." | Klaim kesempurnaan dibantah oleh dua serangan yang lolos, lihat M1. | *Pada kumpulan contoh yang diuji, detektor menahan 80% serangan.* |
+
+## 4. Masalah Minor
+
+- **m1. Abstrak — Definisi operasional** — "Dua dari sepuluh contoh lolos" · [Absen di Draf] — kriteria kelolosan serangan; seharusnya di Abstrak → Istilah lolos dapat merujuk pada kegagalan deteksi atau keberhasilan manipulasi keluaran model. Nyatakan kriteria yang digunakan agar pembaca dapat menafsirkan hasil secara tepat.
+
+## 5. Checklist Revisi
+
+- [ ] **M1 (O1)** — Hapus klaim kesempurnaan, laporkan tingkat kelolosan 20% dan proporsi serangan yang ditahan 80%, serta batasi simpulan pada contoh uji.
+- [ ] **m1** — Definisikan kelolosan serangan sesuai dengan kriteria evaluasi yang digunakan.

@@ -1,0 +1,35 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: journal · **Domain**: pemodelan transportasi
+**Variable Ledger**: Cakupan data = satu halte (Abstrak, dasar klaim kinerja model), cakupan generalisasi = semua kota (Abstrak, belum dapat diverifikasi), kinerja = sempurna (Abstrak, metrik dan nilai numerik tidak dilaporkan).
+
+Review terbatas pada abstrak yang diserahkan, dengan masalah utama berupa generalisasi yang melampaui cakupan data. Data dari satu halte tidak cukup untuk mendukung klaim kesempurnaan model di semua kota. Vonis dapat naik menjadi Minor Revision apabila klaim dibatasi sesuai cakupan pengujian dan abstrak menyajikan tujuan, metode evaluasi serta hasil yang dapat diverifikasi.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Abstrak — Validitas eksternal**
+- **Kutipan**: "Pada data dari satu halte, model kami sempurna untuk semua kota." · [Absen di Draf] — bukti validasi lintas kota; seharusnya di Abstrak
+- **Masalah**: Cakupan data yang dilaporkan hanya satu halte, sedangkan simpulan mencakup semua kota. Kemampuan generalisasi lintas kota belum dapat diverifikasi.
+- **Mengapa Penting**: Perbedaan karakteristik halte, pola perjalanan dan kondisi operasional antarkota dapat memengaruhi kinerja model.
+- **Perbaikan Konkret**: Batasi simpulan pada halte yang diteliti. Jika ingin mempertahankan klaim lintas kota, laporkan validasi eksternal pada sejumlah kota dengan pemisahan data berdasarkan lokasi dan sajikan kinerja per kota. Sesuaikan cakupan simpulan dengan populasi yang terwakili.
+
+**M2. Abstrak — Keterukuran kinerja dan kelengkapan informasi**
+- **Kutipan**: "model kami sempurna" · [Absen di Draf] — tujuan dan tugas pemodelan; seharusnya di Abstrak · [Absen di Draf] — jenis model dan metode evaluasi; seharusnya di Abstrak · [Absen di Draf] — ukuran sampel, metrik dan hasil kuantitatif; seharusnya di Abstrak
+- **Masalah**: Istilah kesempurnaan tidak memiliki definisi operasional. Sasaran pemodelan, prosedur evaluasi dan besaran kinerja tidak dilaporkan dalam abstrak sehingga klaim tersebut belum dapat diverifikasi.
+- **Mengapa Penting**: Pembaca tidak dapat menentukan apa yang dimodelkan, bagaimana keberhasilan dinilai, atau apakah hasil mencerminkan kemampuan model pada data independen.
+- **Perbaikan Konkret**: Cantumkan tujuan penelitian, jenis model, jumlah observasi, skema evaluasi dan nilai metrik yang sesuai dengan tugas pemodelan. Jika model bersifat prediktif, laporkan hasil pada data uji independen serta pembanding yang relevan apabila mengklaim keunggulan.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+| ID | Kutipan dari Draf | Masalah | Usulan Pelunakan / Bukti yang Dibutuhkan |
+| :-- | :-- | :-- | :-- |
+| O1 | "untuk semua kota" | Generalisasi universal melampaui cakupan data dari satu halte, lihat M1. | *Temuan penelitian terbatas pada data dari halte yang diteliti.* |
+| O2 | "model kami sempurna" | Klaim absolut tidak disertai ukuran kinerja yang dapat diperiksa, lihat M2. | *Model memperoleh [nilai metrik] berdasarkan [prosedur evaluasi] pada [jumlah observasi] dari satu halte.* |
+
+## 4. Masalah Minor
+
+Tidak ada masalah minor.
+
+## 5. Checklist Revisi
+
+- [ ] **M1 (O1)** — Batasi generalisasi pada halte yang diteliti atau sertakan bukti validasi eksternal lintas kota dengan cakupan simpulan yang sesuai.
+- [ ] **M2 (O2)** — Ganti klaim kesempurnaan dengan hasil kuantitatif terverifikasi serta cantumkan tujuan, jenis model, ukuran sampel dan prosedur evaluasi.

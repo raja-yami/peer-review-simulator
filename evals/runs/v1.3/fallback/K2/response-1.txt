@@ -1,0 +1,106 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: thesis (proposal) · **Domain**: Pendidikan / penelitian kuantitatif
+**Variable Ledger**: X = intensitas penggunaan media sosial (Judul, RM1, Tujuan, H1), Y = prestasi akademik (Judul, RM1, Tujuan, H1), Y₂ = motivasi belajar (RM2 saja), indikator dan satuan ketiganya belum dilaporkan dalam teks yang diserahkan, IPK muncul sebagai indikator dalam penelitian terdahulu (Bab II), arah hubungan negatif (Kerangka Pemikiran) dan positif (H1), populasi terjangkau = mahasiswa Fakultas Ekonomi angkatan 2022 (Bab III), sasaran generalisasi = mahasiswa Indonesia (Bab III), metode analisis = regresi linear sederhana (Bab III).
+
+Berdasarkan cuplikan Bab I dan Bab III serta Bab II yang diserahkan, proposal memerlukan revisi mayor karena rumusan masalah, tujuan, hipotesis, dan rancangan analisis belum selaras. Kontradiksi arah hipotesis, klaim keaslian yang dibantah pustaka sendiri, serta rancangan sampling yang tidak mendukung generalisasi nasional merupakan masalah mendasar menjelang seminar proposal. Vonis dapat naik menjadi Minor Revision apabila peneliti menyelaraskan model penelitian, membangun argumentasi teoretis berbasis sintesis pustaka, serta menetapkan operasionalisasi variabel, validasi instrumen, dan batas inferensi sebelum pengumpulan data.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Bab I–III — Ketidakselarasan rumusan masalah, tujuan, dan analisis**
+
+- **Kutipan**: "Seberapa besar pengaruh media sosial terhadap motivasi belajar mahasiswa?" · "Untuk mengetahui pengaruh intensitas penggunaan media sosial terhadap prestasi akademik mahasiswa." · "Data dianalisis menggunakan regresi linear sederhana." · [Absen di Draf] — tujuan penelitian yang menjawab RM2; seharusnya di 1.3 Tujuan Penelitian · [Absen di Draf] — kedudukan teoretis motivasi belajar; seharusnya di Bab II · [Absen di Draf] — rencana analisis khusus RM2; seharusnya di Bab III
+- **Masalah**: RM1 menempatkan prestasi akademik sebagai variabel terikat, sedangkan RM2 memperkenalkan motivasi belajar sebagai variabel terikat lain. Tujuan dan H1 hanya mencakup prestasi akademik. Satu spesifikasi regresi linear sederhana dengan satu variabel terikat tidak dapat sekaligus menjawab kedua RM.
+- **Mengapa Penting**: Penguji dapat mempertanyakan bagaimana setiap pertanyaan penelitian akan dijawab dan mengapa motivasi belajar muncul tanpa kedudukan yang jelas dalam model penelitian.
+- **Perbaikan Konkret**: Pilihan paling sederhana menjelang seminar adalah menghapus RM2 tentang motivasi belajar dan mempertahankan satu pasangan variabel X–Y. Jika dua RM diperlukan, gunakan RM2 untuk menanyakan besaran hubungan pada pasangan variabel yang sama. Jika motivasi tetap dipertahankan, sesuaikan judul, tujuan, teori, hipotesis, instrumen, dan model analisis untuk kedua variabel terikat. Susun matriks keterlacakan RM–tujuan–variabel–hipotesis–analisis.
+
+**M2. Bab I dan III — Klaim kausal tidak didukung rancangan penelitian**
+
+- **Kutipan**: "Pengaruh Intensitas Penggunaan Media Sosial terhadap Prestasi Akademik Mahasiswa" · "Apakah intensitas penggunaan media sosial berpengaruh terhadap prestasi akademik mahasiswa?" · "Penelitian ini menggunakan survei daring yang disebarkan kepada mahasiswa Fakultas Ekonomi angkatan 2022 melalui grup WhatsApp." · "Data dianalisis menggunakan regresi linear sederhana." · [Absen di Draf] — urutan waktu pengukuran paparan dan luaran; seharusnya di Bab III · [Absen di Draf] — strategi pengendalian perancu dan identifikasi efek kausal; seharusnya di Bab III
+- **Masalah**: Rancangan yang dilaporkan belum memberikan dasar untuk menafsirkan koefisien regresi sebagai pengaruh sebab-akibat. Apabila survei dilakukan secara potong lintang, arah hubungan juga sulit ditentukan. Prestasi akademik dapat memengaruhi pola penggunaan media sosial, dan keduanya dapat berkaitan dengan faktor lain.
+- **Mengapa Penting**: Hubungan statistik dapat muncul akibat kausalitas terbalik atau faktor perancu, seperti prestasi sebelumnya, kebiasaan belajar, dan beban perkuliahan.
+- **Perbaikan Konkret**: Gunakan kerangka penelitian asosiatif dan seragamkan istilah hubungan pada judul, RM, tujuan, kerangka pemikiran, serta hipotesis. Jika tujuan kausal dipertahankan, revisi desain sebelum pengumpulan data dengan menetapkan urutan temporal, dasar pemilihan perancu, strategi identifikasi, dan asumsi inferensi kausal.
+
+  Contoh revisi: *Hubungan Intensitas Penggunaan Media Sosial dengan Prestasi Akademik Mahasiswa Fakultas Ekonomi Angkatan 2022 di [nama perguruan tinggi].*
+
+**M3. Bab II — Kontradiksi arah kerangka pemikiran dan hipotesis**
+
+- **Kutipan**: "Berdasarkan uraian di atas, dapat disimpulkan bahwa media sosial pasti menurunkan prestasi akademik mahasiswa." · "H1: Terdapat pengaruh positif intensitas penggunaan media sosial terhadap prestasi akademik mahasiswa."
+- **Masalah**: Kerangka pemikiran menyatakan arah negatif secara deterministik, sedangkan H1 memprediksi arah positif. Keduanya bertentangan secara langsung. Pustaka yang dikutip juga menunjukkan temuan dengan arah dan signifikansi yang beragam.
+- **Mengapa Penting**: Hipotesis harus diturunkan dari argumentasi teoretis yang konsisten. Kontradiksi ini membuat dasar pemilihan arah pengujian statistik tidak dapat dipertanggungjawabkan.
+- **Perbaikan Konkret**: Uraikan mekanisme yang berpotensi menghasilkan hubungan negatif, seperti pengalihan waktu belajar, dan mekanisme positif, seperti akses materi serta diskusi akademik. Jika sintesis pustaka belum mendukung satu arah tertentu, gunakan hipotesis nondireksional dan pengujian dua sisi yang ditetapkan sebelum analisis.
+
+  Contoh revisi: *H1: Terdapat hubungan antara intensitas penggunaan media sosial dan prestasi akademik mahasiswa Fakultas Ekonomi angkatan 2022 di [nama perguruan tinggi].*
+
+**M4. Bab I dan II — Klaim keaslian dibantah pustaka sendiri dan sintesis penelitian terdahulu tidak dilaporkan**
+
+- **Kutipan**: "Sejauh pengetahuan penulis, belum ada penelitian yang meneliti pengaruh media sosial terhadap prestasi akademik mahasiswa." · "Menurut Hidayat (2019), penggunaan Instagram tidak berpengaruh signifikan terhadap IPK mahasiswa." · "Menurut Putri dan Nugroho (2020), mahasiswa yang aktif di media sosial memiliki IPK lebih tinggi." · [Absen di Draf] — sintesis perbandingan temuan penelitian terdahulu; seharusnya di 2.1 Penelitian Terdahulu · [Absen di Draf] — celah penelitian spesifik yang diturunkan dari perbandingan studi; seharusnya di 1.5 Keaslian Penelitian
+- **Masalah**: Klaim ketiadaan penelitian pada tingkat topik bertentangan dengan dua penelitian mahasiswa yang dirangkum dalam Bab II. Bagian 2.1 masih berupa daftar ringkasan berdasarkan nama penulis. Kesetaraan definisi intensitas, indikator prestasi, populasi, dan desain antarpenelitian belum dapat diverifikasi.
+- **Mengapa Penting**: Penelitian terdahulu yang berbeda hasilnya tidak otomatis menghasilkan celah penelitian. Perbedaan dapat berasal dari populasi, platform, tujuan penggunaan, indikator, atau rancangan penelitian.
+- **Perbaikan Konkret**: Susun matriks penelitian terdahulu dengan kolom penulis, populasi, desain, indikator penggunaan media sosial, indikator prestasi, arah hubungan, signifikansi, dan keterbatasan. Kelompokkan Rahmawati berdasarkan konteks siswa SMA, Hidayat berdasarkan temuan tidak signifikan pada mahasiswa, Putri dan Nugroho berdasarkan perbedaan IPK yang dilaporkan, serta Sari berdasarkan fungsi pembelajaran. Verifikasi ringkasan tersebut ke sumber primer sebelum menetapkan celah penelitian. Jangan menyamakan hasil tidak signifikan dengan bukti ketiadaan hubungan.
+
+  Contoh revisi: *Penelitian terdahulu pada mahasiswa melaporkan temuan yang beragam mengenai penggunaan media sosial dan prestasi akademik. Penelitian ini berfokus pada [celah spesifik berdasarkan perbandingan sumber primer] dalam konteks [populasi penelitian].*
+
+**M5. Bab II dan III — Variabel inti belum memiliki definisi operasional yang dapat diperiksa**
+
+- **Kutipan**: "Media sosial adalah platform digital yang memungkinkan pengguna berinteraksi, berbagi konten, dan membangun jaringan secara daring." · "Prestasi akademik sangat penting bagi mahasiswa karena menentukan masa depan mereka." · [Absen di Draf] — definisi operasional dan indikator intensitas penggunaan media sosial; seharusnya di Bab III · [Absen di Draf] — definisi operasional dan indikator prestasi akademik; seharusnya di Bab III · [Absen di Draf] — periode, sumber data, satuan, dan skala pengukuran kedua variabel; seharusnya di Bab III
+- **Masalah**: Definisi media sosial belum menjelaskan cara mengukur intensitas penggunaannya. Uraian prestasi akademik membahas konsekuensi yang diasumsikan tanpa menetapkan konstruk dan indikator pengukurannya. IPK yang disebut dalam penelitian terdahulu belum dapat dianggap sebagai indikator yang telah dipilih untuk penelitian ini.
+- **Mengapa Penting**: Tanpa operasionalisasi, instrumen tidak dapat ditelusuri ke konstruk, kesesuaian regresi belum dapat dinilai, dan koefisien regresi tidak memiliki interpretasi substantif yang jelas.
+- **Perbaikan Konkret**: Tambahkan tabel operasionalisasi variabel. Berikut alternatif rancangan yang dapat dipertimbangkan, dengan periode pengukuran yang harus diselaraskan.
+
+  | Variabel | Definisi operasional usulan | Indikator | Satuan dan sumber |
+  | :-- | :-- | :-- | :-- |
+  | X — Intensitas penggunaan media sosial | Rata-rata durasi penggunaan platform yang ditetapkan selama periode pengamatan | Durasi penggunaan harian | Menit/hari, catatan penggunaan perangkat atau laporan responden |
+  | Y — Prestasi akademik | Capaian akademik pada semester yang relevan dengan periode pengamatan | Indeks Prestasi Semester (IPS) | Poin sesuai skala institusi, dokumen akademik dengan persetujuan atau laporan responden |
+
+  Tetapkan platform yang dihitung, periode observasi, cara menangani penggunaan pada beberapa perangkat, dan alasan pemilihan IPS atau IPK. Jika X diukur melalui skor gabungan kuesioner, jelaskan dimensi, pembobotan, dan aturan penghitungan skor.
+
+**M6. Bab III — Sampling sukarela tidak mendukung generalisasi nasional**
+
+- **Kutipan**: "Penelitian ini menggunakan survei daring yang disebarkan kepada mahasiswa Fakultas Ekonomi angkatan 2022 melalui grup WhatsApp." · "Responden yang mengisi kuesioner akan dijadikan sampel." · "Hasil penelitian diharapkan dapat menggambarkan kondisi mahasiswa di Indonesia." · [Absen di Draf] — kerangka sampel dan ukuran populasi terjangkau; seharusnya di Bab III · [Absen di Draf] — dasar penentuan ukuran sampel; seharusnya di Bab III
+- **Masalah**: Rekrutmen melalui grup WhatsApp dengan partisipasi sukarela membuka kemungkinan bias seleksi mandiri dan bias cakupan. Responden dari satu fakultas dan satu angkatan tidak menyediakan dasar representativitas mahasiswa Indonesia. Representativitas terhadap seluruh mahasiswa dalam angkatan tersebut juga belum dapat diverifikasi.
+- **Mengapa Penting**: Mahasiswa yang aktif menggunakan layanan digital mungkin mempunyai peluang partisipasi berbeda dari mahasiswa lain. Perbedaan tersebut berpotensi memengaruhi estimasi hubungan yang sedang diteliti.
+- **Perbaikan Konkret**: Tetapkan institusi, populasi sasaran, populasi terjangkau, kriteria inklusi, jumlah mahasiswa yang memenuhi syarat, serta mekanisme perekrutan. Jika tersedia daftar mahasiswa, pertimbangkan sampling acak atau stratifikasi berdasarkan program studi. Tentukan kebutuhan sampel berdasarkan ukuran efek yang memiliki dasar, taraf signifikansi, daya uji, dan model analisis. Jika sampling sukarela dipertahankan, laporkan tingkat respons sejauh dapat dihitung dan batasi interpretasi pada responden yang terjangkau.
+
+**M7. Bab III — Validasi instrumen dan prosedur analisis belum dapat diverifikasi**
+
+- **Kutipan**: "Kuesioner disusun sendiri oleh peneliti." · "Data dianalisis menggunakan regresi linear sederhana." · [Absen di Draf] — kisi-kisi dan prosedur validasi instrumen; seharusnya di Bab III · [Absen di Draf] — rencana pemeriksaan reliabilitas yang sesuai dengan bentuk instrumen; seharusnya di Bab III · [Absen di Draf] — spesifikasi model dan pemeriksaan asumsi regresi; seharusnya di Bab III · [Absen di Draf] — prosedur penanganan data hilang dan respons tidak valid; seharusnya di Bab III · [Absen di Draf] — prosedur persetujuan responden dan perlindungan data akademik; seharusnya di Bab III
+- **Masalah**: Pernyataan bahwa peneliti menyusun kuesioner sendiri belum menjelaskan bagaimana ketepatan dan konsistensi pengukuran akan diperiksa. Penyebutan nama teknik statistik juga belum menyediakan prosedur analisis yang dapat direplikasi. Prosedur perlindungan data responden belum dapat diverifikasi dari cuplikan.
+- **Mengapa Penting**: Kesalahan pengukuran dapat mengubah estimasi hubungan. Ketidaksesuaian model dapat menghasilkan inferensi yang menyesatkan, sedangkan pengumpulan data akademik memerlukan perlindungan privasi.
+- **Perbaikan Konkret**:
+  1. Lampirkan kisi-kisi konstruk–indikator–butir–skala–penskoran, rencana penilaian validitas isi oleh ahli, dan uji coba instrumen sebelum survei utama.
+  2. Untuk skala multibutir, tetapkan pemeriksaan struktur konstruk dan konsistensi internal yang sesuai. Untuk durasi penggunaan atau nilai akademik tunggal, pertimbangkan pemeriksaan kesesuaian dengan catatan sumber.
+  3. Jika kedua variabel mendukung regresi linear, tetapkan model \(Y_i=\beta_0+\beta_1X_i+\varepsilon_i\), interpretasi koefisien, serta pemeriksaan linearitas, independensi, homoskedastisitas, distribusi residual untuk inferensi, dan observasi berpengaruh.
+  4. Tetapkan aturan penanganan data hilang, duplikasi, respons tidak valid, serta pelaporan koefisien regresi, interval kepercayaan, nilai p, dan \(R^2\).
+  5. Sertakan lembar persetujuan partisipasi, prosedur penyamaran identitas, pengamanan data akademik, dan rencana pemenuhan ketentuan etik institusi bila diwajibkan.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+| ID | Kutipan dari Draf | Masalah | Usulan Pelunakan / Bukti yang Dibutuhkan |
+| :-- | :-- | :-- | :-- |
+| O1 | "Pengaruh Intensitas Penggunaan Media Sosial terhadap Prestasi Akademik Mahasiswa" · "Untuk mengetahui pengaruh intensitas penggunaan media sosial terhadap prestasi akademik mahasiswa." | Istilah pengaruh mengarah pada interpretasi kausal yang belum didukung desain, lihat M2. | *Penelitian ini bertujuan menganalisis hubungan antara intensitas penggunaan media sosial dan prestasi akademik mahasiswa.* |
+| O2 | "Berdasarkan uraian di atas, dapat disimpulkan bahwa media sosial pasti menurunkan prestasi akademik mahasiswa." | Kata pasti menyatakan determinisme, sementara pustaka yang dirangkum menunjukkan hasil beragam dan H1 justru berarah positif, lihat M3. | *Hubungan penggunaan media sosial dengan prestasi akademik dapat berbeda menurut tujuan dan pola penggunaan. Arah hubungan dalam populasi penelitian ini akan diuji secara empiris.* |
+| O3 | "Sejauh pengetahuan penulis, belum ada penelitian yang meneliti pengaruh media sosial terhadap prestasi akademik mahasiswa." | Pembatas pengetahuan penulis tidak menyelesaikan pertentangan dengan penelitian yang telah dikutip sendiri, lihat M4. | *Penelitian terdahulu telah membahas penggunaan media sosial dan prestasi akademik mahasiswa dengan temuan yang beragam.* Bukti yang dibutuhkan: matriks studi dan hasil penelusuran pustaka untuk menetapkan celah spesifik. |
+| O4 | "Hasil penelitian diharapkan dapat menggambarkan kondisi mahasiswa di Indonesia." | Walaupun dinyatakan sebagai harapan, cakupan inferensi yang ditargetkan melampaui cakupan sampel, lihat M6. | *Hasil penelitian diharapkan memberikan gambaran mengenai hubungan kedua variabel pada responden Fakultas Ekonomi angkatan 2022 di [nama perguruan tinggi].* |
+| O5 | "Prestasi akademik sangat penting bagi mahasiswa karena menentukan masa depan mereka." · "Mahasiswa dengan prestasi akademik yang baik akan lebih mudah mendapatkan pekerjaan." · [Absen di Draf] — bukti empiris mengenai hubungan prestasi akademik dengan peluang memperoleh pekerjaan; seharusnya di 2.2.2 Prestasi Akademik | Pernyataan pertama bersifat deterministik. Pernyataan kedua menggeneralisasikan peluang kerja tanpa dukungan empiris yang dilaporkan dan berada di luar luaran penelitian. | *Prestasi akademik merupakan salah satu indikator capaian belajar mahasiswa selama menempuh pendidikan tinggi.* Hapus klaim ketenagakerjaan atau dukung dengan penelitian yang sesuai konteks. |
+
+## 4. Masalah Minor
+
+- **m1. Bab II, 2.2.1 Media Sosial** — "Media sosial adalah platform digital yang memungkinkan pengguna berinteraksi, berbagi konten, dan membangun jaringan secara daring." · [Absen di Draf] — atribusi sumber definisi media sosial; seharusnya di 2.2.1 Media Sosial → Cantumkan sumber konseptual yang dapat ditelusuri dan jelaskan batas platform yang termasuk dalam penelitian.
+- **m2. Bab II, 2.1 Penelitian Terdahulu** — "Menurut Hidayat (2019), penggunaan Instagram tidak berpengaruh signifikan terhadap IPK mahasiswa." → Uraikan ukuran hubungan dan ketidakpastian jika tersedia dalam sumber asli agar pembaca dapat membedakan hasil tidak signifikan dari bukti ketiadaan hubungan. Ringkasan ini perlu verifikasi ke sumber primer.
+- **m3. Bab II, 2.1 Penelitian Terdahulu** — "Menurut Putri dan Nugroho (2020), mahasiswa yang aktif di media sosial memiliki IPK lebih tinggi." → Identifikasi kelompok pembanding dan definisi aktif yang digunakan penelitian asli. Keduanya perlu verifikasi ke sumber primer.
+- **m4. Bab II, 2.1 Penelitian Terdahulu** — "IPK mahasiswa" → Tulis Indeks Prestasi Kumulatif (IPK) pada kemunculan pertama, kemudian gunakan singkatannya secara konsisten.
+
+## 5. Checklist Revisi
+
+- [ ] **M1** — Putuskan kedudukan motivasi belajar dan susun matriks keterlacakan setiap RM hingga teknik analisis.
+- [ ] **M2 (O1)** — Selaraskan judul, RM, tujuan, dan hipotesis dengan desain asosiatif atau susun rancangan identifikasi kausal yang dapat dipertanggungjawabkan.
+- [ ] **M3 (O2)** — Hilangkan kontradiksi arah hubungan dan tetapkan hipotesis berdasarkan sintesis teori sebelum pengumpulan data.
+- [ ] **M4 (O3)** — Susun matriks penelitian terdahulu, verifikasi sumber primer, dan rumuskan celah penelitian yang spesifik.
+- [ ] **M5** — Lengkapi tabel operasionalisasi variabel beserta indikator, satuan, sumber data, periode pengukuran, dan aturan penskoran.
+- [ ] **M6 (O4)** — Tetapkan populasi, kerangka sampel, teknik perekrutan, dasar ukuran sampel, dan batas generalisasi.
+- [ ] **M7** — Lampirkan kisi-kisi kuesioner, rencana validasi dan reliabilitas, prosedur analisis regresi, penanganan data, serta perlindungan responden.
+- [ ] **O5** — Hapus klaim deterministik tentang masa depan dan dukung atau hilangkan pernyataan mengenai peluang kerja.
+- [ ] **m1** — Cantumkan sumber definisi media sosial dan batas cakupan platform.
+- [ ] **m2** — Periksa ukuran hubungan dan ketidakpastian pada sumber Hidayat (2019).
+- [ ] **m3** — Verifikasi kelompok pembanding dan definisi aktif pada sumber Putri dan Nugroho (2020).
+- [ ] **m4** — Tuliskan kepanjangan IPK pada kemunculan pertama.

@@ -1,0 +1,14 @@
+# Pertahankan byte input evaluasi dan respons mentah untuk SHA-256.
+/SKILL.md text eol=lf
+/references/*.md text eol=lf
+/evals/*.mjs text eol=lf
+/evals/*.md text eol=lf
+/evals/fixtures/*.md text eol=lf
+/evals/runs/v1.2.2/** -text
+/evals/runs/v1.3/full/** -text
+/evals/runs/v1.3/fallback/** -text
+evals/fixtures/**/*.md text eol=lf
+evals/fixtures/**/*.txt text eol=lf
+evals/fixtures/**/*.json text eol=lf
+evals/test-cases.md text eol=lf
+evals/edge-cases.md text eol=lf

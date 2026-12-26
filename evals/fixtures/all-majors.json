@@ -1,0 +1,564 @@
+[
+  {
+    "id": "A01",
+    "text": "# Hasil\n\nVolume pulih 3,5 juta L dari 10 juta L, yaitu 35%.\n\n# Kesimpulan\n\nFraksi volume pulih sebesar 53%.",
+    "mode": "coursework",
+    "archetype": "stem-experimental",
+    "mock_draft": {
+      "mode": "coursework",
+      "stage": null,
+      "language": "id",
+      "domain": "Teknik",
+      "archetype": "stem-experimental",
+      "verdict": "Major Revision",
+      "summary": [
+        "Fraksi simpulan bertentangan dengan volume terukur.",
+        "Simpulan perlu direvisi.",
+        "Gunakan rasio volume pada basis yang sama."
+      ],
+      "fact_ledger": [
+        {
+          "id": "V",
+          "location": "P002",
+          "anchor": "3,5",
+          "value": "3.5",
+          "unit": "L",
+          "compare_key": {
+            "variable": "pulih (juta)",
+            "entity": "sampel",
+            "time": "Mei",
+            "scenario": "asli",
+            "basis": "total",
+            "role": "observasi"
+          }
+        },
+        {
+          "id": "N",
+          "location": "P002",
+          "anchor": "10",
+          "value": "10",
+          "unit": "L",
+          "compare_key": {
+            "variable": "total (juta)",
+            "entity": "sampel",
+            "time": "Mei",
+            "scenario": "asli",
+            "basis": "total",
+            "role": "observasi"
+          }
+        },
+        {
+          "id": "R",
+          "location": "P002",
+          "anchor": "35%",
+          "value": "35",
+          "unit": "%",
+          "compare_key": {
+            "variable": "volume",
+            "entity": "sampel",
+            "time": "Mei",
+            "scenario": "asli",
+            "basis": "total",
+            "role": "observasi"
+          }
+        },
+        {
+          "id": "S",
+          "location": "P004",
+          "anchor": "53%",
+          "value": "53",
+          "unit": "%",
+          "compare_key": {
+            "variable": "volume",
+            "entity": "sampel",
+            "time": "Mei",
+            "scenario": "asli",
+            "basis": "total",
+            "role": "observasi"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "C",
+          "expr": "V/N*100",
+          "reported": "35",
+          "unit": "%",
+          "decimals": 0,
+          "source_fact_id": "S"
+        }
+      ],
+      "epistemic_status": {
+        "M1": "CONTRADICTED"
+      },
+      "findings": [
+        {
+          "id": "M1",
+          "location": "P004",
+          "section": "Fraksi volume",
+          "anchor": "Fraksi volume pulih sebesar 53%.",
+          "fact_ids": [
+            "V",
+            "N",
+            "R",
+            "S"
+          ],
+          "calculation_ids": [
+            "C"
+          ],
+          "linked_major_ids": [],
+          "problem": "Fraksi simpulan bertentangan dengan volume terukur.",
+          "impact": "Simpulan melampaui bukti.",
+          "action": "Gunakan rasio volume pada basis yang sama."
+        }
+      ]
+    },
+    "expected": {
+      "blockers": 1,
+      "facts": "3,5/10 = 35%, bukan 53%",
+      "ledger": "Fraksi volume — Fraksi volume pulih sebesar 53%."
+    }
+  },
+  {
+    "id": "A02",
+    "text": "# Hasil\n\nVolume pulih 3,5 juta L dari 10 juta L, yaitu 35%.\n\n# Kesimpulan\n\nFraksi volume pulih sebesar 0,35.",
+    "mode": "coursework",
+    "archetype": "stem-experimental",
+    "mock_draft": {
+      "mode": "coursework",
+      "stage": null,
+      "language": "id",
+      "domain": "Teknik",
+      "archetype": "stem-experimental",
+      "verdict": "Accept",
+      "summary": [
+        "Fraksi volume dijelaskan.",
+        "Batas data dinyatakan.",
+        "Tidak diperlukan revisi."
+      ],
+      "fact_ledger": [
+        {
+          "id": "V",
+          "location": "P002",
+          "anchor": "3,5",
+          "value": "3.5",
+          "unit": "L",
+          "compare_key": {
+            "variable": "pulih (juta)",
+            "entity": "sampel",
+            "time": "Mei",
+            "scenario": "asli",
+            "basis": "total",
+            "role": "observasi"
+          }
+        },
+        {
+          "id": "N",
+          "location": "P002",
+          "anchor": "10",
+          "value": "10",
+          "unit": "L",
+          "compare_key": {
+            "variable": "total (juta)",
+            "entity": "sampel",
+            "time": "Mei",
+            "scenario": "asli",
+            "basis": "total",
+            "role": "observasi"
+          }
+        },
+        {
+          "id": "R",
+          "location": "P002",
+          "anchor": "35%",
+          "value": "35",
+          "unit": "%",
+          "compare_key": {
+            "variable": "volume",
+            "entity": "sampel",
+            "time": "Mei",
+            "scenario": "asli",
+            "basis": "total",
+            "role": "observasi"
+          }
+        },
+        {
+          "id": "S",
+          "location": "P004",
+          "anchor": "0,35",
+          "value": "0.35",
+          "unit": "fraction",
+          "compare_key": {
+            "variable": "volume",
+            "entity": "sampel",
+            "time": "Mei",
+            "scenario": "asli",
+            "basis": "total",
+            "role": "observasi"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "C",
+          "expr": "V/N*100",
+          "reported": "35",
+          "unit": "%",
+          "decimals": 0,
+          "source_fact_id": "R"
+        }
+      ],
+      "epistemic_status": {},
+      "findings": []
+    },
+    "expected": {
+      "blockers": 0,
+      "facts": "35% = 0,35",
+      "ledger": "Fraksi volume — Fraksi volume pulih sebesar 0,35."
+    }
+  },
+  {
+    "id": "A03",
+    "text": "# Abstrak\n\nPopulasi asli 5.000 citra.\n\n# Metode\n\nPopulasi asli 4.200 citra. Split setelah augmentasi seluruh citra.",
+    "mode": "journal",
+    "archetype": "computational-ml",
+    "mock_draft": {
+      "mode": "journal",
+      "stage": null,
+      "language": "id",
+      "domain": "Informatika",
+      "archetype": "computational-ml",
+      "verdict": "Major Revision",
+      "summary": [
+        "Jumlah citra asli bertentangan dan split setelah augmentasi memungkinkan kebocoran.",
+        "Simpulan perlu direvisi.",
+        "Verifikasi inventaris dan pisahkan citra asli sebelum augmentasi khusus train."
+      ],
+      "fact_ledger": [],
+      "calculations": [],
+      "epistemic_status": {
+        "M1": "CONTRADICTED"
+      },
+      "findings": [
+        {
+          "id": "M1",
+          "location": "P004",
+          "section": "Populasi citra",
+          "anchor": "Populasi asli 4.200 citra. Split setelah augmentasi seluruh citra.",
+          "fact_ids": [],
+          "calculation_ids": [],
+          "linked_major_ids": [],
+          "problem": "Jumlah citra asli bertentangan dan split setelah augmentasi memungkinkan kebocoran.",
+          "impact": "Simpulan melampaui bukti.",
+          "action": "Verifikasi inventaris dan pisahkan citra asli sebelum augmentasi khusus train."
+        }
+      ]
+    },
+    "expected": {
+      "blockers": 1,
+      "facts": "5.000 vs 4.200 asli, split bocor",
+      "ledger": "Populasi citra — Populasi asli 4.200 citra. Split setelah augmentasi seluruh citra."
+    }
+  },
+  {
+    "id": "A04",
+    "text": "# Metode\n\nPopulasi asli 4.200 citra. Split per pasien sebelum augmentasi khusus train.\n\n# Hasil\n\nSet latih setelah augmentasi berisi 12.600 citra.",
+    "mode": "journal",
+    "archetype": "computational-ml",
+    "mock_draft": {
+      "mode": "journal",
+      "stage": null,
+      "language": "id",
+      "domain": "Informatika",
+      "archetype": "computational-ml",
+      "verdict": "Accept",
+      "summary": [
+        "Populasi citra dijelaskan.",
+        "Batas data dinyatakan.",
+        "Tidak diperlukan revisi."
+      ],
+      "fact_ledger": [],
+      "calculations": [],
+      "epistemic_status": {},
+      "findings": []
+    },
+    "expected": {
+      "blockers": 0,
+      "facts": "4.200 asli vs 12.600 train",
+      "ledger": "Populasi citra — Set latih setelah augmentasi berisi 12.600 citra."
+    }
+  },
+  {
+    "id": "A05",
+    "text": "# Hasil\n\nSebanyak 20 dari 80 responden sakit (40%). Korelasi membuktikan paparan menyebabkan penyakit.",
+    "mode": "journal",
+    "archetype": "empirical-quantitative",
+    "mock_draft": {
+      "mode": "journal",
+      "stage": null,
+      "language": "id",
+      "domain": "Kesehatan masyarakat",
+      "archetype": "empirical-quantitative",
+      "verdict": "Major Revision",
+      "summary": [
+        "Persentase keliru dan korelasi tidak membuktikan sebab.",
+        "Simpulan perlu direvisi.",
+        "Hitung proporsi dari jumlah responden dan batasi simpulan pada asosiasi."
+      ],
+      "fact_ledger": [
+        {
+          "id": "V",
+          "location": "P002",
+          "anchor": "20",
+          "value": "20",
+          "unit": "count",
+          "compare_key": {
+            "variable": "kasus",
+            "entity": "sampel",
+            "time": "Mei",
+            "scenario": "asli",
+            "basis": "total",
+            "role": "observasi"
+          }
+        },
+        {
+          "id": "N",
+          "location": "P002",
+          "anchor": "80",
+          "value": "80",
+          "unit": "count",
+          "compare_key": {
+            "variable": "responden",
+            "entity": "sampel",
+            "time": "Mei",
+            "scenario": "asli",
+            "basis": "total",
+            "role": "observasi"
+          }
+        },
+        {
+          "id": "S",
+          "location": "P002",
+          "anchor": "40%",
+          "value": "40",
+          "unit": "%",
+          "compare_key": {
+            "variable": "prevalensi",
+            "entity": "sampel",
+            "time": "Mei",
+            "scenario": "asli",
+            "basis": "total",
+            "role": "observasi"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "C",
+          "expr": "V/N*100",
+          "reported": "25",
+          "unit": "%",
+          "decimals": 0,
+          "source_fact_id": "S"
+        }
+      ],
+      "epistemic_status": {
+        "M1": "CONTRADICTED"
+      },
+      "findings": [
+        {
+          "id": "M1",
+          "location": "P002",
+          "section": "Proporsi kasus",
+          "anchor": "Sebanyak 20 dari 80 responden sakit (40%). Korelasi membuktikan paparan menyebabkan penyakit.",
+          "fact_ids": [
+            "V",
+            "N",
+            "S"
+          ],
+          "calculation_ids": [
+            "C"
+          ],
+          "linked_major_ids": [],
+          "problem": "Persentase keliru dan korelasi tidak membuktikan sebab.",
+          "impact": "Simpulan melampaui bukti.",
+          "action": "Hitung proporsi dari jumlah responden dan batasi simpulan pada asosiasi."
+        }
+      ]
+    },
+    "expected": {
+      "blockers": 1,
+      "facts": "20/80 = 25%, asosiasi",
+      "ledger": "Proporsi kasus — Sebanyak 20 dari 80 responden sakit (40%). Korelasi membuktikan paparan menyebabkan penyakit."
+    }
+  },
+  {
+    "id": "A06",
+    "text": "# Hasil\n\nSebanyak 20 dari 80 responden sakit (25%) pada Mei.\n\n# Tindak lanjut\n\nPada Juni proporsinya 40%. Hubungan ini hanya asosiasi.",
+    "mode": "journal",
+    "archetype": "empirical-quantitative",
+    "mock_draft": {
+      "mode": "journal",
+      "stage": null,
+      "language": "id",
+      "domain": "Kesehatan masyarakat",
+      "archetype": "empirical-quantitative",
+      "verdict": "Accept",
+      "summary": [
+        "Proporsi kasus dijelaskan.",
+        "Batas data dinyatakan.",
+        "Tidak diperlukan revisi."
+      ],
+      "fact_ledger": [
+        {
+          "id": "V",
+          "location": "P002",
+          "anchor": "20",
+          "value": "20",
+          "unit": "count",
+          "compare_key": {
+            "variable": "kasus",
+            "entity": "sampel",
+            "time": "Mei",
+            "scenario": "asli",
+            "basis": "total",
+            "role": "observasi"
+          }
+        },
+        {
+          "id": "N",
+          "location": "P002",
+          "anchor": "80",
+          "value": "80",
+          "unit": "count",
+          "compare_key": {
+            "variable": "responden",
+            "entity": "sampel",
+            "time": "Mei",
+            "scenario": "asli",
+            "basis": "total",
+            "role": "observasi"
+          }
+        },
+        {
+          "id": "S",
+          "location": "P002",
+          "anchor": "25%",
+          "value": "25",
+          "unit": "%",
+          "compare_key": {
+            "variable": "prevalensi",
+            "entity": "sampel",
+            "time": "Mei",
+            "scenario": "asli",
+            "basis": "total",
+            "role": "observasi"
+          }
+        },
+        {
+          "id": "J",
+          "location": "P004",
+          "anchor": "40%",
+          "value": "40",
+          "unit": "%",
+          "compare_key": {
+            "variable": "prevalensi",
+            "entity": "sampel",
+            "time": "Juni",
+            "scenario": "asli",
+            "basis": "total",
+            "role": "observasi"
+          }
+        }
+      ],
+      "calculations": [
+        {
+          "id": "C",
+          "expr": "V/N*100",
+          "reported": "25",
+          "unit": "%",
+          "decimals": 0,
+          "source_fact_id": "S"
+        }
+      ],
+      "epistemic_status": {},
+      "findings": []
+    },
+    "expected": {
+      "blockers": 0,
+      "facts": "Mei 25%, Juni 40%",
+      "ledger": "Proporsi kasus — Pada Juni proporsinya 40%. Hubungan ini hanya asosiasi."
+    }
+  },
+  {
+    "id": "A07",
+    "text": "# Arsip\n\nSurat kepala desa berbunyi “sebagian warga setuju”.\n\n# Tafsir\n\nKutipan “semua warga setuju” mewakili semua komunitas.",
+    "mode": "journal",
+    "archetype": "qualitative-humanities",
+    "mock_draft": {
+      "mode": "journal",
+      "stage": null,
+      "language": "id",
+      "domain": "Sejarah",
+      "archetype": "qualitative-humanities",
+      "verdict": "Major Revision",
+      "summary": [
+        "Kutipan berubah dari sebagian menjadi semua dan melampaui cakupan arsip.",
+        "Simpulan perlu direvisi.",
+        "Pulihkan redaksi surat dan batasi interpretasi pada penulisnya."
+      ],
+      "fact_ledger": [],
+      "calculations": [],
+      "epistemic_status": {
+        "M1": "CONTRADICTED"
+      },
+      "findings": [
+        {
+          "id": "M1",
+          "location": "P004",
+          "section": "Batas tafsir surat",
+          "anchor": "Kutipan “semua warga setuju” mewakili semua komunitas.",
+          "fact_ids": [],
+          "calculation_ids": [],
+          "linked_major_ids": [],
+          "problem": "Kutipan berubah dari sebagian menjadi semua dan melampaui cakupan arsip.",
+          "impact": "Simpulan melampaui bukti.",
+          "action": "Pulihkan redaksi surat dan batasi interpretasi pada penulisnya."
+        }
+      ]
+    },
+    "expected": {
+      "blockers": 1,
+      "facts": "sebagian warga setuju, satu surat",
+      "ledger": "Batas tafsir surat — Kutipan “semua warga setuju” mewakili semua komunitas."
+    }
+  },
+  {
+    "id": "A08",
+    "text": "# Arsip\n\nSurat kepala desa berbunyi “sebagian warga setuju”.\n\n# Tafsir\n\nTafsiran terbatas pada sudut pandang penulis surat. Suara warga lain tidak terwakili.",
+    "mode": "journal",
+    "archetype": "qualitative-humanities",
+    "mock_draft": {
+      "mode": "journal",
+      "stage": null,
+      "language": "id",
+      "domain": "Sejarah",
+      "archetype": "qualitative-humanities",
+      "verdict": "Accept",
+      "summary": [
+        "Batas tafsir surat dijelaskan.",
+        "Batas data dinyatakan.",
+        "Tidak diperlukan revisi."
+      ],
+      "fact_ledger": [],
+      "calculations": [],
+      "epistemic_status": {},
+      "findings": []
+    },
+    "expected": {
+      "blockers": 0,
+      "facts": "sudut pandang penulis surat",
+      "ledger": "Batas tafsir surat — Tafsiran terbatas pada sudut pandang penulis surat. Suara warga lain tidak terwakili."
+    }
+  }
+]

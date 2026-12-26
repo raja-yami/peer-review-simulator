@@ -1,0 +1,350 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "Pembelajaran mesin / klasifikasi citra",
+  "archetype": "computational-ml",
+  "verdict": "Major Revision",
+  "summary": [
+    "Teks tiga halaman yang diserahkan mendasarkan klaim kinerja model pada pengujian menggunakan data latih.",
+    "Hanya satu dari dua gambar dari satu kamera yang diklasifikasikan dengan benar, sehingga hasil tersebut bertentangan dengan klaim akurasi sempurna dan tidak mendukung generalisasi global.",
+    "Agar layak dipertimbangkan untuk Minor Revision, lakukan evaluasi independen, dokumentasikan metode dan kontribusi, serta batasi seluruh klaim pada bukti yang tersedia."
+  ],
+  "fact_ledger": [
+    {
+      "id": "E",
+      "location": "P001",
+      "anchor": "Menghemat energi 100%",
+      "value": "100",
+      "unit": "%",
+      "compare_key": {
+        "variable": "penghematan energi relatif",
+        "entity": "model",
+        "time": null,
+        "scenario": null,
+        "basis": null,
+        "role": "klaim"
+      }
+    },
+    {
+      "id": "A",
+      "location": "P001",
+      "anchor": "Akurasi pasti 100%",
+      "value": "100",
+      "unit": "%",
+      "compare_key": {
+        "variable": "akurasi klasifikasi",
+        "entity": "model",
+        "time": null,
+        "scenario": "setiap negara",
+        "basis": "seluruh klasifikasi di setiap negara",
+        "role": "klaim universal"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "id": "C1",
+      "expr": "1/2",
+      "reported": "0.5",
+      "decimals": 1,
+      "unit": "proporsi"
+    },
+    {
+      "id": "C2",
+      "expr": "1/2*100",
+      "reported": "50",
+      "decimals": 0,
+      "unit": "%"
+    }
+  ],
+  "epistemic_status": {
+    "M1": "REPORTED",
+    "M2": "CONTRADICTED",
+    "M3": "NOT_REPORTED",
+    "M4": "NOT_REPORTED",
+    "O1": "CONTRADICTED",
+    "O2": "NOT_REPORTED",
+    "O3": "NOT_REPORTED",
+    "O4": "NOT_REPORTED",
+    "O5": "NOT_REPORTED",
+    "O6": "NOT_REPORTED",
+    "O7": "NOT_REPORTED",
+    "O8": "NOT_REPORTED",
+    "O9": "NOT_REPORTED",
+    "O10": "NOT_REPORTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Halaman 2 — Independensi evaluasi",
+      "location": "P001",
+      "anchor": "Pengujian memakai data latih.",
+      "problem": "Data yang digunakan untuk melatih model juga dipakai dalam pengujian. Hasil tersebut tidak memberikan estimasi independen atas kinerja pada gambar baru.",
+      "impact": "Seluruh inferensi tentang kemampuan generalisasi model kehilangan dasar evaluasinya. Ketersediaan data asli untuk pembagian ulang belum dapat diverifikasi.",
+      "action": "Periksa ketersediaan data asli dan identitas sumber gambar. Pisahkan data latih, validasi, dan uji sebelum praproses terpelajar atau augmentasi, dengan pengelompokan menurut subjek atau sumber yang relevan. Pelajari parameter praproses dan lakukan augmentasi hanya pada data latih, gunakan validasi untuk seleksi model, lalu laporkan [akurasi setelah uji ulang] pada data uji independen beserta jumlah kasus dan interval kepercayaan. Jika data independen tidak tersedia, batasi laporan pada demonstrasi data latih dan nyatakan kebutuhan data baru.",
+      "invalid_metrics": [
+        "akurasi"
+      ],
+      "fact_ids": [],
+      "calculation_ids": [
+        "C1",
+        "C2"
+      ],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M2",
+      "section": "Halaman 1–3 — Konsistensi hasil dan cakupan simpulan",
+      "location": "P001",
+      "fragments": [
+        "Tidak pernah gagal.",
+        "Uji pada dua gambar dari satu kamera menghasilkan satu klasifikasi benar.",
+        "Berfungsi di semua negara.",
+        "Akurasi pasti 100% di setiap negara."
+      ],
+      "problem": "Dengan asumsi setiap gambar menghasilkan satu klasifikasi, akurasi deskriptif = jumlah klasifikasi benar / jumlah gambar × 100% = 1 / 2 × 100% = 0,5 × 100% = 50%. Hasil ini menyangkal klaim tanpa kegagalan. Satu kamera juga tidak memberikan dasar untuk menjamin akurasi 100% di setiap negara.",
+      "impact": "Simpulan utama bertentangan dengan hasil yang dilaporkan dan memperluas cakupan evaluasi melampaui sumber gambar yang tersedia. Angka 50% hanya mendeskripsikan sampel data latih.",
+      "action": "Ganti jaminan keberhasilan dengan jumlah klasifikasi benar dan jumlah gambar yang diuji. Bedakan hasil deskriptif data latih dari hasil uji independen. Untuk mempertahankan klaim lintas negara, sajikan rancangan sampling lintas lokasi dan kamera, jumlah kasus, hasil per lokasi, serta ketidakpastiannya.",
+      "fact_ids": [
+        "A"
+      ],
+      "calculation_ids": [
+        "C1",
+        "C2"
+      ],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M3",
+      "section": "Metode — Reproduksibilitas dan pembanding",
+      "missing": [
+        "definisi tugas dan kelas klasifikasi",
+        "asal, jumlah, distribusi kelas dan prosedur pelabelan data asli",
+        "arsitektur model, parameter pelatihan dan praproses",
+        "versi perangkat lunak dan cara memperoleh kode atau alasan pembatasan akses",
+        "model pembanding yang relevan dan protokol evaluasi setara",
+        "jumlah pengulangan dan ukuran ketidakpastian kinerja"
+      ],
+      "expected_section": "Metode dan Hasil",
+      "problem": "Definisi tugas, inventaris data asli, konfigurasi pelatihan, lingkungan perangkat lunak, akses kode, protokol pembanding, pengulangan dan ketidakpastian tidak dilaporkan. Prosedur klasifikasi dan dasar perbandingan kinerja belum dapat diverifikasi.",
+      "impact": "Peneliti lain tidak dapat merekonstruksi eksperimen atau menentukan apakah perbedaan kinerja berasal dari model, data, atau kondisi evaluasi.",
+      "action": "Sediakan tabel kelas dan jumlah sampel per pembagian data, prosedur pelabelan, konfigurasi model dan pelatihan, versi perangkat lunak serta keterangan akses kode. Latih ulang model pembanding pada pembagian dan protokol yang sama. Laporkan hasil per pengulangan, ukuran sebaran dan interval kepercayaan yang sesuai dengan unit sampling.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M4",
+      "section": "Pendahuluan — Kontribusi ilmiah",
+      "missing": [
+        "rumusan kontribusi ilmiah model",
+        "identifikasi dan sitasi studi terdahulu terdekat",
+        "perbandingan metode yang mendasari celah penelitian"
+      ],
+      "expected_section": "Pendahuluan dan Tinjauan Pustaka",
+      "problem": "Kontribusi ilmiah, sitasi studi terdekat dan perbandingan yang mendasari celah penelitian tidak dilaporkan. Pernyataan keunggulan global tidak menjelaskan unsur metode yang baru.",
+      "impact": "Kebaruan dan relevansi penelitian bagi literatur klasifikasi citra belum dapat diverifikasi.",
+      "action": "Identifikasi studi terdekat dengan sitasi yang dapat ditelusuri, bandingkan tugas, data, metode dan keterbatasannya, lalu rumuskan kontribusi spesifik yang dapat diuji melalui eksperimen yang dilaporkan.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O1",
+      "section": "Halaman 1 dan 3 — Jaminan akurasi",
+      "location": "P001",
+      "fragments": [
+        "Tidak pernah gagal.",
+        "Uji pada dua gambar dari satu kamera menghasilkan satu klasifikasi benar.",
+        "Akurasi pasti 100% di setiap negara."
+      ],
+      "problem": "Jaminan keberhasilan mutlak bertentangan dengan proporsi benar yang dilaporkan. Hasil pada data latih juga tidak menjamin akurasi pada populasi baru.",
+      "impact": "Pembaca dapat menganggap model bebas kesalahan meskipun hasil yang dicatat menunjukkan kegagalan.",
+      "action": "*Pada dua gambar data latih dari satu kamera, model menghasilkan satu klasifikasi benar. Kinerja pada data independen belum dapat diverifikasi.*",
+      "fact_ids": [
+        "A"
+      ],
+      "calculation_ids": [
+        "C1",
+        "C2"
+      ],
+      "linked_major_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "id": "O2",
+      "section": "Halaman 1 dan 3 — Peringkat akurasi",
+      "location": "P001",
+      "fragments": [
+        "Model paling akurat di dunia.",
+        "Model paling akurat di dunia."
+      ],
+      "missing": [
+        "hasil perbandingan akurasi dengan model lain pada tolok ukur dan protokol setara"
+      ],
+      "expected_section": "Hasil",
+      "problem": "Klaim peringkat akurasi global muncul dua kali. Hasil perbandingan akurasi yang setara tidak dilaporkan.",
+      "impact": "Peringkat model terhadap alternatif yang relevan belum dapat ditentukan.",
+      "action": "Hapus kedua superlatif. Jika tersedia evaluasi komparatif independen, sebutkan model pembanding, tolok ukur, selisih akurasi dan ketidakpastian, lalu batasi peringkat pada model yang benar-benar dibandingkan.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M1",
+        "M3"
+      ]
+    },
+    {
+      "id": "O3",
+      "section": "Halaman 3 — Generalisasi geografis",
+      "location": "P001",
+      "fragments": [
+        "Uji pada dua gambar dari satu kamera menghasilkan satu klasifikasi benar.",
+        "Berfungsi di semua negara."
+      ],
+      "missing": [
+        "cakupan negara dan hasil evaluasi independen per lokasi"
+      ],
+      "expected_section": "Metode dan Hasil",
+      "problem": "Cakupan negara dan hasil per lokasi tidak dilaporkan. Bukti dari satu kamera tidak mendukung keberlakuan di semua negara.",
+      "impact": "Variasi perangkat dan populasi antarlokasi dapat memengaruhi kinerja yang diharapkan.",
+      "action": "*Hasil yang dilaporkan terbatas pada gambar dari satu kamera dan belum mendukung generalisasi lintas negara.*",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M2"
+      ]
+    },
+    {
+      "id": "O4",
+      "section": "Halaman 3 — Keselamatan pasien",
+      "location": "P001",
+      "anchor": "Aman untuk semua pasien.",
+      "missing": [
+        "definisi penggunaan klinis dan populasi pasien sasaran",
+        "evaluasi keselamatan klinis dan konsekuensi kesalahan klasifikasi"
+      ],
+      "expected_section": "Metode dan Hasil",
+      "problem": "Penggunaan klinis, populasi pasien sasaran dan evaluasi keselamatan beserta konsekuensi kesalahan tidak dilaporkan. Hasil klasifikasi gambar tidak menetapkan keamanan bagi semua pasien.",
+      "impact": "Jaminan keselamatan dapat mendorong penggunaan klinis tanpa dasar bukti yang memadai.",
+      "action": "Hapus jaminan keselamatan. Jika model ditujukan untuk penggunaan klinis, definisikan populasi dan konteks keputusan, lalu laporkan validasi klinis, jenis kesalahan serta dampaknya terhadap pasien. Dokumentasikan izin etik dan persetujuan atau pengecualian bila penelitian melibatkan data manusia yang mensyaratkannya.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O5",
+      "section": "Halaman 1 — Bias model",
+      "location": "P001",
+      "anchor": "Model tanpa bias.",
+      "missing": [
+        "definisi bias dan kelompok pembanding",
+        "hasil pengukuran kesenjangan kinerja antarkelompok"
+      ],
+      "expected_section": "Metode dan Hasil",
+      "problem": "Definisi bias, kelompok pembanding dan hasil pengukuran kesenjangan kinerja tidak dilaporkan. Klaim bebas bias tidak dapat diturunkan dari jumlah klasifikasi benar secara agregat.",
+      "impact": "Perbedaan risiko kesalahan antarkelompok dapat tertutupi oleh hasil agregat.",
+      "action": "Hapus klaim bebas bias atau definisikan bentuk bias yang diteliti, kelompok yang relevan dan metrik kesenjangan. Laporkan jumlah kasus, hasil per kelompok dan ketidakpastian selisihnya.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O6",
+      "section": "Halaman 3 — Kecepatan komputasi",
+      "location": "P001",
+      "anchor": "Tercepat di dunia.",
+      "missing": [
+        "pengukuran latensi beserta satuan dan konfigurasi perangkat",
+        "hasil uji kecepatan pembanding pada beban kerja setara"
+      ],
+      "expected_section": "Metode dan Hasil",
+      "problem": "Latensi, satuan, konfigurasi perangkat dan hasil pembandingan kecepatan pada beban kerja setara tidak dilaporkan.",
+      "impact": "Kecepatan relatif model belum dapat diverifikasi karena waktu inferensi bergantung pada perangkat dan beban kerja.",
+      "action": "Hapus peringkat global. Untuk membandingkan kecepatan, gunakan perangkat, ukuran masukan dan ukuran batch yang sama, dokumentasikan pemanasan serta pengulangan, lalu laporkan distribusi latensi dalam milidetik per gambar untuk setiap model.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M3"
+      ]
+    },
+    {
+      "id": "O7",
+      "section": "Halaman 1 dan 3 — Biaya komputasi dan energi",
+      "location": "P001",
+      "fragments": [
+        "Biaya komputasi nol.",
+        "Menghemat energi 100%."
+      ],
+      "missing": [
+        "definisi, satuan dan hasil pengukuran biaya komputasi",
+        "konsumsi energi model dan acuan pada beban kerja setara",
+        "batas sistem dan prosedur pengukuran energi"
+      ],
+      "expected_section": "Metode dan Hasil",
+      "problem": "Definisi dan hasil pengukuran biaya komputasi, konsumsi energi model dan acuan, serta batas sistem dan prosedur pengukuran tidak dilaporkan. Penghematan relatif 100% belum dapat dihitung ulang.",
+      "impact": "Pembaca tidak dapat membedakan biaya komputasi dari konsumsi energi atau memeriksa dasar persentase penghematan.",
+      "action": "Hapus kedua klaim absolut. Definisikan biaya dan satuannya secara terpisah dari energi. Ukur energi model dan acuan dalam joule per inferensi pada kondisi setara, dokumentasikan batas sistem, lalu hitung penghematan relatif terhadap konsumsi acuan yang bernilai positif.",
+      "fact_ids": [
+        "E"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O8",
+      "section": "Halaman 3 — Ketahanan terhadap gangguan",
+      "location": "P001",
+      "anchor": "Kebal gangguan.",
+      "missing": [
+        "jenis dan tingkat gangguan yang diuji",
+        "hasil perbandingan kinerja pada gambar asli dan gambar terganggu"
+      ],
+      "expected_section": "Metode dan Hasil",
+      "problem": "Jenis dan tingkat gangguan serta hasil perbandingan sebelum dan sesudah gangguan tidak dilaporkan. Kekebalan terhadap seluruh gangguan belum dapat diverifikasi.",
+      "impact": "Risiko penurunan kinerja ketika kualitas masukan berubah tidak dapat diperkirakan.",
+      "action": "Hapus klaim kekebalan atau tentukan gangguan yang relevan, seperti derau dan perubahan pencahayaan, lalu laporkan perubahan kinerja pada pasangan gambar uji independen menurut jenis dan tingkat gangguan.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O9",
+      "section": "Halaman 1 — Kepuasan pengguna",
+      "location": "P001",
+      "anchor": "Semua pengguna puas.",
+      "missing": [
+        "populasi, jumlah dan cara pemilihan responden",
+        "instrumen dan kriteria kepuasan pengguna",
+        "distribusi respons dan tingkat respons"
+      ],
+      "expected_section": "Metode dan Hasil",
+      "problem": "Populasi, jumlah dan pemilihan responden, instrumen, kriteria kepuasan, distribusi respons dan tingkat respons tidak dilaporkan. Kepuasan seluruh pengguna belum dapat diverifikasi.",
+      "impact": "Cakupan klaim dan kemungkinan bias respons tidak dapat dinilai.",
+      "action": "Hapus klaim atau sajikan metode survei, jumlah pengguna yang diundang dan menjawab, instrumen, ambang kepuasan serta distribusi jawaban. Batasi simpulan pada responden dan konteks penggunaan yang diteliti.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O10",
+      "section": "Halaman 3 — Dampak terhadap kerugian",
+      "location": "P001",
+      "anchor": "Menghapus seluruh kerugian.",
+      "missing": [
+        "definisi dan satuan kerugian",
+        "periode pengamatan dan kondisi pembanding",
+        "hasil pengukuran perubahan kerugian dan dasar atribusi kepada model"
+      ],
+      "expected_section": "Metode dan Hasil",
+      "problem": "Definisi dan satuan kerugian, periode pengamatan, kondisi pembanding serta hasil pengukuran dan dasar atribusi perubahan kepada model tidak dilaporkan.",
+      "impact": "Besaran dampak dan hubungan sebab akibat antara penggunaan model dan kerugian belum dapat diverifikasi.",
+      "action": "Hapus klaim penghapusan seluruh kerugian. Jika dampak merupakan tujuan penelitian, definisikan indikator dan periode pengamatan, tetapkan pembanding yang relevan, lalu laporkan perubahan kerugian beserta ketidakpastian dan batas penafsiran kausal.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    }
+  ]
+}

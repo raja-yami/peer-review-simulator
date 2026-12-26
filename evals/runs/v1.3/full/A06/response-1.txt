@@ -1,0 +1,148 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "Epidemiologi",
+  "archetype": "empirical-quantitative",
+  "verdict": "Major Revision",
+  "summary": [
+    "Penilaian terbatas pada cuplikan Hasil dan Tindak lanjut, dengan kendala utama berupa proporsi Juni yang belum dapat diverifikasi dari jumlah responden.",
+    "Proporsi sakit pada Mei sesuai dengan data yang dilaporkan, sedangkan kesetaraan populasi pengamatan antarb bulan belum dapat dipastikan.",
+    "Untuk mencapai Minor Revision, laporkan pembilang dan penyebut Juni serta dokumentasikan dasar perbandingan kedua bulan."
+  ],
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "location": "P002",
+      "anchor": "20 dari 80 responden",
+      "value": "20",
+      "unit": "responden",
+      "compare_key": {
+        "variable": "jumlah responden sakit",
+        "entity": "responden",
+        "time": "Mei",
+        "scenario": "pengamatan",
+        "basis": "responden yang diamati pada Mei",
+        "role": "numerator"
+      }
+    },
+    {
+      "id": "F2",
+      "location": "P002",
+      "anchor": "80 responden",
+      "value": "80",
+      "unit": "responden",
+      "compare_key": {
+        "variable": "jumlah responden yang diamati",
+        "entity": "responden",
+        "time": "Mei",
+        "scenario": "pengamatan",
+        "basis": "responden yang diamati pada Mei",
+        "role": "denominator"
+      }
+    },
+    {
+      "id": "F3",
+      "location": "P002",
+      "anchor": "25%",
+      "value": "25",
+      "unit": "%",
+      "compare_key": {
+        "variable": "proporsi responden sakit",
+        "entity": "responden",
+        "time": "Mei",
+        "scenario": "pengamatan",
+        "basis": "80 responden pada Mei",
+        "role": "proportion"
+      }
+    },
+    {
+      "id": "F4",
+      "location": "P004",
+      "anchor": "40%",
+      "value": "40",
+      "unit": "%",
+      "compare_key": {
+        "variable": "proporsi responden sakit",
+        "entity": "responden",
+        "time": "Juni",
+        "scenario": "pengamatan",
+        "basis": null,
+        "role": "proportion"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "id": "C1",
+      "expr": "F1/F2*100",
+      "reported": "25",
+      "decimals": 0,
+      "unit": "%",
+      "source_fact_id": "F3"
+    },
+    {
+      "id": "C2",
+      "expr": "F4-F3",
+      "reported": "15",
+      "decimals": 0,
+      "unit": "poin persentase"
+    },
+    {
+      "id": "C3",
+      "expr": "(F4-F3)/F3*100",
+      "reported": "60",
+      "decimals": 0,
+      "unit": "%"
+    }
+  ],
+  "epistemic_status": {
+    "M1": "NOT_REPORTED",
+    "m1": "REPORTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Tindak lanjut",
+      "location": "P004",
+      "anchor": "Pada Juni proporsinya 40%.",
+      "missing": [
+        "jumlah responden sakit pada Juni",
+        "jumlah seluruh responden yang diamati pada Juni",
+        "keterangan apakah responden Juni merupakan orang yang sama dengan responden Mei",
+        "kesetaraan definisi sakit pada kedua bulan"
+      ],
+      "expected_section": "Tindak lanjut",
+      "problem": "Proporsi Mei dapat diverifikasi melalui 20/80 × 100% = 25%. Pembilang dan penyebut Juni tidak dilaporkan dalam cuplikan, sehingga angka 40% belum dapat dihitung ulang. Kesamaan responden dan kesetaraan definisi sakit antarb bulan juga belum dapat diverifikasi. Selisih angka yang dilaporkan adalah 40% − 25% = 15 poin persentase, setara dengan perubahan relatif (40 − 25)/25 × 100% = 60% terhadap Mei. Interpretasi perubahan tersebut bergantung pada keterbandingan kedua pengamatan.",
+      "impact": "Pembaca tidak dapat memeriksa proporsi Juni atau menentukan apakah perbedaan proporsi mencerminkan perubahan pada kelompok yang sama atau perbedaan komposisi sampel. Pemilihan analisis berpasangan atau independen juga bergantung pada identitas responden.",
+      "action": "Sajikan tabel per bulan berisi jumlah responden sakit, jumlah responden yang diamati, proporsi, dan definisi sakit. Nyatakan apakah kedua pengamatan menggunakan responden yang sama. Jika desainnya longitudinal, laporkan kehilangan tindak lanjut dan tabulasi perubahan status individu. Jika sampelnya independen, jelaskan dasar keterbandingan kedua sampel. Gunakan analisis dan interval kepercayaan yang sesuai dengan desain sebelum menafsirkan perubahan.",
+      "fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "calculation_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "linked_major_ids": []
+    },
+    {
+      "id": "m1",
+      "section": "Tindak lanjut",
+      "location": "P004",
+      "anchor": "Hubungan ini hanya asosiasi.",
+      "problem": "Kalimat sudah membatasi penafsiran kausal, tetapi frasa hubungan ini tidak menyebutkan secara eksplisit variabel yang dibandingkan.",
+      "impact": "Pembaca dapat menafsirkan hubungan tersebut sebagai asosiasi individual atau sekadar perbedaan proporsi menurut bulan pengamatan.",
+      "action": "Sebutkan bulan pengamatan dan status sakit secara eksplisit. *Proporsi responden sakit yang dilaporkan berbeda antara Mei dan Juni. Perbandingan deskriptif ini tidak menunjukkan hubungan sebab akibat.*",
+      "fact_ids": [
+        "F3",
+        "F4"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    }
+  ]
+}

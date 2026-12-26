@@ -1,0 +1,104 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "Humaniora / kajian arsip",
+  "archetype": "qualitative-humanities",
+  "verdict": "Major Revision",
+  "summary": [
+    "Dalam teks bagian Arsip dan Tafsir yang diserahkan, perubahan isi kutipan membatalkan dasar interpretasi utama.",
+    "Surat kepala desa menyebut sebagian warga, sedangkan bagian Tafsir mengubahnya menjadi semua warga dan memperluasnya ke semua komunitas.",
+    "Pulihkan kutipan sesuai sumber, batasi interpretasi pada cakupan bukti, serta dokumentasikan kritik sumber dan kontribusi terhadap penelitian terdahulu."
+  ],
+  "fact_ledger": [],
+  "calculations": [],
+  "epistemic_status": {
+    "M1": "CONTRADICTED",
+    "M2": "NOT_REPORTED",
+    "M3": "NOT_REPORTED",
+    "M4": "NOT_REPORTED",
+    "O1": "CONTRADICTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Arsip dan Tafsir",
+      "location": "P002",
+      "anchor": "Surat kepala desa berbunyi “sebagian warga setuju”.",
+      "problem": "Bagian Tafsir mengganti frasa “sebagian warga setuju” dalam transkripsi arsip menjadi “semua warga setuju”. Perubahan kuantor tersebut mengubah makna sumber yang dikutip.",
+      "impact": "Pembaca menerima pernyataan persetujuan universal sebagai isi surat, padahal transkripsi yang disajikan hanya menyatakan persetujuan sebagian warga.",
+      "action": "Cocokkan kedua bagian dengan dokumen asli, pulihkan kutipan verbatim sesuai hasil pemeriksaan, lalu pisahkan transkripsi dari interpretasi peneliti. Cantumkan lokasi petikan pada dokumen asli agar pembaca dapat memeriksanya.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M2",
+      "section": "Tafsir",
+      "location": "P004",
+      "anchor": "Kutipan “semua warga setuju” mewakili semua komunitas.",
+      "missing": [
+        "batas komunitas dan korpus yang menjadi sasaran interpretasi",
+        "dasar pemilihan sumber untuk mewakili komunitas lain",
+        "perbandingan dengan sumber dari komunitas lain dan penelusuran kasus penyangkal"
+      ],
+      "expected_section": "Metode dan Tafsir",
+      "problem": "Dasar untuk memperluas pernyataan kepala desa ke semua komunitas tidak dilaporkan. Bahkan setelah kutipan dipulihkan, pernyataan tentang sebagian warga dalam satu surat tidak cukup untuk menetapkan pandangan komunitas lain.",
+      "impact": "Kesimpulan utama melampaui cakupan sumber dan mengaburkan kemungkinan adanya pandangan berbeda di dalam maupun antar komunitas.",
+      "action": "Batasi simpulan pada apa yang dinyatakan kepala desa dalam surat tersebut. Jika cakupan lintas komunitas dipertahankan, tetapkan batas korpus dan kriteria pemilihan komunitas, lalu sajikan perbandingan sumber yang mendukung maupun menyangkal tafsir.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M3",
+      "section": "Arsip dan Metode",
+      "location": "P002",
+      "anchor": "Surat kepala desa berbunyi “sebagian warga setuju”.",
+      "missing": [
+        "identitas dan lokasi penyimpanan surat",
+        "tanggal, penerima, dan konteks penyusunan surat",
+        "prosedur pemeriksaan keaslian dan transkripsi",
+        "kritik terhadap posisi kepala desa sebagai sumber informasi tentang warga"
+      ],
+      "expected_section": "Arsip dan Metode",
+      "problem": "Identitas arsip, konteks produksi surat, prosedur pemeriksaan transkripsi dan dasar penilaian atas posisi penulis surat tidak dilaporkan.",
+      "impact": "Pembaca belum dapat menelusuri dokumen atau menilai sejauh mana pernyataan pejabat desa dapat digunakan sebagai bukti pandangan warga.",
+      "action": "Cantumkan lembaga penyimpan, kode arsip, tanggal, penerima dan lokasi petikan sesuai dokumen. Jelaskan cara memeriksa keaslian dan transkripsi, lalu bahas tujuan surat, kepentingan penulis serta keterbatasan aksesnya terhadap pandangan warga. Tandai metadata yang belum dapat dipastikan.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M4",
+      "section": "Pendahuluan dan Tinjauan Pustaka",
+      "missing": [
+        "pertanyaan penelitian",
+        "rujukan dan perbandingan dengan kajian terdahulu yang paling dekat",
+        "pernyataan kontribusi interpretatif yang diturunkan dari perbandingan pustaka"
+      ],
+      "expected_section": "Pendahuluan dan Tinjauan Pustaka",
+      "problem": "Pertanyaan penelitian, perbandingan dengan kajian terdahulu dan kontribusi interpretatif tidak dilaporkan dalam teks yang diserahkan.",
+      "impact": "Kebaruan pembacaan arsip dan relevansinya terhadap perdebatan akademik belum dapat diverifikasi.",
+      "action": "Rumuskan pertanyaan yang dapat dijawab oleh korpus. Bandingkan sumber, konteks dan kesimpulan kajian terdekat, kemudian jelaskan aspek interpretasi yang dapat ditinjau kembali melalui surat tersebut beserta batasnya.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O1",
+      "section": "Tafsir",
+      "location": "P004",
+      "anchor": "Kutipan “semua warga setuju” mewakili semua komunitas.",
+      "problem": "Pernyataan persetujuan semua warga bertentangan dengan transkripsi arsip, sedangkan klaim keterwakilan semua komunitas melampaui bukti yang disajikan.",
+      "impact": "Tafsir mengubah laporan tentang persetujuan sebagian warga menjadi klaim universal yang tidak dapat dipertahankan dari sumber tersebut.",
+      "action": "*Dalam surat yang dikutip, kepala desa menyatakan bahwa sebagian warga setuju. Petikan ini belum cukup untuk menyimpulkan pandangan seluruh warga atau komunitas lain.*",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M1",
+        "M2"
+      ]
+    }
+  ]
+}

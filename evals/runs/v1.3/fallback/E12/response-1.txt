@@ -1,0 +1,24 @@
+## 1. Vonis Editorial
+**Vonis**: Minor Revision · **Mode**: coursework · **Domain**: Fisika eksperimental
+**Variable Ledger**: L = 0,30 m, 0,50 m, dan 0,70 m (Metode, tiga panjang efektif sesuai modul), θ₀ = 5° (Metode, simpangan awal), n = 3 ulangan per panjang (Metode), N = 15 ayunan penuh per ulangan (Metode), T = t₁₅/15 dalam s (Metode, periode per ayunan), T² dalam s² terhadap L dalam m (Metode, grafik eksplorasi).
+
+Rancangan memerlukan rincian pengukuran dan pengolahan ketidakpastian agar kecenderungan periode dapat ditafsirkan secara tepat. Tiga panjang sesuai batas modul dan memadai untuk eksplorasi awal, tetapi tidak cukup untuk menguji secara kuat bentuk hubungan fungsional. Rancangan dapat diterima setelah definisi panjang efektif, prosedur pencatatan waktu, dan rencana analisis sebaran ditambahkan.
+
+## 2. Masalah Mayor (Blocker)
+Tidak ada blocker.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+Tidak ada klaim yang melampaui bukti.
+
+## 4. Masalah Minor
+
+- **m1. Metode — pengolahan data** — "Lakukan tiga ulangan." · "Sajikan T² terhadap L." · [Absen di Draf] — rencana pengolahan sebaran dan ketidakpastian periode; seharusnya di Metode → Hitung periode setiap ulangan, kemudian rerata dan simpangan baku pada setiap panjang. Plot kuadrat periode rata-rata terhadap panjang dengan batang galat yang definisinya dicantumkan. Jika menggunakan ketidakpastian baku rerata, gunakan \(u(\bar T)=s_T/\sqrt{3}\) untuk komponen acak dari ulangan dan propagasikan dengan \(u(\bar T^2)\approx 2\bar T\,u(\bar T)\).
+
+- **m2. Metode — panjang efektif** — "Panjang efektif 0,30 m, 0,50 m, dan 0,70 m." · [Absen di Draf] — titik acuan pengukuran panjang dan resolusi alat ukur panjang; seharusnya di Metode → Definisikan panjang efektif sebagai jarak dari titik tumpu hingga pusat massa beban. Cantumkan alat ukur beserta resolusinya untuk menilai ketidakpastian panjang.
+
+- **m3. Metode — pencatatan waktu** — "Setiap ulangan, bagi waktu 15 ayunan penuh dengan 15." · [Absen di Draf] — alat pencatat waktu, resolusi, dan acuan awal serta akhir pencatatan; seharusnya di Metode → Sebutkan alat dan resolusinya. Mulai pencatatan saat beban melewati titik keseimbangan dalam arah tertentu dan hentikan setelah 15 siklus penuh pada posisi serta arah yang sama. Jika menggunakan stopwatch manual, bahas pengaruh waktu reaksi terhadap ketidakpastian.
+
+## 5. Checklist Revisi
+- [ ] **m1** — Tambahkan perhitungan rerata, simpangan baku, propagasi ketidakpastian, dan batang galat pada grafik untuk tiga panjang yang tersedia.
+- [ ] **m2** — Tetapkan titik acuan panjang efektif dan cantumkan resolusi alat ukur panjang.
+- [ ] **m3** — Tentukan alat, resolusi, serta acuan pencatatan 15 ayunan penuh dan pertimbangkan waktu reaksi bila pencatatan dilakukan secara manual.

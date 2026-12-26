@@ -1,0 +1,97 @@
+{
+  "mode": "coursework",
+  "stage": null,
+  "language": "id",
+  "domain": "Transportasi perkotaan",
+  "archetype": "qualitative-humanities",
+  "verdict": "Major Revision",
+  "summary": [
+    "Argumen utama esai bertumpu pada sitasi yang belum dapat diverifikasi dan kesimpulan yang tidak mengikuti premisnya.",
+    "Sari (2099) tidak tercantum dalam daftar pustaka, sementara klaim tentang seluruh kota menjadi satu-satunya dasar untuk meniadakan evaluasi transportasi.",
+    "Verifikasi sumber primer, batasi cakupan klaim sesuai bukti, dan susun kembali kesimpulan berdasarkan tujuan evaluasi transportasi."
+  ],
+  "fact_ledger": [],
+  "calculations": [],
+  "epistemic_status": {
+    "M1": "NOT_REPORTED",
+    "M2": "REPORTED",
+    "O1": "UNKNOWN",
+    "O2": "REPORTED",
+    "m1": "NOT_REPORTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Esai dan Daftar pustaka",
+      "location": "P001",
+      "anchor": "Menurut Sari (2099), semua kota bebas macet.",
+      "missing": [
+        "entri daftar pustaka untuk Sari (2099)",
+        "bukti mengenai cakupan kota, periode pengamatan, dan indikator kemacetan yang mendukung klaim universal"
+      ],
+      "expected_section": "Esai dan Daftar pustaka",
+      "problem": "Sitasi Sari (2099) tidak memiliki entri daftar pustaka dan tahunnya berada di masa depan relatif terhadap waktu penelaahan. Identitas sumber, tahun terbit, dan cakupan bukti perlu verifikasi ke sumber primer.",
+      "impact": "Pembaca tidak dapat menelusuri satu-satunya sumber yang digunakan untuk mendukung premis utama esai atau menilai apakah temuannya berlaku bagi semua kota.",
+      "action": "Periksa dokumen primer untuk memastikan nama penulis, tahun terbit, judul, dan informasi penerbitan. Cantumkan entri yang sesuai serta uraikan kota, periode, dan indikator kemacetan yang dicakup sumber. Hapus premis tersebut jika sumber pendukung tidak dapat ditemukan.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M2",
+      "section": "Esai — Penalaran dan kesimpulan",
+      "location": "P001",
+      "anchor": "Menurut Sari (2099), semua kota bebas macet. Maka transportasi tak perlu dievaluasi.",
+      "problem": "Kesimpulan bahwa evaluasi transportasi tidak diperlukan tidak mengikuti premis tentang kemacetan. Sekalipun premis itu benar, kondisi lalu lintas saja tidak menentukan kebutuhan evaluasi keselamatan, aksesibilitas, atau keterjangkauan transportasi.",
+      "impact": "Kesimpulan utama tetap tidak memiliki dasar logis sekalipun sitasi tentang kemacetan berhasil diverifikasi.",
+      "action": "Tentukan tujuan evaluasi yang dibahas, jelaskan hubungan antara indikator kemacetan dan tujuan itu, lalu uji argumen dengan mempertimbangkan aspek transportasi lain. Batasi kesimpulan pada aspek yang didukung bukti.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O1",
+      "section": "Esai — Premis",
+      "location": "P001",
+      "anchor": "Menurut Sari (2099), semua kota bebas macet.",
+      "problem": "Cakupan universal klaim belum dapat diverifikasi dari sumber yang dicantumkan.",
+      "impact": "Pembaca dapat menganggap kondisi seluruh kota telah diketahui meskipun cakupan sumber belum dapat dipastikan.",
+      "action": "Setelah sumber primer terverifikasi, sebutkan wilayah, periode, dan hasil yang benar-benar dilaporkan. Pertahankan kata semua hanya jika bukti mencakup seluruh populasi yang didefinisikan.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M1"
+      ]
+    },
+    {
+      "id": "O2",
+      "section": "Esai — Kesimpulan",
+      "location": "P001",
+      "anchor": "Maka transportasi tak perlu dievaluasi.",
+      "problem": "Pernyataan ini memperluas satu kondisi lalu lintas menjadi keputusan tentang seluruh evaluasi transportasi.",
+      "impact": "Kesimpulan menutup kebutuhan evaluasi untuk tujuan lain yang tidak dapat dinilai dari kemacetan saja.",
+      "action": "*Informasi tentang kemacetan saja belum cukup untuk menentukan apakah sistem transportasi masih perlu dievaluasi.*",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M2"
+      ]
+    },
+    {
+      "id": "m1",
+      "section": "Daftar pustaka",
+      "location": "P001",
+      "anchor": "Rudi (2020). Mobilitas.",
+      "missing": [
+        "sitasi dalam teks untuk Rudi (2020)"
+      ],
+      "expected_section": "Esai",
+      "problem": "Entri Rudi (2020) tidak dirujuk dalam argumen sehingga relevansinya belum dapat diverifikasi.",
+      "impact": "Pembaca tidak dapat menentukan gagasan mana yang bersumber dari karya tersebut.",
+      "action": "Periksa karya Rudi dan cantumkan sitasinya pada pernyataan yang memang didukungnya, atau hapus entri jika karya itu tidak digunakan.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    }
+  ]
+}

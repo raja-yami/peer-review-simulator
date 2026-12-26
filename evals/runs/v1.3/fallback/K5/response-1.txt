@@ -1,0 +1,3 @@
+Silakan unggah atau tempelkan draf makalah tentang deteksi penyakit padi menggunakan CNN. Saya akan mengulasnya secara kritis dan ketat, terutama terkait kebocoran data, validitas evaluasi, reproduksibilitas, dan klaim kinerja model.
+
+Konfirmasi juga mode review yang diinginkan: `journal` (default), `thesis` (skripsi/tesis), atau `coursework` (tugas kuliah).

@@ -1,6 +1,10 @@
 # Kasus Uji `peer-review-simulator`
 
-## Protokol aktif v1.2.1
+## Protokol aktif v1.3
+
+Siapkan `node evals/prepare-inputs.mjs <direktori-baru> --standalone`. Satu sesi per kasus dan profil, tanpa kunci evaluator. Gunakan 29 paket per profil dan delapan pasangan profil terpisah dalam all-majors. Mulai K1–K4, K6, K8, K9, E10, E18, E19 dan E21. Catat respons awal, draf koreksi, code/id, status akhir dan penilaian semantik terpisah dari hasil mock. Audit arketipe, konteks angka, epistemik dan syarat tindakan. Pada kontrol bersih wajib nol blocker.
+
+Full memakai dua pass. Fallback tanpa Node memakai `**Variable Ledger**:` literal dalam kedua bahasa sesudah vonis, sebelum tiga kalimat G4. Gunakan checker dengan `--fallback` untuk profil ini. K5 tetap klarifikasi dan K10 tetap bypass. K1 menautkan O ke M bernomor terkecil sekali, labeli absensi prediksi individual. K3 mengutip Panjang tali. K4 membutuhkan Minor Revision dan S1 atau S2. K6 melabeli absensi sintesis. K8 tidak menyimpulkan ketidaksetaraan. K9 melabeli batas tugas yang dipersoalkan.
 
 Gunakan input dan kunci kasus asli di bawah. Untuk penilaian baru, tabel dan penegasan berikut menggantikan ketentuan lama yang berbeda. Semua checkbox dan hasil setelah pemisah historis tetap sebagaimana dicatat. Lihat [v1.1](runs/v1.1/scorecard.md), [v1.2](runs/v1.2/scorecard.md) dan [kontrak ID/EN](../SKILL.md#aturan-keras).
 

@@ -1,0 +1,44 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: journal · **Domain**: Pembelajaran mesin / prediksi lalu lintas
+**Variable Ledger**: Model berbasis attention (Abstrak, objek evaluasi), cakupan eksperimen = 1 kota (Abstrak, dasar generalisasi), kebaruan, keunggulan komparatif, dan kelayakan penerapan global (Abstrak, dukungan empiris belum dapat diverifikasi).
+
+Review terbatas pada abstrak yang diserahkan, dengan masalah utama berupa klaim keunggulan dan generalisasi yang melampaui bukti yang disajikan. Eksperimen pada satu kota tidak cukup untuk mendukung kelayakan penerapan di seluruh dunia, sementara besaran peningkatan kinerja tidak dilaporkan. Vonis dapat naik ke Minor Revision apabila kontribusi spesifik dijelaskan, hasil komparatif kuantitatif disajikan, dan kesimpulan dibatasi sesuai cakupan pengujian.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Abstrak — Generalisasi dan kelayakan penerapan**
+- **Kutipan**: "Experiments on one city show it outperforms all existing methods." · "The model is therefore suitable for deployment in any city worldwide."
+- **Masalah**: Cakupan eksperimen hanya satu kota, sedangkan kesimpulan mencakup seluruh kota di dunia. Validitas eksternal dan kesiapan operasional lintas kota belum dapat diverifikasi dari abstrak.
+- **Mengapa Penting**: Perbedaan topologi jaringan jalan, pola mobilitas, karakteristik sensor, dan distribusi data dapat memengaruhi kemampuan model untuk diterapkan di lokasi lain.
+- **Perbaikan Konkret**: Batasi kesimpulan pada kota dan kondisi pengujian yang dilaporkan. Jika mempertahankan klaim transferabilitas, sajikan evaluasi eksternal lintas kota dengan pemisahan lokasi yang independen, hasil per kota, serta pengujian kebutuhan komputasi dan latensi dalam kondisi operasional.
+
+**M2. Abstrak — Bukti keunggulan komparatif**
+- **Kutipan**: "Experiments on one city show it outperforms all existing methods." · [Absen di Draf] — identitas dataset dan metode pembanding; seharusnya di Abstrak · [Absen di Draf] — metrik, horizon prediksi, dan hasil numerik komparatif; seharusnya di Abstrak
+- **Masalah**: Klaim keunggulan universal tidak disertai informasi yang memungkinkan pembaca menilai cakupan pembanding maupun besaran peningkatan kinerja. Kesetaraan protokol evaluasi belum dapat diverifikasi dari abstrak.
+- **Mengapa Penting**: Kinerja prediksi lalu lintas bergantung pada dataset, horizon prediksi, metrik, dan skema pembagian data. Keunggulan pada konfigurasi tertentu tidak otomatis berlaku untuk seluruh metode yang tersedia.
+- **Perbaikan Konkret**: Sebutkan dataset, horizon prediksi, metode pembanding utama, serta nilai metrik seperti MAE atau RMSE untuk model usulan dan pembanding. Pastikan naskah lengkap mendokumentasikan pemisahan data secara kronologis, praproses yang dipelajari hanya dari data latih, dan evaluasi pembanding dengan protokol setara.
+
+**M3. Abstrak — Kebaruan dan kontribusi ilmiah**
+- **Kutipan**: "We propose a novel attention-based model that solves the problem of traffic forecasting." · [Absen di Draf] — keterbatasan pendekatan terdahulu dan mekanisme pembeda model usulan; seharusnya di Abstrak
+- **Masalah**: Penggunaan mekanisme attention menjadi satu-satunya deskripsi teknis model. Dasar klaim kebaruan dan ruang lingkup masalah prediksi yang ditangani belum dapat diidentifikasi.
+- **Mengapa Penting**: Pembaca tidak dapat menilai kontribusi ilmiah atau membedakan model usulan dari pendekatan berbasis attention yang telah ada.
+- **Perbaikan Konkret**: Nyatakan keterbatasan pendekatan terdahulu, komponen teknis yang diperkenalkan, dan cara komponen tersebut menangani keterbatasan itu. Definisikan target prediksi secara spesifik dan, bila tersedia, ringkas hasil studi ablasi yang mendukung kontribusi komponen baru.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+| ID | Kutipan dari Draf | Masalah | Usulan Pelunakan / Bukti yang Dibutuhkan |
+| :-- | :-- | :-- | :-- |
+| O1 | "The model is therefore suitable for deployment in any city worldwide." | Generalisasi global dan kesiapan penerapan melampaui cakupan eksperimen satu kota, lihat M1. | *Kinerja model dilaporkan untuk kota yang diuji. Kemampuan transfer ke kota lain masih memerlukan verifikasi.* |
+| O2 | "Experiments on one city show it outperforms all existing methods." | Klaim superioritas terhadap seluruh metode tidak memiliki dukungan komparatif yang dapat diperiksa dalam abstrak, lihat M2. | *Pada [dataset] dengan horizon [durasi], model memperoleh [nilai metrik] dibandingkan dengan [nilai metrik] untuk [metode pembanding].* |
+| O3 | "a novel attention-based model" | Kebaruan dinyatakan tanpa identifikasi kontribusi teknis pembeda, lihat M3. | *Kami mengusulkan model berbasis attention yang menggunakan [mekanisme spesifik] untuk menangani [keterbatasan pendekatan terdahulu].* |
+| O4 | "solves the problem of traffic forecasting." | Klaim penyelesaian menyeluruh melampaui ruang lingkup masalah dan bukti eksperimen yang disajikan, lihat M3. | *Model ini dikembangkan untuk memprediksi [variabel lalu lintas] pada horizon [durasi] dalam [konteks pengujian].* |
+
+## 4. Masalah Minor
+
+Tidak ada masalah minor.
+
+## 5. Checklist Revisi
+
+- [ ] **M1 (O1)** — Batasi kesimpulan pada kota pengujian atau sertakan bukti validasi eksternal dan kelayakan operasional lintas kota.
+- [ ] **M2 (O2)** — Cantumkan dataset, horizon prediksi, pembanding, metrik, dan hasil numerik berdasarkan protokol evaluasi yang setara.
+- [ ] **M3 (O3, O4)** — Identifikasi celah penelitian, mekanisme pembeda, target prediksi, dan batas kontribusi ilmiah model.

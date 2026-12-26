@@ -1,0 +1,40 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: journal · **Domain**: pendidikan / penelitian kualitatif
+**Variable Ledger**: Partisipan = enam guru (Metode, basis pemilihan purposif dan wawancara), pengalaman mengajar = fokus wawancara (Metode), persetujuan dan anonimisasi = perlindungan partisipan (Metode), tema = hasil pemilihan peneliti (Metode, dasar interpretasi belum dapat diverifikasi).
+
+Penilaian terbatas pada cuplikan Metode yang belum menyediakan informasi memadai untuk menelusuri proses pembentukan tema. Kriteria pemilihan partisipan, prosedur wawancara, dan strategi menjaga kredibilitas interpretasi tidak dilaporkan dalam cuplikan. Vonis dapat naik menjadi Minor Revision apabila prosedur tersebut didokumentasikan sehingga hubungan antara data wawancara dan tema dapat ditelusuri.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Metode — Analisis data dan kredibilitas interpretasi**
+- **Kutipan**: "Tema dipilih peneliti." · [Absen di Draf] — pendekatan analisis dan tahapan pembentukan tema; seharusnya di Metode · [Absen di Draf] — dasar pemilihan dan peninjauan tema; seharusnya di Metode · [Absen di Draf] — refleksivitas peneliti dan strategi kredibilitas; seharusnya di Metode
+- **Masalah**: Cuplikan menyebut pihak yang memilih tema, tetapi proses interpretasi, dasar keputusan analitis, dan pengelolaan pengaruh perspektif peneliti belum dapat diverifikasi.
+- **Mengapa Penting**: Pembaca tidak dapat menelusuri bagaimana pengalaman partisipan diterjemahkan menjadi tema atau menilai kesesuaian interpretasi dengan data.
+- **Perbaikan Konkret**: Sebutkan pendekatan analisis yang digunakan dan uraikan tahapan dari pembacaan transkrip hingga penetapan tema. Sertakan contoh anonim yang menghubungkan kutipan wawancara, kode, dan tema apabila pendekatannya menggunakan pengodean. Jelaskan posisi peneliti serta strategi kredibilitas yang benar-benar diterapkan, seperti memo reflektif, penelusuran kasus menyimpang, atau diskusi analitis dengan sejawat.
+
+**M2. Metode — Pemilihan dan kecukupan partisipan**
+- **Kutipan**: "Kami memilih enam guru secara purposif untuk wawancara tentang pengalaman mengajar." · [Absen di Draf] — kriteria pemilihan dan konteks partisipan; seharusnya di Metode · [Absen di Draf] — prosedur rekrutmen; seharusnya di Metode · [Absen di Draf] — dasar kecukupan jumlah partisipan; seharusnya di Metode
+- **Masalah**: Alasan pemilihan keenam guru dan kecukupan cakupan pengalaman mereka untuk menjawab fokus penelitian belum dapat diverifikasi. Jumlah enam partisipan sendiri tidak membuktikan ketidakcukupan sampel.
+- **Mengapa Penting**: Pembaca memerlukan dasar untuk menilai relevansi pengalaman partisipan, potensi bias seleksi, dan keteralihan temuan ke konteks pendidikan lain.
+- **Perbaikan Konkret**: Dokumentasikan kriteria inklusi, konteks sekolah, karakteristik pengalaman mengajar yang relevan, dan jalur rekrutmen dengan tetap menjaga anonimitas. Jelaskan kecukupan sampel berdasarkan fokus penelitian, kedalaman wawancara, dan keragaman pengalaman. Jika menggunakan saturasi, uraikan cara menilainya beserta bukti keputusan penghentian rekrutmen.
+
+**M3. Metode — Prosedur wawancara**
+- **Kutipan**: "wawancara tentang pengalaman mengajar." · "Partisipan memberi persetujuan dan transkrip dianonimkan." · [Absen di Draf] — jenis wawancara dan panduan pertanyaan; seharusnya di Metode · [Absen di Draf] — identitas peran pewawancara, moda, lokasi, dan durasi wawancara; seharusnya di Metode · [Absen di Draf] — prosedur pencatatan dan transkripsi; seharusnya di Metode
+- **Masalah**: Fokus wawancara dan keberadaan transkrip disebutkan, tetapi proses penggalian pengalaman serta pengubahan percakapan menjadi data analisis tidak dilaporkan dalam cuplikan.
+- **Mengapa Penting**: Bentuk pertanyaan, hubungan pewawancara dengan partisipan, dan cara pencatatan dapat memengaruhi keterbukaan jawaban serta kelengkapan data.
+- **Perbaikan Konkret**: Uraikan jenis wawancara, peran pewawancara, kondisi pelaksanaan, durasi aktual, serta cara pencatatan dan transkripsi. Lampirkan panduan wawancara atau contoh pertanyaan utama dan pertanyaan pendalaman yang digunakan.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+Tidak ada klaim yang melampaui bukti.
+
+## 4. Masalah Minor
+
+- **m1. Metode — Pelaporan persetujuan** — "Partisipan memberi persetujuan dan transkrip dianonimkan." · [Absen di Draf] — bentuk dan cakupan persetujuan partisipan; seharusnya di Metode → Sebutkan apakah persetujuan diberikan secara lisan atau tertulis serta apakah cakupannya mencakup perekaman, bila dilakukan, dan penggunaan kutipan anonim dalam publikasi.
+
+## 5. Checklist Revisi
+
+- [ ] **M1** — Dokumentasikan tahapan analisis, dasar penetapan tema, contoh penelusuran interpretasi, refleksivitas, dan strategi kredibilitas.
+- [ ] **M2** — Laporkan kriteria pemilihan, konteks partisipan, prosedur rekrutmen, dan justifikasi kecukupan enam guru.
+- [ ] **M3** — Sertakan panduan wawancara, kondisi pelaksanaan, peran pewawancara, serta prosedur pencatatan dan transkripsi.
+- [ ] **m1** — Nyatakan bentuk dan cakupan persetujuan sesuai prosedur yang diterapkan.

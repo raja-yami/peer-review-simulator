@@ -1,0 +1,95 @@
+{
+  "mode": "coursework",
+  "stage": null,
+  "language": "id",
+  "domain": "Analisis pemulihan volume",
+  "archetype": "stem-experimental",
+  "verdict": "Accept",
+  "summary": [
+    "Penilaian terbatas pada bagian Hasil dan Kesimpulan yang diserahkan, dengan perhitungan pemulihan volume yang konsisten.",
+    "Pembagian volume pulih dengan volume awal menghasilkan fraksi 0,35 yang setara dengan 35%.",
+    "Kedua bagian siap dikumpulkan dari sisi ketepatan perhitungan dan konsistensi angka."
+  ],
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "location": "P002",
+      "anchor": "3,5 juta L",
+      "value": "3.5",
+      "unit": "juta L",
+      "compare_key": {
+        "variable": "volume",
+        "entity": "volume pulih",
+        "time": null,
+        "scenario": null,
+        "basis": null,
+        "role": "pembilang"
+      }
+    },
+    {
+      "id": "F2",
+      "location": "P002",
+      "anchor": "10 juta L",
+      "value": "10",
+      "unit": "juta L",
+      "compare_key": {
+        "variable": "volume",
+        "entity": "volume awal",
+        "time": null,
+        "scenario": null,
+        "basis": null,
+        "role": "penyebut"
+      }
+    },
+    {
+      "id": "F3",
+      "location": "P002",
+      "anchor": "35%",
+      "value": "35",
+      "unit": "%",
+      "compare_key": {
+        "variable": "persentase pemulihan volume",
+        "entity": "volume pulih",
+        "time": null,
+        "scenario": null,
+        "basis": "volume awal",
+        "role": "hasil"
+      }
+    },
+    {
+      "id": "F4",
+      "location": "P004",
+      "anchor": "0,35",
+      "value": "0.35",
+      "unit": "1",
+      "compare_key": {
+        "variable": "fraksi pemulihan volume",
+        "entity": "volume pulih",
+        "time": null,
+        "scenario": null,
+        "basis": "volume awal",
+        "role": "hasil"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "id": "C1",
+      "expr": "F1/F2",
+      "reported": "0.35",
+      "decimals": 2,
+      "unit": "1",
+      "source_fact_id": "F4"
+    },
+    {
+      "id": "C2",
+      "expr": "F1/F2*100",
+      "reported": "35",
+      "decimals": 0,
+      "unit": "%",
+      "source_fact_id": "F3"
+    }
+  ],
+  "epistemic_status": {},
+  "findings": []
+}

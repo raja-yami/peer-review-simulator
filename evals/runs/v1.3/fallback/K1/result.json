@@ -1,0 +1,108 @@
+[
+  {
+    "errors": [
+      {
+        "check": "G6",
+        "detail": "M6: kandidat terdekat, karakter 7: expected U+007C, got U+005C — \"Blast \\| 99,5\""
+      },
+      {
+        "check": "G6",
+        "detail": "M6: kandidat terdekat, karakter 20: expected U+007C, got U+005C — \"Hawar daun bakteri \\| 98,9\""
+      },
+      {
+        "check": "G6",
+        "detail": "M6: kandidat terdekat, karakter 16: expected U+007C, got U+005C — \"Bercak cokelat \\| 99,0\""
+      },
+      {
+        "check": "G6",
+        "detail": "M6: kandidat terdekat, karakter 12: expected U+007C, got U+005C — \"Daun sehat \\| 99,4\""
+      }
+    ],
+    "audit": [
+      {
+        "check": "G4",
+        "detail": "Periksa tiga kalimat linguistik, singkatan, notasi dan desimal."
+      },
+      {
+        "check": "G8",
+        "detail": "Verifikasi sitasi dan angka eksternal. Nama metode seperti Tukey, CONSORT dan ResNet-50 dibolehkan."
+      },
+      {
+        "check": "G6",
+        "detail": "M3: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M3: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M3: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M3: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M4: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M4: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M5: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M5: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M5: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M5: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M6: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M6: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M6: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M6: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M7: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M7: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "M7: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "O8: periksa setiap elemen absen dan lokasi."
+      },
+      {
+        "check": "G6",
+        "detail": "m1: periksa setiap elemen absen dan lokasi."
+      }
+    ]
+  }
+]

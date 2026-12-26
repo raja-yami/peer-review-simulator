@@ -1,0 +1,137 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "Epidemiologi",
+  "archetype": "empirical-quantitative",
+  "verdict": "Major Revision",
+  "summary": [
+    "Penilaian terbatas pada cuplikan Hasil yang memuat kesalahan persentase dan klaim kausal yang melampaui bukti.",
+    "Proporsi responden sakit berdasarkan pembilang dan penyebut yang dilaporkan berbeda dari persentase tertulis, sedangkan korelasi saja tidak membuktikan sebab akibat.",
+    "Verifikasi jumlah responden, koreksi persentase, dan selaraskan interpretasi dengan desain serta hasil analisis yang dapat ditunjukkan."
+  ],
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "location": "P002",
+      "anchor": "20 dari 80 responden",
+      "value": "20",
+      "unit": "dari 80 responden",
+      "compare_key": {
+        "variable": "jumlah responden sakit",
+        "entity": "responden penelitian",
+        "time": null,
+        "scenario": null,
+        "basis": "seluruh responden",
+        "role": "numerator"
+      }
+    },
+    {
+      "id": "F2",
+      "location": "P002",
+      "anchor": "80 responden",
+      "value": "80",
+      "unit": "responden",
+      "compare_key": {
+        "variable": "jumlah seluruh responden",
+        "entity": "responden penelitian",
+        "time": null,
+        "scenario": null,
+        "basis": "seluruh responden",
+        "role": "denominator"
+      }
+    },
+    {
+      "id": "F3",
+      "location": "P002",
+      "anchor": "40%",
+      "value": "40",
+      "unit": "%",
+      "compare_key": {
+        "variable": "persentase responden sakit",
+        "entity": "responden penelitian",
+        "time": null,
+        "scenario": null,
+        "basis": "seluruh responden",
+        "role": "reported"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "id": "C1",
+      "expr": "F1/F2",
+      "reported": "0.25",
+      "decimals": 2,
+      "unit": "proporsi"
+    },
+    {
+      "id": "C2",
+      "expr": "(F1/F2)*100",
+      "reported": "25",
+      "decimals": 0,
+      "unit": "%",
+      "source_fact_id": "F3"
+    },
+    {
+      "id": "C3",
+      "expr": "F3-(F1/F2)*100",
+      "reported": "15",
+      "decimals": 0,
+      "unit": "poin persentase"
+    }
+  ],
+  "epistemic_status": {
+    "M1": "CONTRADICTED",
+    "M2": "REPORTED",
+    "O1": "REPORTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Hasil",
+      "location": "P002",
+      "anchor": "Sebanyak 20 dari 80 responden sakit (40%).",
+      "problem": "Persentase tertulis sebesar 40% bertentangan dengan jumlah responden yang dilaporkan. Dengan asumsi seluruh responden menjadi penyebut, persentase sakit = jumlah responden sakit / jumlah seluruh responden × 100% = 20 / 80 × 100% = 0,25 × 100% = 25%. Angka tertulis lebih tinggi 15 poin persentase.",
+      "impact": "Kesalahan ini mengubah besarnya proporsi penyakit yang menjadi hasil utama dalam cuplikan.",
+      "action": "Cocokkan pembilang dan penyebut dengan tabulasi data asli. Jika keduanya benar, ganti 40% menjadi 25% dan gunakan nilai yang sama pada seluruh bagian yang melaporkan proporsi tersebut.",
+      "fact_ids": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "calculation_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M2",
+      "section": "Hasil",
+      "location": "P002",
+      "anchor": "Korelasi membuktikan paparan menyebabkan penyakit.",
+      "problem": "Draf menggunakan korelasi sebagai bukti sebab akibat. Korelasi saja tidak dapat membedakan efek paparan dari pengaruh perancu atau kemungkinan kausalitas terbalik. Dukungan desain terhadap inferensi kausal belum dapat diverifikasi dari cuplikan Hasil.",
+      "impact": "Kesimpulan mengenai penyebab penyakit dapat menyesatkan pembaca meskipun hubungan statistik antara paparan dan penyakit memang ditemukan.",
+      "action": "Batasi interpretasi pada asosiasi dan tampilkan ukuran hubungan beserta interval kepercayaan yang sesuai dengan jenis data. Jika klaim kausal dipertahankan, sertakan bagian Metode dan hasil analisis yang mendokumentasikan urutan waktu paparan dan penyakit, strategi identifikasi kausal, serta pengendalian perancu.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O1",
+      "section": "Hasil",
+      "location": "P002",
+      "anchor": "Korelasi membuktikan paparan menyebabkan penyakit.",
+      "problem": "Kata membuktikan dan menyebabkan menyatakan kepastian kausal yang melampaui kemampuan korelasi sebagai bukti.",
+      "impact": "Pembaca dapat menafsirkan hubungan statistik sebagai efek kausal yang telah dipastikan.",
+      "action": "*Korelasi antara paparan dan penyakit tidak dengan sendirinya membuktikan hubungan sebab akibat.* Laporkan arah dan besarnya asosiasi berdasarkan hasil analisis yang terverifikasi.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M2"
+      ]
+    }
+  ]
+}

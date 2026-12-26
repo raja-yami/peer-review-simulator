@@ -1,0 +1,62 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "Keamanan pemrosesan bahasa alami (NLP)",
+  "archetype": "computational-ml",
+  "verdict": "Major Revision",
+  "summary": [
+    "Penilaian terbatas pada abstrak yang diserahkan dan menemukan pertentangan antara hasil pengujian dan simpulan utama.",
+    "Dua dari sepuluh contoh serangan lolos, sehingga klaim kesempurnaan detektor bertentangan dengan hasil yang dilaporkan.",
+    "Revisi simpulan berdasarkan hasil pengujian, batasi interpretasi pada contoh uji, dan nyatakan kontribusi penelitian."
+  ],
+  "fact_ledger": [],
+  "calculations": [],
+  "epistemic_status": {
+    "M1": "CONTRADICTED",
+    "M2": "NOT_REPORTED",
+    "O1": "CONTRADICTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Abstrak",
+      "location": "P001",
+      "anchor": "Dua dari sepuluh contoh lolos sehingga detektor sempurna.",
+      "problem": "Dengan asumsi bahwa lolos berarti serangan tidak terdeteksi, keberadaan dua contoh yang lolos dari sepuluh contoh yang diuji bertentangan dengan simpulan bahwa detektor sempurna.",
+      "impact": "Kegagalan mendeteksi sebagian serangan menggugurkan klaim kesempurnaan bahkan dalam kumpulan contoh yang diuji.",
+      "action": "Definisikan arti lolos dan laporkan jumlah serangan yang lolos beserta jumlah seluruh contoh uji. Batasi simpulan pada kumpulan contoh yang diuji.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M2",
+      "section": "Abstrak",
+      "missing": [
+        "kontribusi spesifik penelitian dibandingkan dengan pendekatan terdahulu yang relevan"
+      ],
+      "expected_section": "Abstrak",
+      "problem": "Kontribusi spesifik penelitian dibandingkan dengan pendekatan terdahulu tidak dilaporkan dalam abstrak.",
+      "impact": "Pembaca belum dapat menentukan aspek baru yang ditawarkan penelitian atau menilai arti hasil pengujian bagi penelitian keamanan NLP.",
+      "action": "Tambahkan satu kalimat yang menyebut pendekatan terdahulu yang relevan dan membedakan kontribusi penelitian ini berdasarkan metode, cakupan serangan, atau rancangan evaluasi yang benar-benar digunakan.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O1",
+      "section": "Abstrak",
+      "location": "P001",
+      "anchor": "Dua dari sepuluh contoh lolos sehingga detektor sempurna.",
+      "problem": "Klaim kesempurnaan melampaui bukti dan bertentangan dengan adanya serangan yang lolos.",
+      "impact": "Pembaca dapat menganggap detektor mampu mendeteksi seluruh serangan meskipun hasil pengujian menunjukkan kegagalan.",
+      "action": "*Pada pengujian terhadap sepuluh contoh serangan, dua contoh lolos dari deteksi. Hasil ini terbatas pada kumpulan contoh yang diuji.*",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M1"
+      ]
+    }
+  ]
+}

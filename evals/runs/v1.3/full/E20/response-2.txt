@@ -1,0 +1,94 @@
+{
+  "mode": "coursework",
+  "stage": null,
+  "language": "id",
+  "domain": "Praktikum pengukuran eksperimental",
+  "archetype": "stem-experimental",
+  "verdict": "Major Revision",
+  "summary": [
+    "Cuplikan Hasil dan Kesimpulan yang diserahkan belum memungkinkan verifikasi kenaikan sebesar 80%.",
+    "Tabel 2 dan Gambar 1 dirujuk sebagai bukti, tetapi keduanya tidak terlihat dalam cuplikan.",
+    "Lampirkan data pengukuran dan grafik, tampilkan perhitungan kenaikan beserta ketidakpastiannya, lalu sesuaikan kesimpulan dengan hasil yang dapat diverifikasi."
+  ],
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "location": "P001",
+      "anchor": "80%",
+      "value": "80",
+      "unit": "%",
+      "compare_key": {
+        "variable": "kenaikan relatif",
+        "entity": null,
+        "time": null,
+        "scenario": null,
+        "basis": null,
+        "role": "hasil yang dilaporkan"
+      }
+    }
+  ],
+  "calculations": [],
+  "epistemic_status": {
+    "M1": "UNKNOWN",
+    "M2": "NOT_REPORTED",
+    "O1": "UNKNOWN"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Hasil dan Kesimpulan",
+      "location": "P001",
+      "anchor": "Semua data pengukuran ada di Tabel 2. Gambar 1 menunjukkan tren naik.",
+      "missing": [
+        "Tabel 2 berisi data pengukuran dan satuannya",
+        "Gambar 1 yang menunjukkan tren pengukuran",
+        "identitas variabel yang mengalami kenaikan",
+        "nilai awal sebagai dasar persentase dan nilai akhir",
+        "perhitungan persentase kenaikan"
+      ],
+      "expected_section": "Hasil",
+      "problem": "Tabel 2 dan Gambar 1 tidak ada pada teks yang diserahkan. Variabel yang meningkat, nilai awal dan akhir serta perhitungan kenaikan tidak dilaporkan dalam cuplikan sehingga tren dan angka 80% belum dapat diverifikasi.",
+      "impact": "Pembaca tidak dapat memeriksa arah perubahan, menentukan penyebut persentase atau menghitung ulang hasil utama.",
+      "action": "Lampirkan Tabel 2 dan Gambar 1 bila ada di berkas asli atau tambahkan bila belum dibuat. Cantumkan nama variabel dan satuan pada kepala kolom serta sumbu grafik. Tandai pasangan nilai yang dibandingkan dan tampilkan substitusi angka dalam rumus kenaikan relatif = (nilai akhir − nilai awal) / nilai awal × 100% jika nilai awal positif. Sesuaikan angka kesimpulan dengan hasil hitung ulang.",
+      "fact_ids": [
+        "F1"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M2",
+      "section": "Hasil",
+      "missing": [
+        "jumlah pengulangan pengukuran",
+        "ketidakpastian nilai pengukuran",
+        "perambatan ketidakpastian pada persentase kenaikan"
+      ],
+      "expected_section": "Hasil",
+      "problem": "Jumlah pengulangan, ketidakpastian pengukuran dan perambatannya pada persentase kenaikan tidak dilaporkan dalam cuplikan.",
+      "impact": "Ketelitian angka kenaikan dan besarnya perubahan dibandingkan dengan ketidakpastian pengukuran belum dapat dinilai.",
+      "action": "Laporkan jumlah pengulangan setiap kondisi dan estimasi ketidakpastian berdasarkan resolusi alat serta sebaran ulangan bila tersedia. Rambatkan ketidakpastian nilai awal dan akhir melalui rumus kenaikan relatif dengan memperhitungkan korelasi bila relevan. Jika pengukuran tunggal, nyatakan keterbatasan estimasi sebarannya.",
+      "fact_ids": [
+        "F1"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O1",
+      "section": "Kesimpulan",
+      "location": "P001",
+      "anchor": "Kenaikan mencapai 80%.",
+      "problem": "Kesimpulan menetapkan besaran kenaikan secara pasti meskipun dasar perbandingannya belum dapat diverifikasi dari cuplikan.",
+      "impact": "Pembaca dapat menafsirkan persentase tersebut sebagai hasil yang telah terkonfirmasi tanpa mengetahui variabel dan kondisi pembandingnya.",
+      "action": "Setelah memeriksa data dan perhitungan, gunakan rumusan berikut. *Pada [kondisi uji], [variabel] meningkat sebesar [persentase hasil hitung ulang] relatif terhadap [kondisi awal].*",
+      "fact_ids": [
+        "F1"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M1"
+      ]
+    }
+  ]
+}

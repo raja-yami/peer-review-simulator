@@ -1,0 +1,513 @@
+{
+  "mode": "coursework",
+  "stage": null,
+  "language": "id",
+  "domain": "Fisika eksperimental",
+  "archetype": "stem-experimental",
+  "verdict": "Major Revision",
+  "summary": [
+    "Laporan memerlukan revisi mayor karena perhitungan percepatan gravitasi dan galat relatif tidak konsisten dengan data, sedangkan tujuan mengenai pengaruh panjang tali belum terjawab secara eksperimental.",
+    "Tabel pengamatan hanya memuat satu panjang tali tanpa satuan, dan analisis ketidakpastian pengukuran tidak dilaporkan.",
+    "Agar layak dikumpulkan, konfirmasikan satuan, hitung ulang hasil beserta ketidakpastiannya, lengkapi prosedur, dan sesuaikan kesimpulan dengan cakupan pengamatan."
+  ],
+  "fact_ledger": [
+    {
+      "id": "L",
+      "location": "T001",
+      "anchor": "50",
+      "value": "50",
+      "unit": null,
+      "compare_key": {
+        "variable": "panjang tali",
+        "entity": "bandul",
+        "time": null,
+        "scenario": "pengamatan",
+        "basis": null,
+        "role": "input"
+      }
+    },
+    {
+      "id": "T1",
+      "location": "T001",
+      "anchor": "1,42",
+      "occurrence": 1,
+      "value": "1.42",
+      "unit": null,
+      "compare_key": {
+        "variable": "periode",
+        "entity": "bandul",
+        "time": "ulangan 1",
+        "scenario": "pengamatan",
+        "basis": "satu ayunan",
+        "role": "input"
+      }
+    },
+    {
+      "id": "T2",
+      "location": "T001",
+      "anchor": "1,41",
+      "value": "1.41",
+      "unit": null,
+      "compare_key": {
+        "variable": "periode",
+        "entity": "bandul",
+        "time": "ulangan 2",
+        "scenario": "pengamatan",
+        "basis": "satu ayunan",
+        "role": "input"
+      }
+    },
+    {
+      "id": "T3",
+      "location": "T001",
+      "anchor": "1,43",
+      "value": "1.43",
+      "unit": null,
+      "compare_key": {
+        "variable": "periode",
+        "entity": "bandul",
+        "time": "ulangan 3",
+        "scenario": "pengamatan",
+        "basis": "satu ayunan",
+        "role": "input"
+      }
+    },
+    {
+      "id": "T",
+      "location": "T001",
+      "anchor": "1,42",
+      "occurrence": 2,
+      "value": "1.42",
+      "unit": null,
+      "compare_key": {
+        "variable": "periode",
+        "entity": "bandul",
+        "time": null,
+        "scenario": "pengamatan",
+        "basis": "tiga ulangan",
+        "role": "mean"
+      }
+    },
+    {
+      "id": "N",
+      "location": "P012",
+      "anchor": "3 kali",
+      "value": "3",
+      "unit": "kali",
+      "compare_key": {
+        "variable": "jumlah ulangan",
+        "entity": "bandul",
+        "time": null,
+        "scenario": "pengamatan",
+        "basis": "satu panjang tali",
+        "role": "count"
+      }
+    },
+    {
+      "id": "PIA",
+      "location": "P016",
+      "anchor": "3,14",
+      "value": "3.14",
+      "unit": "1",
+      "compare_key": {
+        "variable": "pi",
+        "entity": "persamaan bandul",
+        "time": null,
+        "scenario": "pengolahan data",
+        "basis": null,
+        "role": "constant"
+      }
+    },
+    {
+      "id": "G",
+      "location": "P016",
+      "anchor": "9,95 m/s²",
+      "value": "9.95",
+      "unit": "m/s²",
+      "compare_key": {
+        "variable": "percepatan gravitasi",
+        "entity": "laboratorium",
+        "time": null,
+        "scenario": "percobaan bandul",
+        "basis": "periode rata-rata",
+        "role": "result"
+      }
+    },
+    {
+      "id": "GREF",
+      "location": "P017",
+      "anchor": "9,78 m/s²",
+      "value": "9.78",
+      "unit": "m/s²",
+      "compare_key": {
+        "variable": "percepatan gravitasi",
+        "entity": "laboratorium",
+        "time": null,
+        "scenario": "acuan",
+        "basis": null,
+        "role": "reference"
+      }
+    },
+    {
+      "id": "GK",
+      "location": "P021",
+      "anchor": "9,95 m/s²",
+      "value": "9.95",
+      "unit": "m/s²",
+      "compare_key": {
+        "variable": "percepatan gravitasi",
+        "entity": "laboratorium",
+        "time": null,
+        "scenario": "percobaan bandul",
+        "basis": "periode rata-rata",
+        "role": "result"
+      }
+    },
+    {
+      "id": "ERR",
+      "location": "P021",
+      "anchor": "0,5%",
+      "value": "0.5",
+      "unit": "%",
+      "compare_key": {
+        "variable": "galat relatif",
+        "entity": "percepatan gravitasi",
+        "time": null,
+        "scenario": "percobaan bandul",
+        "basis": "nilai acuan",
+        "role": "result"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "id": "C1",
+      "expr": "(T1+T2+T3)/N",
+      "reported": "1.42",
+      "decimals": 2,
+      "unit": "s",
+      "source_fact_id": "T"
+    },
+    {
+      "id": "C2",
+      "expr": "L/100",
+      "reported": "0.50",
+      "decimals": 2,
+      "unit": "m"
+    },
+    {
+      "id": "C3",
+      "expr": "T^2",
+      "reported": "2.0164",
+      "decimals": 4,
+      "unit": "s²"
+    },
+    {
+      "id": "C4",
+      "expr": "4*PIA^2*L/T^2",
+      "reported": "977.9409",
+      "decimals": 4,
+      "unit": "cm/s²"
+    },
+    {
+      "id": "C5",
+      "expr": "4*PIA^2*(L/100)",
+      "reported": "19.7192",
+      "decimals": 4,
+      "unit": "m"
+    },
+    {
+      "id": "C6",
+      "expr": "4*PIA^2*(L/100)/T^2",
+      "reported": "9.779409",
+      "decimals": 6,
+      "unit": "m/s²",
+      "source_fact_id": "G"
+    },
+    {
+      "id": "C7",
+      "expr": "4*3.141592653589793^2*(L/100)/T^2",
+      "reported": "9.78933",
+      "decimals": 5,
+      "unit": "m/s²",
+      "source_fact_id": "GK"
+    },
+    {
+      "id": "C8",
+      "expr": "abs(G-GREF)",
+      "reported": "0.17",
+      "decimals": 2,
+      "unit": "m/s²"
+    },
+    {
+      "id": "C9",
+      "expr": "abs(G-GREF)/GREF*100",
+      "reported": "1.7382",
+      "decimals": 4,
+      "unit": "%",
+      "source_fact_id": "ERR"
+    },
+    {
+      "id": "C10",
+      "expr": "abs(4*PIA^2*(L/100)/T^2-GREF)/GREF*100",
+      "reported": "0.0060",
+      "decimals": 4,
+      "unit": "%"
+    },
+    {
+      "id": "C11",
+      "expr": "abs(4*3.141592653589793^2*(L/100)/T^2-GREF)/GREF*100",
+      "reported": "0.0954",
+      "decimals": 4,
+      "unit": "%"
+    },
+    {
+      "id": "C12",
+      "expr": "sqrt(((T1-T)^2+(T2-T)^2+(T3-T)^2)/(N-1))",
+      "reported": "0.0100",
+      "decimals": 4,
+      "unit": "s"
+    },
+    {
+      "id": "C13",
+      "expr": "sqrt(((T1-T)^2+(T2-T)^2+(T3-T)^2)/(N-1))/sqrt(N)",
+      "reported": "0.00577",
+      "decimals": 5,
+      "unit": "s"
+    },
+    {
+      "id": "C14",
+      "expr": "abs(G-4*PIA^2*(L/100)/T^2)/(4*PIA^2*(L/100)/T^2)*100",
+      "reported": "1.7444",
+      "decimals": 4,
+      "unit": "%"
+    }
+  ],
+  "epistemic_status": {
+    "M1": "CONTRADICTED",
+    "M2": "NOT_REPORTED",
+    "M3": "NOT_REPORTED",
+    "M4": "NOT_REPORTED",
+    "M5": "NOT_REPORTED",
+    "O1": "CONTRADICTED",
+    "O2": "CONTRADICTED",
+    "O3": "UNKNOWN",
+    "m1": "NOT_REPORTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "VI. Pengolahan Data dan VIII. Kesimpulan",
+      "location": "P016",
+      "anchor": "g = 4π²L/T² = 4(3,14)²(50)/(1,42)² = 9,95 m/s²",
+      "problem": "Dengan asumsi panjang dalam cm dan waktu dalam s, substitusi tertulis menghasilkan 4(3,14)²(50)/(1,42)² = 977,9409 cm/s². Konversi SI memberi L = 50/100 = 0,50 m dan T² = 2,0164 s², sehingga g = 4(3,14)²(0,50)/2,0164 = 19,7192/2,0164 = 9,779409 m/s². Dengan π berpresisi penuh diperoleh 9,78933 m/s². Nilai 9,95 m/s² menyimpang sekitar 1,7444% dari koreksi dengan π = 3,14. Galat terhadap acuan yang dihitung dari angka penulis adalah |9,95 − 9,78|/9,78 × 100% = 0,17/9,78 × 100% = 1,7382%, bertentangan dengan 0,5% di kesimpulan.",
+      "impact": "Nilai gravitasi dan galat relatif merupakan hasil utama percobaan. Perbedaan ini tidak dapat dijelaskan oleh pembulatan π saja.",
+      "action": "Konfirmasikan satuan dari catatan asli, tulis konversi ke SI sebelum substitusi, lalu gunakan π berpresisi penuh dan pertahankan angka antara sampai perhitungan galat selesai. Dengan asumsi satuan tersebut, galat relatif terhadap acuan sekitar 0,0954% menggunakan π penuh atau 0,0060% menggunakan π = 3,14. Selaraskan hasil di pengolahan data, analisis, dan kesimpulan serta tentukan pembulatan akhir berdasarkan ketidakpastian.",
+      "fact_ids": [
+        "L",
+        "T",
+        "PIA",
+        "G",
+        "GREF",
+        "GK",
+        "ERR"
+      ],
+      "calculation_ids": [
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11",
+        "C14"
+      ],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M2",
+      "section": "I. Tujuan, V. Data Pengamatan dan VIII. Kesimpulan",
+      "location": "P021",
+      "anchor": "Semakin panjang tali, semakin lama periode ayunan, seperti terlihat pada Gambar 1.",
+      "missing": [
+        "data periode pada panjang tali lain untuk menguji pengaruh panjang",
+        "Gambar 1 yang dirujuk sebagai bukti hubungan panjang dan periode"
+      ],
+      "expected_section": "V. Data Pengamatan dan VII. Analisis",
+      "problem": "Tujuan kedua meminta penyelidikan pengaruh panjang tali terhadap periode. Tabel 1 hanya memuat panjang 50 dengan tiga ulangan waktu. Gambar 1 tidak ada pada teks yang diserahkan. Perubahan periode antarpanjang belum dapat diverifikasi.",
+      "impact": "Ulangan pada satu panjang hanya memberikan informasi tentang keterulangan waktu pada kondisi tersebut. Hubungan antara panjang dan periode tidak dapat ditentukan dari satu nilai panjang.",
+      "action": "Lampirkan Gambar 1 bila ada di berkas asli atau tambahkan bila belum dibuat berdasarkan data yang tersedia. Jika modul memungkinkan, ukur sedikitnya lima panjang berbeda dengan ulangan pada setiap panjang, lalu tampilkan grafik T² terhadap L dalam SI beserta regresi dan ketidakpastian kemiringan. Jika modul membatasi satu panjang dan pengukuran tambahan tidak memungkinkan, sesuaikan tujuan dengan batas tugas, nyatakan bahwa hubungan tersebut merupakan prediksi teori, dan hapus rujukan grafik yang tidak tersedia.",
+      "fact_ids": [
+        "L",
+        "T1",
+        "T2",
+        "T3",
+        "N"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M3",
+      "section": "V. Data Pengamatan",
+      "location": "T001",
+      "anchor": "| Panjang tali | t1 | t2 | t3 | T rata-rata |",
+      "missing": [
+        "satuan panjang tali pada kepala tabel",
+        "satuan waktu setiap ulangan dan periode rata-rata pada kepala tabel"
+      ],
+      "expected_section": "V. Data Pengamatan",
+      "problem": "Kepala tabel tidak mencantumkan satuan panjang maupun waktu. Penafsiran 50 sebagai sentimeter serta 1,42, 1,41 dan 1,43 sebagai sekon masih berupa asumsi. Dengan asumsi tersebut, rata-rata waktu adalah (1,42 + 1,41 + 1,43)/3 = 1,42 s.",
+      "impact": "Satuan menentukan faktor konversi panjang dan dimensi hasil percepatan. Kebenaran numerik rata-rata saja tidak memastikan bahwa substitusi ke persamaan gravitasi sudah sah.",
+      "action": "Periksa catatan pengukuran asli dan cantumkan satuan pada setiap kepala kolom. Jika asumsi terkonfirmasi, gunakan L (cm), t₁ (s), t₂ (s), t₃ (s), dan T rata-rata (s), lalu tampilkan panjang dalam meter pada pengolahan data.",
+      "fact_ids": [
+        "L",
+        "T1",
+        "T2",
+        "T3",
+        "T",
+        "N"
+      ],
+      "calculation_ids": [
+        "C1",
+        "C2"
+      ],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M4",
+      "section": "VI. Pengolahan Data dan VII. Analisis",
+      "location": "P019",
+      "anchor": "Nilai g yang diperoleh mendekati nilai acuan. Perbedaan hasil disebabkan oleh human error.",
+      "missing": [
+        "simpangan baku dan ketidakpastian rata-rata periode",
+        "ketidakpastian panjang efektif",
+        "perambatan ketidakpastian panjang dan periode ke percepatan gravitasi",
+        "pengujian penyebab selisih terhadap nilai acuan"
+      ],
+      "expected_section": "VI. Pengolahan Data dan VII. Analisis",
+      "problem": "Analisis ketidakpastian tidak dilaporkan. Jika waktu dicatat dalam sekon dan ulangan independen, simpangan baku sampel adalah √[((1,42 − 1,42)² + (1,41 − 1,42)² + (1,43 − 1,42)²)/(3 − 1)] = 0,0100 s dan ketidakpastian baku rata-rata dari ulangan adalah 0,0100/√3 ≈ 0,00577 s. Kontribusi alat dan panjang efektif belum dapat diverifikasi. Penyebab selisih juga belum dapat dipastikan dari data tersebut.",
+      "impact": "Galat relatif terhadap acuan tidak menunjukkan ketelitian pengukuran. Tanpa ketidakpastian gabungan, kesesuaian hasil dengan nilai acuan sulit dinilai.",
+      "action": "Laporkan simpangan baku dan ketidakpastian rata-rata periode, tentukan kontribusi resolusi alat dan pengukuran panjang, lalu gabungkan komponen yang relevan. Untuk L dan T independen gunakan u(g) = g√[(u(L)/L)² + (2u(T)/T)²]. Sajikan g ± u(g) dalam m/s² dan bahas waktu reaksi, penentuan pusat massa serta sudut awal sebagai kemungkinan sumber penyimpangan sesuai bukti. Pisahkan estimasi waktu reaksi dari hasil pengukuran.",
+      "fact_ids": [
+        "T1",
+        "T2",
+        "T3",
+        "T",
+        "N",
+        "L",
+        "GREF"
+      ],
+      "calculation_ids": [
+        "C1",
+        "C12",
+        "C13"
+      ],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M5",
+      "section": "II. Dasar Teori, III. Alat dan Bahan serta IV. Prosedur",
+      "location": "P012",
+      "fragments": [
+        "Bandul disimpangkan lalu dilepaskan.",
+        "Waktu untuk satu kali ayunan diukur menggunakan stopwatch."
+      ],
+      "missing": [
+        "asumsi sudut kecil pada persamaan periode",
+        "besar simpangan awal dan cara pelepasan tanpa dorongan",
+        "cara mengukur panjang efektif dari titik tumpu ke pusat massa beban",
+        "resolusi stopwatch dan penggaris",
+        "definisi satu siklus penuh dan patokan mulai serta berhenti"
+      ],
+      "expected_section": "II. Dasar Teori, III. Alat dan Bahan serta IV. Prosedur",
+      "problem": "Prosedur menyebut pengukuran satu ayunan tetapi tidak melaporkan patokan satu siklus, cara menentukan panjang efektif, resolusi alat, maupun kondisi pelepasan. Kesesuaian simpangan dengan pendekatan sudut kecil belum dapat diverifikasi.",
+      "impact": "Praktikan lain dapat memakai panjang efektif atau durasi siklus yang berbeda. Pengukuran satu siklus dengan stopwatch manual juga rentan terhadap pengaruh waktu reaksi.",
+      "action": "Dokumentasikan kondisi yang benar-benar digunakan, termasuk resolusi alat, panjang dari titik tumpu ke pusat massa, sudut awal, cara pelepasan, dan titik acuan satu siklus penuh. Jelaskan asumsi sudut kecil pada dasar teori. Bila pengulangan diizinkan, ukur waktu total 10–20 siklus penuh per ulangan dan bagi dengan jumlah siklus. Jika data lama dipertahankan, uraikan keterbatasan pengukuran satu siklus.",
+      "fact_ids": [
+        "L",
+        "N"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O1",
+      "section": "VIII. Kesimpulan",
+      "location": "P021",
+      "anchor": "Nilai g yang diperoleh adalah 9,95 m/s² dengan galat hanya 0,5% sehingga percobaan ini membuktikan bahwa teori bandul sederhana benar sempurna.",
+      "problem": "Galat yang dinyatakan bertentangan dengan nilai hasil dan acuan. Kedekatan satu hasil terhadap acuan juga tidak membuktikan kebenaran sempurna model bandul.",
+      "impact": "Kesimpulan melebihkan kekuatan bukti dan mengabaikan batas model serta ketidakpastian eksperimen.",
+      "action": "Ganti klaim pembuktian sempurna dengan perbandingan nilai g terkoreksi beserta ketidakpastiannya terhadap acuan pada kondisi percobaan. Nyatakan kesesuaian hanya sejauh didukung hasil perbandingan tersebut.",
+      "fact_ids": [
+        "G",
+        "GK",
+        "GREF",
+        "ERR"
+      ],
+      "calculation_ids": [
+        "C6",
+        "C7",
+        "C9",
+        "C10",
+        "C11"
+      ],
+      "linked_major_ids": [
+        "M1",
+        "M4"
+      ]
+    },
+    {
+      "id": "O2",
+      "section": "VIII. Kesimpulan",
+      "location": "P021",
+      "anchor": "Semakin panjang tali, semakin lama periode ayunan, seperti terlihat pada Gambar 1.",
+      "problem": "Pernyataan menyajikan prediksi teori sebagai tren yang teramati, padahal tabel hanya memuat satu panjang tali.",
+      "impact": "Pembaca dapat mengira tujuan kedua sudah terjawab melalui perbandingan eksperimental.",
+      "action": "*Persamaan bandul sederhana memprediksi bahwa periode bertambah ketika panjang efektif bertambah. Data yang disajikan hanya mencakup satu panjang sehingga hubungan tersebut belum dapat diverifikasi secara eksperimen.*",
+      "fact_ids": [
+        "L",
+        "T"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M2"
+      ]
+    },
+    {
+      "id": "O3",
+      "section": "VII. Analisis",
+      "location": "P019",
+      "anchor": "Perbedaan hasil disebabkan oleh human error.",
+      "problem": "Pernyataan menetapkan kesalahan manusia sebagai penyebab selisih tanpa bukti yang memisahkan pengaruh waktu reaksi, panjang efektif, dan kondisi pelepasan.",
+      "impact": "Atribusi tunggal dapat menutupi pengaruh prosedur, alat, dan pendekatan teori.",
+      "action": "*Waktu reaksi saat mengoperasikan stopwatch dan penentuan panjang efektif dapat menyumbang pada selisih hasil terhadap acuan. Kontribusi masing-masing belum dapat dipastikan dari data yang disajikan.*",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M4"
+      ]
+    },
+    {
+      "id": "m1",
+      "section": "VI. Pengolahan Data",
+      "location": "P017",
+      "anchor": "Nilai g acuan adalah 9,78 m/s².",
+      "missing": [
+        "sumber nilai acuan gravitasi dan dasar pemilihannya untuk lokasi praktikum"
+      ],
+      "expected_section": "VI. Pengolahan Data",
+      "problem": "Sumber nilai acuan dan kesesuaiannya dengan lokasi praktikum tidak dilaporkan.",
+      "impact": "Pembaca belum dapat menelusuri dasar pembanding yang digunakan untuk menghitung galat relatif.",
+      "action": "Cantumkan sumber nilai acuan dari modul atau sumber primer yang digunakan dan jelaskan kaitannya dengan lokasi laboratorium. Jika nilai tersebut ditetapkan oleh modul, nyatakan sebagai acuan praktikum.",
+      "fact_ids": [
+        "GREF"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    }
+  ]
+}

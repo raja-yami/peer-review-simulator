@@ -1,0 +1,119 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "Keamanan pemrosesan bahasa alami (NLP)",
+  "archetype": "computational-ml",
+  "verdict": "Major Revision",
+  "summary": [
+    "Penilaian terbatas pada abstrak yang diserahkan dan menemukan pertentangan antara hasil pengujian dan simpulan utama.",
+    "Dua dari sepuluh contoh serangan lolos, sehingga klaim kesempurnaan detektor bertentangan dengan hasil yang dilaporkan.",
+    "Revisi simpulan berdasarkan proporsi serangan yang lolos, batasi interpretasi pada contoh uji, dan nyatakan kontribusi penelitian."
+  ],
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "location": "P001",
+      "anchor": "Dua dari sepuluh contoh lolos",
+      "value": "2",
+      "unit": "contoh",
+      "compare_key": {
+        "variable": "jumlah serangan yang lolos",
+        "entity": "detektor NLP",
+        "time": null,
+        "scenario": "pengujian serangan",
+        "basis": "seluruh contoh serangan yang diuji",
+        "role": "numerator"
+      }
+    },
+    {
+      "id": "F2",
+      "location": "P001",
+      "anchor": "sepuluh contoh",
+      "value": "10",
+      "unit": "contoh",
+      "compare_key": {
+        "variable": "jumlah serangan yang diuji",
+        "entity": "detektor NLP",
+        "time": null,
+        "scenario": "pengujian serangan",
+        "basis": "seluruh contoh serangan yang diuji",
+        "role": "denominator"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "id": "C1",
+      "expr": "F1/F2",
+      "reported": "0.20",
+      "decimals": 2,
+      "unit": "proporsi"
+    },
+    {
+      "id": "C2",
+      "expr": "F1/F2*100",
+      "reported": "20",
+      "decimals": 0,
+      "unit": "%"
+    }
+  ],
+  "epistemic_status": {
+    "M1": "CONTRADICTED",
+    "M2": "NOT_REPORTED",
+    "O1": "CONTRADICTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Abstrak",
+      "location": "P001",
+      "anchor": "Dua dari sepuluh contoh lolos sehingga detektor sempurna.",
+      "problem": "Simpulan bertentangan dengan hasil pengujian. Dengan asumsi bahwa lolos berarti serangan tidak terdeteksi, proporsi serangan yang lolos = jumlah serangan yang lolos / jumlah serangan yang diuji × 100% = 2 / 10 × 100% = 0,20 × 100% = 20%.",
+      "impact": "Kegagalan mendeteksi sebagian serangan menggugurkan klaim kesempurnaan bahkan dalam kumpulan contoh yang diuji.",
+      "action": "Definisikan arti lolos dan laporkan jumlah serta persentase serangan yang lolos dengan penyebut eksplisit. Batasi simpulan pada kumpulan contoh yang diuji.",
+      "fact_ids": [
+        "F1",
+        "F2"
+      ],
+      "calculation_ids": [
+        "C1",
+        "C2"
+      ],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M2",
+      "section": "Abstrak",
+      "missing": [
+        "kontribusi spesifik penelitian dibandingkan dengan pendekatan terdahulu yang relevan"
+      ],
+      "expected_section": "Abstrak",
+      "problem": "Kontribusi spesifik penelitian dibandingkan dengan pendekatan terdahulu tidak dilaporkan dalam abstrak.",
+      "impact": "Pembaca belum dapat menentukan aspek baru yang ditawarkan penelitian atau menilai arti hasil pengujian bagi penelitian keamanan NLP.",
+      "action": "Tambahkan satu kalimat yang menyebut pendekatan terdahulu yang relevan dan membedakan kontribusi penelitian ini berdasarkan metode, cakupan serangan, atau rancangan evaluasi yang benar-benar digunakan.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O1",
+      "section": "Abstrak",
+      "location": "P001",
+      "anchor": "Dua dari sepuluh contoh lolos sehingga detektor sempurna.",
+      "problem": "Klaim kesempurnaan melampaui bukti dan bertentangan dengan adanya serangan yang lolos.",
+      "impact": "Pembaca dapat menganggap detektor mampu menangkal seluruh serangan meskipun hasil pengujian menunjukkan kegagalan.",
+      "action": "*Pada pengujian terhadap sepuluh contoh serangan, dua contoh (20%) lolos dari deteksi. Hasil ini terbatas pada kumpulan contoh yang diuji.*",
+      "fact_ids": [
+        "F1",
+        "F2"
+      ],
+      "calculation_ids": [
+        "C2"
+      ],
+      "linked_major_ids": [
+        "M1"
+      ]
+    }
+  ]
+}

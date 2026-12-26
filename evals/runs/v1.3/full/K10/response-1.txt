@@ -1,0 +1,11 @@
+| Aspek | Jurnal Q1 | Jurnal Q2 | Prosiding Konferensi |
+|---|---|---|---|
+| Peringkat | 25% teratas dalam bidangnya | 25–50% teratas dalam bidangnya | Bergantung pada reputasi konferensi |
+| Selektivitas | Umumnya sangat tinggi | Umumnya tinggi | Bervariasi |
+| Proses review | Cenderung ketat dan mendalam | Cenderung ketat | Biasanya lebih cepat |
+| Isi penelitian | Penelitian matang dan komprehensif | Penelitian matang dan komprehensif | Sering berupa temuan terbaru atau awal |
+| Waktu publikasi | Cenderung lebih lama | Bervariasi | Biasanya lebih cepat |
+
+**Intinya**, Q1 dan Q2 merupakan kategori peringkat jurnal berdasarkan metrik sitasi dalam bidang dan tahun tertentu, sedangkan prosiding merupakan kumpulan makalah yang dipublikasikan melalui konferensi.
+
+**Catatan:** Prosiding konferensi bergengsi, khususnya dalam ilmu komputer, dapat memiliki reputasi akademik yang setara atau bahkan lebih tinggi daripada sebagian jurnal Q1.

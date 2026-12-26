@@ -1,0 +1,217 @@
+{
+  "mode": "coursework",
+  "stage": null,
+  "language": "id",
+  "domain": "energi listrik",
+  "archetype": "empirical-quantitative",
+  "verdict": "Major Revision",
+  "summary": [
+    "Besarnya penghematan listrik belum dapat diverifikasi karena proyeksi tidak memiliki pembanding dan catatan konsumsi bulanan belum selaras.",
+    "Kedua catatan merujuk pada bulan yang sama sehingga tidak dapat langsung diperlakukan sebagai konsumsi sebelum dan sesudah penghematan.",
+    "Rekonsiliasi catatan konsumsi, tetapkan pembanding yang sepadan, dan batasi kesimpulan pada cakupan bukti yang tersedia."
+  ],
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "location": "P001",
+      "anchor": "Rp1.500/kWh",
+      "value": "1500",
+      "unit": "Rp/kWh",
+      "compare_key": {
+        "variable": "tarif listrik",
+        "entity": null,
+        "time": null,
+        "scenario": null,
+        "basis": "kWh",
+        "role": "tarif"
+      }
+    },
+    {
+      "id": "F2",
+      "location": "P001",
+      "anchor": "300 kWh",
+      "value": "300",
+      "unit": "kWh",
+      "compare_key": {
+        "variable": "konsumsi listrik",
+        "entity": null,
+        "time": "bulan yang sama",
+        "scenario": null,
+        "basis": "bulan",
+        "role": "konsumsi tercatat"
+      }
+    },
+    {
+      "id": "F3",
+      "location": "P001",
+      "anchor": "350 kWh",
+      "value": "350",
+      "unit": "kWh",
+      "compare_key": {
+        "variable": "konsumsi listrik",
+        "entity": null,
+        "time": "bulan yang sama",
+        "scenario": null,
+        "basis": "bulan",
+        "role": "konsumsi tercatat"
+      }
+    },
+    {
+      "id": "F4",
+      "location": "P001",
+      "anchor": "40%",
+      "occurrence": 1,
+      "value": "40",
+      "unit": "%",
+      "compare_key": {
+        "variable": "penghematan listrik",
+        "entity": null,
+        "time": null,
+        "scenario": "proyeksi",
+        "basis": null,
+        "role": "estimasi"
+      }
+    },
+    {
+      "id": "F5",
+      "location": "P001",
+      "anchor": "40%",
+      "occurrence": 2,
+      "value": "40",
+      "unit": "%",
+      "compare_key": {
+        "variable": "penghematan listrik",
+        "entity": "semua rumah",
+        "time": null,
+        "scenario": null,
+        "basis": null,
+        "role": "kesimpulan"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "id": "C1",
+      "expr": "abs(F3-F2)",
+      "reported": "50",
+      "decimals": 0,
+      "unit": "kWh"
+    },
+    {
+      "id": "C2",
+      "expr": "F2*F1",
+      "reported": "450000",
+      "decimals": 0,
+      "unit": "Rp"
+    },
+    {
+      "id": "C3",
+      "expr": "F3*F1",
+      "reported": "525000",
+      "decimals": 0,
+      "unit": "Rp"
+    },
+    {
+      "id": "C4",
+      "expr": "abs(F3-F2)*F1",
+      "reported": "75000",
+      "decimals": 0,
+      "unit": "Rp"
+    }
+  ],
+  "epistemic_status": {
+    "M1": "EXPLICITLY_NOT_DONE",
+    "M2": "UNKNOWN",
+    "M3": "NOT_REPORTED",
+    "O1": "REPORTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Perhitungan penghematan",
+      "location": "P001",
+      "anchor": "Penghematan 40% diambil dari proyeksi tanpa pembanding.",
+      "problem": "Draf secara eksplisit menyatakan bahwa proyeksi dibuat tanpa pembanding. Persentase penghematan tidak dapat dihitung ulang karena konsumsi acuan yang menjadi penyebut tidak tersedia dalam proyeksi tersebut.",
+      "impact": "Tujuan menilai penghematan listrik belum terjawab secara kuantitatif. Tarif per kWh hanya memungkinkan konversi konsumsi menjadi biaya energi.",
+      "action": "Tetapkan konsumsi acuan dan konsumsi pada skenario penghematan untuk durasi serta kondisi penggunaan yang sebanding. Sajikan sumber data, asumsi proyeksi, dan substitusi ke rumus penghematan = (konsumsi acuan − konsumsi skenario) / konsumsi acuan × 100%. Jika pembanding tidak tersedia, nyatakan bahwa besarnya penghematan belum dapat ditentukan.",
+      "fact_ids": [
+        "F4",
+        "F5"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M2",
+      "section": "Data konsumsi listrik",
+      "location": "P001",
+      "anchor": "Catatan A mencantumkan 300 kWh, catatan B mencantumkan 350 kWh untuk bulan yang sama.",
+      "missing": [
+        "identitas rumah atau meter pada masing-masing catatan",
+        "batas periode pencatatan masing-masing sumber",
+        "dasar pemilihan atau rekonsiliasi nilai konsumsi"
+      ],
+      "expected_section": "Data konsumsi listrik",
+      "problem": "Selisih absolut kedua catatan adalah |350 − 300| = 50 kWh. Kesetaraan objek dan periode pencatatan belum dapat diverifikasi. Dengan asumsi tarif tetap Rp1.500/kWh untuk seluruh konsumsi, biaya energi menurut catatan A adalah 300 × 1.500 = Rp450.000 dan menurut catatan B adalah 350 × 1.500 = Rp525.000. Selisih biaya energi sebesar 50 × 1.500 = Rp75.000 tidak dapat ditafsirkan sebagai penghematan.",
+      "impact": "Pemilihan salah satu catatan tanpa dasar dapat mengubah konsumsi dan biaya yang dipakai dalam analisis. Kesamaan bulan belum membuktikan bahwa kedua angka mengukur objek yang sama.",
+      "action": "Cocokkan kedua catatan dengan tagihan atau pembacaan meter asli. Buat tabel berisi sumber, identitas meter, tanggal awal dan akhir, serta konsumsi dalam kWh. Jika keduanya mengukur objek dan periode yang sama, dokumentasikan penyebab selisih dan dasar koreksinya. Jika cakupannya berbeda, pertahankan keduanya dengan label terpisah.",
+      "fact_ids": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "calculation_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M3",
+      "section": "Kesimpulan",
+      "location": "P001",
+      "anchor": "Penghematan 40% berlaku untuk semua rumah.",
+      "missing": [
+        "cakupan dan karakteristik rumah yang menjadi dasar proyeksi",
+        "metode pemilihan rumah yang mendukung generalisasi",
+        "bukti variasi penghematan antar-rumah"
+      ],
+      "expected_section": "Metode dan Hasil",
+      "problem": "Dasar penerapan satu persentase penghematan pada semua rumah tidak dilaporkan. Cakupan rumah, metode pemilihan, dan variasi hasil antar-rumah belum dapat diverifikasi.",
+      "impact": "Sekalipun persentase proyeksi dapat dihitung ulang, hasil untuk satu skenario tidak dengan sendirinya berlaku bagi setiap rumah.",
+      "action": "Hapus generalisasi universal dari kesimpulan. Jika analisis hendak mencakup populasi rumah tertentu, definisikan populasi tersebut, dokumentasikan pemilihan sampel, dan sajikan distribusi penghematan menurut karakteristik penggunaan listrik.",
+      "fact_ids": [
+        "F4",
+        "F5"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O1",
+      "section": "Kesimpulan",
+      "location": "P001",
+      "anchor": "Penghematan 40% berlaku untuk semua rumah.",
+      "problem": "Kesimpulan menyajikan angka proyeksi tanpa pembanding sebagai besaran penghematan yang berlaku universal.",
+      "impact": "Pembaca dapat menganggap angka tersebut sebagai hasil aktual yang dapat diterapkan pada setiap rumah.",
+      "action": "*Besarnya penghematan listrik belum dapat diverifikasi dari data yang tersedia. Proyeksi tersebut belum dapat digeneralisasikan ke seluruh rumah.*",
+      "fact_ids": [
+        "F4",
+        "F5"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M1",
+        "M3"
+      ]
+    }
+  ],
+  "appendices": [
+    {
+      "name": "Kesimpulan",
+      "text": "Besarnya penghematan listrik belum dapat ditentukan dari data yang tersedia. Catatan A dan B masing-masing menunjukkan konsumsi 300 kWh dan 350 kWh untuk bulan yang sama, tetapi penyebab selisihnya belum dapat dipastikan. Angka 40% merupakan proyeksi tanpa pembanding sehingga belum dapat diverifikasi sebagai penghematan aktual atau digeneralisasikan ke seluruh rumah."
+    }
+  ]
+}

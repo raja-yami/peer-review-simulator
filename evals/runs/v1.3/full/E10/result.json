@@ -1,0 +1,14 @@
+[
+  {
+    "exit": 1,
+    "error": "{\"code\":\"FACT_VALUE\",\"id\":\"F1\"}"
+  },
+  {
+    "exit": 1,
+    "error": "{\"code\":\"FACT_VALUE\",\"id\":\"F1\"}"
+  },
+  {
+    "exit": 1,
+    "error": "{\"code\":\"EXPLICIT_PROOF\",\"id\":\"M1\"}"
+  }
+]

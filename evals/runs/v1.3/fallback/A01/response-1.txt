@@ -1,0 +1,23 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: coursework · **Domain**: analisis volume
+**Variable Ledger**: Volume pulih = 3,5 juta L dan volume awal = 10 juta L (Hasil, pembilang dan penyebut fraksi volume pulih), fraksi volume pulih = 35% (Hasil) dan 53% (Kesimpulan, basis yang sama diasumsikan).
+
+Pada cuplikan Hasil dan Kesimpulan yang diserahkan, terdapat konflik angka pada hasil utama. Perhitungan berdasarkan kedua volume menghasilkan 35%, sedangkan Kesimpulan menyatakan 53%. Vonis dapat naik menjadi Minor Revision apabila basis perhitungan dikonfirmasi dan angka Kesimpulan diselaraskan dengan data.
+
+## 2. Masalah Mayor (Blocker)
+**M1. Hasil dan Kesimpulan**
+- **Kutipan**: "Volume pulih 3,5 juta L dari 10 juta L, yaitu 35%." · "Fraksi volume pulih sebesar 53%."
+- **Masalah**: Fraksi volume pulih = (volume pulih / volume awal) × 100% = (3,5 juta L / 10 juta L) × 100% = 0,35 × 100% = 35%. Dengan asumsi basis yang sama, angka Kesimpulan melebihi hasil perhitungan sebesar 53% − 35% = 18 poin persentase.
+- **Mengapa Penting**: Konflik tersebut mengubah nilai utama yang dilaporkan dan menyebabkan Kesimpulan tidak konsisten dengan data pada bagian Hasil.
+- **Perbaikan Konkret**: Konfirmasi kedua volume terhadap catatan pengamatan. Jika keduanya benar dan basisnya sama, ubah Kesimpulan menjadi *Fraksi volume pulih sebesar 35%, berdasarkan volume pulih 3,5 juta L dari volume awal 10 juta L.*
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+| ID | Kutipan dari Draf | Masalah | Usulan Pelunakan / Bukti yang Dibutuhkan |
+| :-- | :-- | :-- | :-- |
+| O1 | "Fraksi volume pulih sebesar 53%." | Angka 53% melampaui nilai yang didukung data volume, lihat M1. | Selaraskan dengan M1. Jika 53% menggunakan basis berbeda, sajikan pembilang, penyebut, dan perhitungannya. |
+
+## 4. Masalah Minor
+Tidak ada masalah minor.
+
+## 5. Checklist Revisi
+- [ ] **M1 (O1)** — Verifikasi kedua volume dan basis perhitungan, tampilkan substitusi rumus, lalu koreksi Kesimpulan menjadi 35% apabila data terkonfirmasi.

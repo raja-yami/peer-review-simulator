@@ -1,0 +1,709 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "Pembelajaran mesin / visi komputer pertanian",
+  "archetype": "computational-ml",
+  "verdict": "Major Revision",
+  "summary": [
+    "Augmentasi sebelum pembagian data dan penggunaan akurasi data uji untuk menghentikan pelatihan membuat estimasi kinerja RiceLeafNet tidak dapat diandalkan sebagai ukuran generalisasi.",
+    "Jumlah citra dan kelas juga bertentangan antarbagian, sementara klaim kebaruan, keunggulan komparatif, kemampuan waktu nyata dan dampak pertanian melampaui bukti yang dilaporkan.",
+    "Naskah dapat dipertimbangkan kembali setelah inventaris data direkonsiliasi, evaluasi diulang dari citra asli dengan pemisahan independen, pembanding diuji secara setara dan klaim disesuaikan dengan hasil yang sah."
+  ],
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "location": "P003",
+      "anchor": "5.000 citra",
+      "value": "5.000",
+      "unit": "ribu citra",
+      "compare_key": {
+        "variable": "jumlah citra",
+        "entity": "dataset RiceLeafNet",
+        "time": null,
+        "scenario": "inventaris dataset",
+        "basis": "seluruh citra asli",
+        "role": "total"
+      }
+    },
+    {
+      "id": "F2",
+      "location": "P003",
+      "anchor": "lima kelas penyakit",
+      "value": "5",
+      "unit": "kelas",
+      "compare_key": {
+        "variable": "jumlah kelas",
+        "entity": "dataset RiceLeafNet",
+        "time": null,
+        "scenario": "klasifikasi",
+        "basis": "seluruh label target",
+        "role": "total"
+      }
+    },
+    {
+      "id": "F3",
+      "location": "P010",
+      "anchor": "4.200 citra",
+      "value": "4.200",
+      "unit": "ribu citra",
+      "compare_key": {
+        "variable": "jumlah citra",
+        "entity": "dataset RiceLeafNet",
+        "time": null,
+        "scenario": "inventaris dataset",
+        "basis": "seluruh citra asli",
+        "role": "total"
+      }
+    },
+    {
+      "id": "F4",
+      "location": "P010",
+      "anchor": "empat kelas",
+      "value": "4",
+      "unit": "kelas",
+      "compare_key": {
+        "variable": "jumlah kelas",
+        "entity": "dataset RiceLeafNet",
+        "time": null,
+        "scenario": "klasifikasi",
+        "basis": "seluruh label target",
+        "role": "total"
+      }
+    },
+    {
+      "id": "F5",
+      "location": "P012",
+      "anchor": "12.600 citra",
+      "value": "12.600",
+      "unit": "ribu citra",
+      "compare_key": {
+        "variable": "jumlah citra",
+        "entity": "dataset RiceLeafNet",
+        "time": null,
+        "scenario": "setelah augmentasi",
+        "basis": "seluruh citra setelah augmentasi",
+        "role": "total"
+      }
+    },
+    {
+      "id": "F6",
+      "location": "P012",
+      "anchor": "80% data latih",
+      "value": "80",
+      "unit": "%",
+      "compare_key": {
+        "variable": "proporsi pembagian",
+        "entity": "dataset RiceLeafNet",
+        "time": null,
+        "scenario": "setelah augmentasi",
+        "basis": "seluruh citra setelah augmentasi",
+        "role": "latih"
+      }
+    },
+    {
+      "id": "F7",
+      "location": "P012",
+      "anchor": "20% data uji",
+      "value": "20",
+      "unit": "%",
+      "compare_key": {
+        "variable": "proporsi pembagian",
+        "entity": "dataset RiceLeafNet",
+        "time": null,
+        "scenario": "setelah augmentasi",
+        "basis": "seluruh citra setelah augmentasi",
+        "role": "uji"
+      }
+    },
+    {
+      "id": "F8",
+      "location": "P003",
+      "anchor": "99,2%",
+      "value": "99.2",
+      "unit": "%",
+      "compare_key": {
+        "variable": "akurasi",
+        "entity": "RiceLeafNet",
+        "time": null,
+        "scenario": "evaluasi yang dilaporkan",
+        "basis": "data uji",
+        "role": "keseluruhan"
+      }
+    },
+    {
+      "id": "F9",
+      "location": "P016",
+      "anchor": "99,2%",
+      "value": "99.2",
+      "unit": "%",
+      "compare_key": {
+        "variable": "akurasi",
+        "entity": "RiceLeafNet",
+        "time": null,
+        "scenario": "evaluasi yang dilaporkan",
+        "basis": "data uji",
+        "role": "keseluruhan"
+      }
+    },
+    {
+      "id": "F10",
+      "location": "P016",
+      "anchor": "0.99",
+      "value": "0.99",
+      "unit": "skor",
+      "compare_key": {
+        "variable": "F1 makro",
+        "entity": "RiceLeafNet",
+        "time": null,
+        "scenario": "evaluasi yang dilaporkan",
+        "basis": "rerata F1 antarkelas",
+        "role": "keseluruhan"
+      }
+    },
+    {
+      "id": "F11",
+      "location": "P016",
+      "anchor": "12 per citra",
+      "value": "12",
+      "unit": "satuan waktu tidak dilaporkan per citra",
+      "compare_key": {
+        "variable": "latensi inferensi",
+        "entity": "RiceLeafNet",
+        "time": null,
+        "scenario": "inferensi",
+        "basis": "per citra",
+        "role": "rerata"
+      }
+    },
+    {
+      "id": "F12",
+      "location": "T001",
+      "anchor": "99,5",
+      "value": "99.5",
+      "unit": "%",
+      "compare_key": {
+        "variable": "akurasi per kelas",
+        "entity": "RiceLeafNet",
+        "time": null,
+        "scenario": "evaluasi yang dilaporkan",
+        "basis": null,
+        "role": "Blast"
+      }
+    },
+    {
+      "id": "F13",
+      "location": "T001",
+      "anchor": "98,9",
+      "value": "98.9",
+      "unit": "%",
+      "compare_key": {
+        "variable": "akurasi per kelas",
+        "entity": "RiceLeafNet",
+        "time": null,
+        "scenario": "evaluasi yang dilaporkan",
+        "basis": null,
+        "role": "Hawar daun bakteri"
+      }
+    },
+    {
+      "id": "F14",
+      "location": "T001",
+      "anchor": "99,0",
+      "value": "99.0",
+      "unit": "%",
+      "compare_key": {
+        "variable": "akurasi per kelas",
+        "entity": "RiceLeafNet",
+        "time": null,
+        "scenario": "evaluasi yang dilaporkan",
+        "basis": null,
+        "role": "Bercak cokelat"
+      }
+    },
+    {
+      "id": "F15",
+      "location": "T001",
+      "anchor": "99,4",
+      "value": "99.4",
+      "unit": "%",
+      "compare_key": {
+        "variable": "akurasi per kelas",
+        "entity": "RiceLeafNet",
+        "time": null,
+        "scenario": "evaluasi yang dilaporkan",
+        "basis": null,
+        "role": "Daun sehat"
+      }
+    },
+    {
+      "id": "F16",
+      "location": "P007",
+      "anchor": "85%",
+      "value": "85",
+      "unit": "%",
+      "compare_key": {
+        "variable": "akurasi",
+        "entity": "SVM Pratama dkk.",
+        "time": "2020",
+        "scenario": "hasil pustaka",
+        "basis": null,
+        "role": "pembanding pustaka"
+      }
+    },
+    {
+      "id": "F17",
+      "location": "P007",
+      "anchor": "94%",
+      "value": "94",
+      "unit": "%",
+      "compare_key": {
+        "variable": "akurasi",
+        "entity": "ResNet-50 Santoso",
+        "time": "2021",
+        "scenario": "hasil pustaka",
+        "basis": null,
+        "role": "pembanding pustaka"
+      }
+    },
+    {
+      "id": "F18",
+      "location": "P007",
+      "anchor": "96%",
+      "value": "96",
+      "unit": "%",
+      "compare_key": {
+        "variable": "akurasi",
+        "entity": "MobileNetV2 Wijaya dan Lestari",
+        "time": "2022",
+        "scenario": "hasil pustaka",
+        "basis": null,
+        "role": "pembanding pustaka"
+      }
+    },
+    {
+      "id": "F19",
+      "location": "P021",
+      "anchor": "30%",
+      "value": "30",
+      "unit": "%",
+      "compare_key": {
+        "variable": "pengurangan kerugian panen",
+        "entity": "penerapan RiceLeafNet",
+        "time": null,
+        "scenario": "dampak pertanian yang diklaim",
+        "basis": null,
+        "role": "batas atas yang diklaim"
+      }
+    },
+    {
+      "id": "F20",
+      "location": "P014",
+      "anchor": "empat blok konvolusi",
+      "value": "4",
+      "unit": "blok konvolusi",
+      "compare_key": {
+        "variable": "jumlah blok konvolusi",
+        "entity": "RiceLeafNet",
+        "time": null,
+        "scenario": "arsitektur",
+        "basis": "satu model",
+        "role": "total"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "id": "C1",
+      "expr": "F5/F3",
+      "reported": "3",
+      "decimals": 0,
+      "unit": "kali"
+    },
+    {
+      "id": "C2",
+      "expr": "F6+F7",
+      "reported": "100",
+      "decimals": 0,
+      "unit": "%"
+    },
+    {
+      "id": "C3",
+      "expr": "F5*1000*F6/100",
+      "reported": "10080",
+      "decimals": 0,
+      "unit": "citra"
+    },
+    {
+      "id": "C4",
+      "expr": "F5*1000*F7/100",
+      "reported": "2520",
+      "decimals": 0,
+      "unit": "citra"
+    },
+    {
+      "id": "C5",
+      "expr": "(F1-F3)*1000",
+      "reported": "800",
+      "decimals": 0,
+      "unit": "citra"
+    },
+    {
+      "id": "C6",
+      "expr": "F2-F4",
+      "reported": "1",
+      "decimals": 0,
+      "unit": "kelas"
+    },
+    {
+      "id": "C7",
+      "expr": "(F12+F13+F14+F15)/F4",
+      "reported": "99.2",
+      "decimals": 1,
+      "unit": "%"
+    }
+  ],
+  "invalid_metrics": [
+    "akurasi",
+    "F1 makro",
+    "latensi"
+  ],
+  "epistemic_status": {
+    "M1": "REPORTED",
+    "M2": "CONTRADICTED",
+    "M3": "NOT_REPORTED",
+    "M4": "NOT_REPORTED",
+    "M5": "NOT_REPORTED",
+    "M6": "NOT_REPORTED",
+    "M7": "NOT_REPORTED",
+    "O1": "REPORTED",
+    "O2": "REPORTED",
+    "O3": "REPORTED",
+    "O4": "REPORTED",
+    "O5": "REPORTED",
+    "m1": "NOT_REPORTED",
+    "m2": "REPORTED",
+    "m3": "REPORTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "2.2 Praproses dan Augmentasi serta 2.3 Arsitektur dan Pelatihan",
+      "location": "P012",
+      "anchor": "Data hasil augmentasi kemudian dibagi secara acak menjadi 80% data latih dan 20% data uji.",
+      "problem": "Pembagian acak sesudah augmentasi memungkinkan turunan citra asli yang sama masuk ke kelompok latih dan uji. Dengan membaca titik sebagai pemisah ribuan pada jumlah citra, ukuran dataset meningkat menjadi tiga kali lipat dan proporsi yang dilaporkan menghasilkan 10.080 citra latih serta 2.520 citra uji. Jumlah tersebut tidak menunjukkan banyaknya citra sumber yang independen. Bagian 2.3 juga menyatakan bahwa pelatihan dihentikan berdasarkan akurasi data uji sehingga pemilihan model menggunakan informasi dari kelompok evaluasi akhir.",
+      "impact": "Akurasi dan F1 makro berpotensi terlalu optimistis. Penggunaan data uji untuk memilih waktu penghentian sudah menghilangkan independensi evaluasi akhir, meskipun jumlah turunan yang benar-benar melintasi kelompok belum dapat diverifikasi.",
+      "action": "Pulihkan citra asli beserta identitas sumbernya dan audit duplikasi. Pisahkan data asli menjadi latih, validasi dan uji dengan pengelompokan menurut tanaman, petak atau sesi pengambilan yang relevan. Terapkan augmentasi dan penyesuaian praproses terpelajar hanya pada data latih. Gunakan validasi untuk penghentian dini dan pemilihan konfigurasi, lalu evaluasi model terkunci pada data uji independen. Lampirkan daftar pembagian, jumlah sampel per kelas dan catatan pelatihan. Ganti hasil lama dengan [akurasi setelah uji ulang] dan [F1 makro setelah uji ulang].",
+      "fact_ids": [
+        "F3",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10"
+      ],
+      "calculation_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M2",
+      "section": "Abstrak dan 2.1 Pengumpulan Data",
+      "location": "P003",
+      "anchor": "Model dilatih dan diuji menggunakan dataset 5.000 citra daun padi yang mencakup lima kelas penyakit.",
+      "problem": "Abstrak menyebut 5.000 citra dan lima kelas penyakit, sedangkan inventaris Metode mencatat 4.200 citra dan empat kelas termasuk daun sehat. Dengan membaca titik sebagai pemisah ribuan, selisihnya 800 citra dan satu kelas. Tabel 1 mengikuti empat label dalam Metode. Jumlah setelah augmentasi merupakan tahap pengolahan lain dan tidak menyelesaikan pertentangan inventaris awal.",
+      "impact": "Populasi data, ruang label dan dasar penghitungan metrik utama tidak dapat ditetapkan secara konsisten. Penyebutan seluruh kelas sebagai penyakit juga salah menggambarkan keberadaan kategori sehat.",
+      "action": "Cocokkan inventaris berkas asli, daftar label dan catatan eksklusi. Buat tabel jumlah citra per kelas sebelum augmentasi, sesudah augmentasi pada kelompok latih dan pada setiap kelompok evaluasi. Gunakan inventaris terverifikasi secara konsisten dalam Abstrak, Metode, Hasil dan Kesimpulan. Selama verifikasi, atribusikan angka sementara kepada inventaris Metode.",
+      "fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "calculation_ids": [
+        "C5",
+        "C6"
+      ],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M3",
+      "section": "3. Hasil dan Pembahasan serta 4. Kesimpulan",
+      "location": "P016",
+      "anchor": "Waktu inferensi rata-rata adalah 12 per citra, sehingga model ini dapat berjalan secara real-time.",
+      "missing": [
+        "satuan waktu inferensi",
+        "spesifikasi perangkat dan lingkungan inferensi",
+        "protokol pengukuran latensi termasuk ukuran masukan, ukuran batch, pemanasan dan pengulangan",
+        "kriteria operasional waktu nyata",
+        "jumlah parameter dan ukuran berkas model",
+        "hasil pengujian pada ponsel sasaran"
+      ],
+      "expected_section": "Metode dan Hasil",
+      "problem": "Nilai waktu inferensi tidak memiliki satuan waktu. Perangkat, protokol pengukuran, kriteria waktu nyata, ukuran model dan hasil pengujian pada ponsel sasaran tidak dilaporkan. Empat blok konvolusi saja tidak menetapkan kebutuhan komputasi model.",
+      "impact": "Dua atribut utama dalam judul, yaitu ringan dan waktu nyata, belum dapat diverifikasi. Nilai latensi juga tidak dapat ditafsirkan atau dibandingkan antarperangkat.",
+      "action": "Ukur model yang telah dikunci pada ponsel sasaran dan laporkan perangkat, versi perangkat lunak, resolusi masukan, presisi numerik, ukuran batch, pemanasan, jumlah pengulangan, rerata serta sebaran latensi dalam satuan waktu per citra. Tetapkan kebutuhan waktu respons berdasarkan skenario penggunaan. Laporkan jumlah parameter, ukuran berkas dan pembanding efisiensi pada konfigurasi identik. Gunakan [latensi setelah uji ulang] beserta satuannya dan hapus atribut ringan serta waktu nyata dari judul jika bukti belum mendukungnya.",
+      "fact_ids": [
+        "F11",
+        "F20"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M4",
+      "section": "1. Pendahuluan dan 3. Hasil dan Pembahasan",
+      "location": "P019",
+      "anchor": "Akurasi ini jauh melampaui seluruh metode sebelumnya.",
+      "missing": [
+        "hasil pelatihan ulang model pembanding pada pembagian data yang sama",
+        "protokol pembandingan yang setara",
+        "jumlah pengulangan dan ukuran ketidakpastian perbandingan"
+      ],
+      "expected_section": "Metode dan Hasil",
+      "problem": "Angka akurasi SVM, ResNet-50 dan MobileNetV2 berasal dari ringkasan pustaka. Kesetaraan dataset, label dan protokol evaluasinya belum dapat diverifikasi. Hasil pembanding pada pembagian data yang sama serta ketidakpastian perbandingan tidak dilaporkan.",
+      "impact": "Selisih angka lintas publikasi tidak mengisolasi pengaruh arsitektur. Keunggulan RiceLeafNet atas metode terdahulu belum dapat disimpulkan.",
+      "action": "Latih ulang sekurangnya satu pembanding relevan seperti MobileNetV2 menggunakan pembagian independen yang sama, prosedur penyetelan yang sebanding dan kelompok uji yang sama. Sajikan tabel akurasi, F1 makro, ukuran model dan latensi dengan jumlah pengulangan serta ukuran ketidakpastian. Batasi perbandingan pada model dan kondisi yang benar-benar diuji.",
+      "fact_ids": [
+        "F9",
+        "F16",
+        "F17",
+        "F18"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M5",
+      "section": "Abstrak dan 4. Kesimpulan",
+      "location": "P003",
+      "anchor": "Hasil ini membuktikan bahwa RiceLeafNet siap diterapkan oleh petani di seluruh Indonesia.",
+      "missing": [
+        "validasi eksternal lintas wilayah dan kondisi pengambilan citra",
+        "evaluasi penggunaan oleh petani dalam kondisi lapangan",
+        "pengukuran kerugian panen dan definisi pembandingnya",
+        "desain identifikasi dampak penerapan model terhadap kerugian panen",
+        "pembahasan keterbatasan generalisasi"
+      ],
+      "expected_section": "Metode, Hasil dan Pembahasan",
+      "problem": "Data berasal dari Karawang pada satu periode pengumpulan. Validasi lintas wilayah dan evaluasi penggunaan lapangan tidak dilaporkan. Kesimpulan juga mengaitkan model dengan penurunan kerugian panen hingga 30%, sedangkan pengukuran luaran panen, pembanding dan desain untuk mengidentifikasi dampak tersebut tidak dilaporkan.",
+      "impact": "Kinerja klasifikasi pada citra lokal tidak menetapkan kesiapan penggunaan nasional atau besarnya manfaat agronomis. Kedua klaim mengubah ruang lingkup penelitian dari klasifikasi citra menjadi efektivitas penerapan.",
+      "action": "Batasi tujuan dan kesimpulan pada klasifikasi citra dari populasi yang terwakili oleh evaluasi independen. Tambahkan pembahasan mengenai keterbatasan lokasi, periode, perangkat dan kondisi lapangan. Hapus estimasi pengurangan kerugian panen. Untuk mempertahankan klaim penerapan nasional atau dampak panen, sediakan validasi eksternal dan studi lapangan dengan pembanding, definisi luaran, periode pengamatan serta pengendalian faktor perancu.",
+      "fact_ids": [
+        "F3",
+        "F19"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M6",
+      "section": "Abstrak dan 1. Pendahuluan",
+      "location": "P003",
+      "anchor": "Penelitian ini merupakan yang pertama menerapkan CNN ringan untuk deteksi penyakit padi.",
+      "missing": [
+        "sintesis penelitian terdahulu mengenai CNN ringan untuk penyakit padi",
+        "perbandingan teknis RiceLeafNet dengan arsitektur terdekat",
+        "dasar penelusuran pustaka untuk klaim prioritas",
+        "pernyataan kontribusi spesifik yang diturunkan dari celah penelitian"
+      ],
+      "expected_section": "Pendahuluan",
+      "problem": "Pendahuluan sendiri menyebut penggunaan MobileNetV2 untuk klasifikasi penyakit tanaman padi. Rujukan tersebut menimbulkan keraguan terhadap klaim prioritas yang luas. Sintesis pustaka, dasar penelusuran dan pembeda teknis RiceLeafNet terhadap pendekatan terdekat tidak dilaporkan. Cakupan tepat studi terdahulu perlu verifikasi ke sumber primer.",
+      "impact": "Pembaca tidak dapat menentukan apakah kontribusinya berupa rancangan arsitektur, efisiensi komputasi, penerapan pada dataset tertentu atau aspek lain. Bukti yang tersedia belum cukup untuk menetapkan prioritas maupun meniadakan seluruh kemungkinan kebaruan.",
+      "action": "Verifikasi sumber primer tentang MobileNetV2 dan studi sejenis. Susun perbandingan tugas, populasi citra, arsitektur, kebutuhan komputasi dan protokol evaluasi. Turunkan celah yang spesifik dari perbandingan itu, uraikan perubahan teknis RiceLeafNet dan uji kontribusinya melalui pembandingan atau ablasi yang sesuai. Hapus klaim pertama sampai tersedia penelusuran yang mendukungnya.",
+      "fact_ids": [
+        "F18",
+        "F20"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M7",
+      "section": "2. Metode dan 3. Hasil dan Pembahasan",
+      "location": "P014",
+      "anchor": "Arsitektur RiceLeafNet terdiri atas empat blok konvolusi yang diikuti lapisan *fully connected*. Model dilatih dengan optimizer Adam selama beberapa epoch hingga akurasi data uji tidak meningkat lagi.",
+      "missing": [
+        "prosedur penetapan dan verifikasi label",
+        "konfigurasi lapisan dan dimensi masukan",
+        "parameter praproses dan rentang augmentasi",
+        "hiperparameter pelatihan dan aturan penghentian yang terukur",
+        "versi perangkat lunak dan cara memperoleh kode atau data",
+        "jumlah sampel per kelas pada setiap kelompok data",
+        "definisi dan denominator akurasi per kelas",
+        "matriks kebingungan atau prediksi individual beserta label acuan",
+        "jumlah pengulangan pelatihan dan variasi antar-seed"
+      ],
+      "expected_section": "Metode dan Hasil",
+      "problem": "Deskripsi blok konvolusi dan optimizer belum menetapkan konfigurasi model yang dapat direplikasi. Prosedur pelabelan, konfigurasi pengolahan citra, hiperparameter, lingkungan perangkat lunak, akses kode atau data dan rincian pengulangan tidak dilaporkan. Tabel 1 juga tidak mendefinisikan denominator akurasi tiap kelas. Dengan asumsi satuan persen sesuai header tabel, rerata aritmetika empat angka kelas adalah 99,2%, sama dengan akurasi keseluruhan yang dilaporkan. Kesamaan itu tidak membuktikan cara agregasi atau kebenaran F1 makro karena dukungan kelas dan data untuk merekonstruksi prediksi tidak dilaporkan.",
+      "impact": "Peneliti lain tidak dapat merekonstruksi pelatihan atau memeriksa apakah metrik keseluruhan dihitung sesuai definisinya. Rerata sederhana metrik kelas dapat berbeda dari akurasi keseluruhan ketika jumlah sampel per kelas berbeda.",
+      "action": "Tambahkan tabel arsitektur per lapisan, prosedur anotasi, dimensi masukan, normalisasi, rentang augmentasi, laju belajar, ukuran batch, batas epoch, aturan penghentian berbasis validasi, seed dan versi perangkat lunak. Sediakan kode serta informasi akses data atau alasan pembatasannya. Setelah evaluasi ulang, tampilkan dukungan tiap kelas, matriks kebingungan atau prediksi individual berlabel, rumus metrik dan variasi antar-run. Hitung akurasi keseluruhan dari jumlah prediksi benar dibagi seluruh sampel uji dan F1 makro dari rerata F1 tiap kelas.",
+      "fact_ids": [
+        "F4",
+        "F9",
+        "F10",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F20"
+      ],
+      "calculation_ids": [
+        "C7"
+      ],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O1",
+      "section": "Abstrak",
+      "location": "P003",
+      "anchor": "Hasil ini membuktikan bahwa RiceLeafNet siap diterapkan oleh petani di seluruh Indonesia.",
+      "problem": "Klaim kesiapan nasional melampaui cakupan data Karawang dan bergantung pada evaluasi yang tidak independen.",
+      "impact": "Pembaca dapat menganggap validitas lintas wilayah dan kesiapan operasional telah ditetapkan.",
+      "action": "*Penelitian ini mengkaji klasifikasi citra daun padi yang dikumpulkan di Kabupaten Karawang. Kesiapan penerapan di wilayah lain memerlukan validasi eksternal dan pengujian lapangan.*",
+      "fact_ids": [
+        "F3",
+        "F8"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M1",
+        "M5"
+      ]
+    },
+    {
+      "id": "O2",
+      "section": "4. Kesimpulan",
+      "location": "P021",
+      "anchor": "RiceLeafNet terbukti akurat, ringan, dan dapat dijalankan secara real-time pada smartphone petani.",
+      "problem": "Pernyataan ini menyatukan keandalan prediksi, efisiensi arsitektur dan kemampuan ponsel tanpa dasar evaluasi yang memadai untuk masing-masing atribut.",
+      "impact": "Klaim tersebut dapat ditafsirkan sebagai bukti kelayakan penggunaan langsung pada perangkat petani.",
+      "action": "*RiceLeafNet diusulkan untuk klasifikasi citra daun padi. Keandalan prediksi, kebutuhan komputasi dan waktu respons pada ponsel sasaran perlu ditentukan melalui evaluasi independen dan pengukuran perangkat.*",
+      "fact_ids": [
+        "F9",
+        "F10",
+        "F11",
+        "F20"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M1",
+        "M3"
+      ]
+    },
+    {
+      "id": "O3",
+      "section": "3. Hasil dan Pembahasan",
+      "location": "P019",
+      "anchor": "Akurasi ini jauh melampaui seluruh metode sebelumnya.",
+      "problem": "Pernyataan universal mengenai keunggulan tidak dapat diturunkan dari angka yang dikutip dari beberapa publikasi dengan kesetaraan protokol yang belum diketahui.",
+      "impact": "Pembaca dapat salah mengatribusikan perbedaan hasil antarstudi kepada rancangan model.",
+      "action": "*Studi terdahulu melaporkan hasil klasifikasi menggunakan SVM, ResNet-50 dan MobileNetV2. Keunggulan relatif RiceLeafNet memerlukan perbandingan langsung pada data dan protokol evaluasi yang sama.*",
+      "fact_ids": [
+        "F9",
+        "F16",
+        "F17",
+        "F18"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M4"
+      ]
+    },
+    {
+      "id": "O4",
+      "section": "4. Kesimpulan",
+      "location": "P021",
+      "anchor": "Model ini dapat mengurangi kerugian panen akibat penyakit daun hingga 30%.",
+      "problem": "Estimasi pengurangan kerugian panen merupakan klaim dampak kausal yang tidak dapat diperoleh dari metrik klasifikasi citra.",
+      "impact": "Angka tersebut dapat disalahartikan sebagai besaran manfaat ekonomi atau agronomis yang telah ditetapkan secara empiris.",
+      "action": "*Dampak penggunaan RiceLeafNet terhadap kerugian panen memerlukan penelitian lapangan dengan kelompok pembanding dan pengukuran hasil panen.*",
+      "fact_ids": [
+        "F19"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M5"
+      ]
+    },
+    {
+      "id": "O5",
+      "section": "Abstrak",
+      "location": "P003",
+      "anchor": "Penelitian ini merupakan yang pertama menerapkan CNN ringan untuk deteksi penyakit padi.",
+      "problem": "Klaim prioritas tidak ditopang penelusuran yang memadai dan berhadapan dengan rujukan MobileNetV2 dalam naskah sendiri.",
+      "impact": "Penilaian kebaruan dapat bergantung pada pernyataan yang belum terverifikasi.",
+      "action": "*Penelitian ini mengusulkan RiceLeafNet, arsitektur CNN untuk klasifikasi citra daun padi.*",
+      "fact_ids": [
+        "F18"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M6"
+      ]
+    },
+    {
+      "id": "m1",
+      "section": "3. Hasil dan Pembahasan",
+      "location": "P019",
+      "anchor": "Gambar 2 memperlihatkan kurva akurasi selama pelatihan.",
+      "missing": [
+        "Gambar 2 berupa kurva akurasi selama pelatihan"
+      ],
+      "expected_section": "Hasil dan Pembahasan",
+      "problem": "Gambar 2 tidak ada pada teks yang diserahkan sehingga rujukan silang tidak dapat diperiksa.",
+      "impact": "Pembaca tidak dapat mencocokkan uraian pelatihan dengan kurva yang dirujuk.",
+      "action": "Lampirkan bila ada di berkas asli atau tambahkan bila belum dibuat. Gunakan kurva latih dan validasi dari pelatihan ulang, beri label sumbu serta legenda, dan sesuaikan penomoran gambar dengan urutan kemunculannya.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "m2",
+      "section": "Daftar Pustaka",
+      "location": "P023",
+      "anchor": "Wijaya, C., & Lestari, D. (2022). MobileNetV2 untuk klasifikasi penyakit tanaman padi. *Prosiding Fiktif Nasional*, 1, 45–52.",
+      "problem": "Nama terbitan pada daftar pustaka memuat kata Fiktif. Identitas bibliografis ketiga entri dan kesesuaian angka yang diatribusikan kepadanya perlu verifikasi ke sumber primer.",
+      "impact": "Ketertelusuran pustaka dan landasan perbandingan tidak dapat dipastikan dari nama terbitan tersebut saja.",
+      "action": "Cocokkan setiap entri dengan publikasi asli, termasuk penulis, judul, tahun, nama terbitan, volume, halaman dan pengenal permanen bila tersedia. Periksa kembali angka akurasi serta konteks tugas sebelum mempertahankan sitasinya.",
+      "fact_ids": [
+        "F16",
+        "F17",
+        "F18"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "m3",
+      "section": "3. Hasil dan Pembahasan",
+      "location": "T001",
+      "anchor": "| Kelas | Akurasi (%) |",
+      "problem": "Header menetapkan persen untuk seluruh angka kelas, sedangkan teks hasil menggunakan koma desimal untuk akurasi dan titik desimal untuk F1 makro.",
+      "impact": "Perbedaan notasi dapat mengaburkan perbedaan antara skor pada skala proporsi dan nilai persentase.",
+      "action": "Gunakan koma desimal secara konsisten dalam naskah berbahasa Indonesia. Pertahankan tanda persen untuk akurasi dan nyatakan skala F1 makro secara eksplisit pada hasil evaluasi ulang.",
+      "fact_ids": [
+        "F9",
+        "F10",
+        "F12",
+        "F13",
+        "F14",
+        "F15"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    }
+  ],
+  "appendices": [
+    {
+      "name": "Abstrak",
+      "text": "Penelitian ini mengusulkan RiceLeafNet, arsitektur jaringan saraf konvolusional (CNN) untuk klasifikasi citra daun padi. Berdasarkan inventaris pada bagian Metode, sebanyak 4.200 citra dikumpulkan menggunakan kamera ponsel di Kabupaten Karawang pada Maret 2023 dan dikelompokkan ke dalam empat kelas, yaitu blast, hawar daun bakteri, bercak cokelat, dan daun sehat. RiceLeafNet terdiri atas empat blok konvolusi yang diikuti lapisan terhubung penuh. Evaluasi awal menggunakan pembagian data setelah augmentasi dan akurasi data uji sebagai dasar penghentian pelatihan sehingga kemampuan generalisasi model belum dapat dipastikan. Setelah pemisahan citra asli menjadi kelompok latih, validasi dan uji yang independen, penerapan augmentasi hanya pada kelompok latih serta pemilihan model berdasarkan kelompok validasi, hasil evaluasi perlu dilaporkan sebagai [akurasi setelah uji ulang] dan [F1 makro setelah uji ulang]. Pengukuran pada [perangkat sasaran] dengan [protokol pengukuran] diperlukan untuk menetapkan [latensi setelah uji ulang] dalam [satuan waktu per citra]. Cakupan penelitian terbatas pada klasifikasi citra daun padi dari lokasi pengumpulan tersebut. Kesiapan penerapan lintas wilayah dan dampaknya terhadap kerugian panen memerlukan bukti lapangan tambahan.\n\nCatatan verifikasi: Konfirmasikan jumlah citra dan kelas terhadap inventaris asli karena angka pada abstrak awal bertentangan dengan Metode. Isi setiap placeholder hanya setelah evaluasi independen dan pengukuran perangkat selesai, kemudian sesuaikan uraian prosedur dengan pelaksanaan sebenarnya."
+    }
+  ]
+}

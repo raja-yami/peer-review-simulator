@@ -1,0 +1,95 @@
+{
+  "mode": "coursework",
+  "stage": null,
+  "language": "id",
+  "domain": "Pembelajaran mesin",
+  "archetype": "computational-ml",
+  "verdict": "Minor Revision",
+  "summary": [
+    "Penilaian terbatas pada cuplikan Metode dan Hasil, dengan masalah utama berupa pemetaan skor F1 makro ke masing-masing model yang masih implisit.",
+    "Kedua model dilatih dan diuji pada pembagian data yang sama, tetapi urutan skor hanya dapat ditafsirkan dari urutan penyebutan model.",
+    "Nyatakan pasangan model dan skor secara eksplisit serta lengkapi keterangan pembagian data agar perbandingan dapat ditelusuri."
+  ],
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "location": "P001",
+      "anchor": "0,70",
+      "value": "0.70",
+      "unit": "1",
+      "compare_key": {
+        "variable": "F1 makro",
+        "entity": "pohon keputusan",
+        "time": null,
+        "scenario": "split uji yang sama",
+        "basis": "rata-rata F1 antarkelas",
+        "role": "model utama"
+      }
+    },
+    {
+      "id": "F2",
+      "location": "P001",
+      "anchor": "0,50",
+      "value": "0.50",
+      "unit": "1",
+      "compare_key": {
+        "variable": "F1 makro",
+        "entity": "pembanding mayoritas",
+        "time": null,
+        "scenario": "split uji yang sama",
+        "basis": "rata-rata F1 antarkelas",
+        "role": "pembanding"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "id": "C1",
+      "expr": "F1-F2",
+      "reported": "0.20",
+      "decimals": 2,
+      "unit": "1"
+    }
+  ],
+  "epistemic_status": {
+    "m1": "REPORTED",
+    "m2": "NOT_REPORTED"
+  },
+  "findings": [
+    {
+      "id": "m1",
+      "section": "Hasil",
+      "location": "P001",
+      "anchor": "Pada split uji yang sama, F1 makro keduanya 0,70 dan 0,50.",
+      "problem": "Kata keduanya tidak memasangkan setiap skor dengan nama model secara eksplisit. Dengan asumsi urutan skor mengikuti urutan model dalam Metode, selisih F1 makro adalah 0,70 − 0,50 = 0,20 pada skala tanpa satuan.",
+      "impact": "Pembaca dapat tertukar saat mengatribusikan skor dan menentukan arah selisih kinerja.",
+      "action": "Konfirmasi urutan skor dari keluaran evaluasi, kemudian tuliskan pasangan model dan skor. *Pada split uji yang sama, pohon keputusan memperoleh F1 makro 0,70 dan pembanding mayoritas memperoleh F1 makro 0,50.*",
+      "fact_ids": [
+        "F1",
+        "F2"
+      ],
+      "calculation_ids": [
+        "C1"
+      ],
+      "linked_major_ids": []
+    },
+    {
+      "id": "m2",
+      "section": "Metode",
+      "location": "P001",
+      "anchor": "Pohon keputusan dan pembanding mayoritas dilatih pada split latih yang sama.",
+      "missing": [
+        "jumlah sampel pada masing-masing split latih dan uji",
+        "cara pembentukan split latih dan uji",
+        "distribusi kelas pada masing-masing split"
+      ],
+      "expected_section": "Metode",
+      "problem": "Ukuran split, cara pembagian data, dan distribusi kelas tidak dilaporkan dalam cuplikan sehingga komposisi data evaluasi belum dapat diverifikasi.",
+      "impact": "Komposisi kelas memengaruhi interpretasi F1 makro pembanding mayoritas dan kemampuan pembaca untuk mengulang perbandingan.",
+      "action": "Cantumkan atau rujuk tabel jumlah sampel per kelas pada data latih dan uji serta uraikan cara pembagiannya, termasuk stratifikasi dan seed bila digunakan. Jika rincian tersebut sudah tersedia di bagian lain laporan, sertakan rujukan silang.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    }
+  ]
+}

@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.3 — 26 Desember 2026
+
+- Full dua pass dengan verifier Node lokal, kutipan berbasis byte, kalkulasi terbatas, deteksi konflik antarbagian, guard epistemik dan batas opsional.
+- Empat arketipe metode, Fallback dengan `**Variable Ledger**:` untuk ID dan EN, serta delapan kasus lintas jurusan terpisah dari 29 paket per profil.
+- Seluruh 72 tes lokal lulus. Evaluasi cloud awal belum memenuhi target, dengan 17/28 Full dan 18/28 Fallback. Lihat [scorecard dan batas pengujian](evals/runs/v1.3/scorecard.md).
+
 ## v1.2.1 — 20 Desember 2026
 
 Perbaikan pasca-audit 3 putaran (tercatat di [`revisi satu.md`](revisi%20satu.md)). Artefak historis `evals/runs/v1.1/` dan `evals/runs/v1.2/` dipertahankan tanpa diubah.

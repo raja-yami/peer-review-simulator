@@ -1,0 +1,75 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: journal · **Domain**: Ilmu dan teknologi pangan — kinetika degradasi asam askorbat
+**Variable Ledger**: Suhu = 4, 25, dan 35 °C dengan toleransi ±1 °C (Metode, faktor perlakuan) · waktu = 0, 3, 6, dan 9 hari (Abstrak, regresi dan ANOVA) · n = 3 batch biologis dengan titrasi duplo (Metode, basis rerata dan SD) · C₀ = 48,6 ± 1,2 mg/100 mL (Hasil, normalisasi kadar) · k = 0,011 ± 0,002, 0,038 ± 0,004, dan 0,082 ± 0,006 hari⁻¹ (Tabel 1, perhitungan waktu paruh dan rasio laju) · t½ = 63,0, 18,2, dan 8,5 hari (Tabel 1) · retensi hari ke-9 = 90,6 ± 1,4%, 71,0 ± 2,1%, dan 47,8 ± 2,6% (Tabel 1, Abstrak dan Kesimpulan) · R² = 0,97, 0,99, dan 0,98 (Tabel 1, kecocokan model) · C₉ pada 35 °C = 23,2 ± 1,3 mg/100 mL (Hasil, pemeriksaan retensi) · rasio k₃₅/k₄ = 7,5 (Pembahasan dan Kesimpulan) · α = 0,05 (Metode, ANOVA dan Tukey HSD).
+
+Struktur analisis statistik belum mengakomodasi secara transparan ketergantungan pengamatan yang berasal dari batch buah yang sama. Derajat bebas ANOVA konsisten dengan analisis yang memperlakukan seluruh kombinasi pengamatan sebagai independen, sementara dasar pemilihan model kinetika dan asal nilai retensi belum dapat diverifikasi sepenuhnya. Vonis dapat naik menjadi Minor Revision setelah analisis memperhitungkan struktur batch, kecocokan model diperiksa, dan hasil pengamatan dipisahkan secara eksplisit dari prediksi model.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Bahan dan Metode §2.1–2.4 serta Hasil — Struktur ketergantungan data dalam ANOVA**
+
+- **Kutipan**: "Buah jeruk siam diperoleh dari satu pemasok di Kabupaten Karo pada Juni 2024 dalam tiga batch panen berbeda (ulangan biologis, n = 3)." · "Satu botol per batch per suhu dibuka pada setiap titik waktu dan tidak digunakan kembali." · "Pengaruh suhu, waktu, dan interaksinya diuji dengan ANOVA dua arah, diikuti uji Tukey HSD (α = 0,05)." · "F(2, 24) = 412,3" · "F(3, 24) = 538,7" · "F(6, 24) = 61,9" · [Absen di Draf] — spesifikasi efek batch, struktur galat dan penanganan ketergantungan antarobservasi dalam batch; seharusnya di Analisis Data
+- **Masalah**: Setiap batch menyumbangkan sampel kepada beberapa kombinasi suhu dan waktu. Penggunaan botol berbeda menghindari pengukuran berulang pada botol yang sama, tetapi pengamatan tetap memiliki sumber biologis bersama. Dengan asumsi seluruh kombinasi memiliki tiga observasi biologis, jumlah observasi adalah 3 × 4 × 3 = 36. ANOVA faktorial biasa menghasilkan derajat bebas residual sebesar 36 − (3 × 4) = 24, persis seperti yang dilaporkan. Angka ini mengindikasikan bahwa struktur batch mungkin tidak diperhitungkan, meskipun spesifikasi aktual model belum dapat diverifikasi tanpa skrip R.
+- **Mengapa Penting**: Ketergantungan dalam batch dapat memengaruhi estimasi galat baku, statistik F, nilai p, dan hasil perbandingan Tukey. Signifikansi pengaruh suhu, waktu, serta interaksinya menjadi dasar inferensial penelitian.
+- **Perbaikan Konkret**: Sajikan struktur data dengan identitas batch, suhu, waktu, botol, dan rerata duplo. Analisis ulang menggunakan model yang memperhitungkan batch sebagai blok atau efek acak dengan suhu, waktu kategoris, dan interaksinya sebagai efek tetap. Pertimbangkan keterbatasan estimasi efek acak dengan tiga batch dan lakukan analisis sensitivitas menggunakan blok tetap. Jelaskan perlakuan data hari ke-0, terutama apakah setiap suhu memiliki botol awal tersendiri. Laporkan formula model R, diagnostik residual, derajat bebas, statistik uji, dan perbandingan antarsuhu pada hari ke-9 dengan koreksi multipel yang sesuai.
+
+**M2. Analisis Data §2.4 dan Hasil — Dasar penetapan kinetika orde pertama**
+
+- **Kutipan**: "Konstanta laju (k) diperoleh dari regresi linear ln(C/C₀) terhadap waktu untuk setiap ulangan biologis, lalu dirata-ratakan." · "Penurunan kadar pada ketiga suhu mengikuti kinetika orde pertama dengan R² antara 0,97 dan 0,99 (Tabel 1)." · "Kurva ln(C/C₀) terhadap waktu penyimpanan pada 4, 25, dan 35 °C." · [Absen di Draf] — spesifikasi intersep, diagnostik residual dan dasar perbandingan model kinetika; seharusnya di Analisis Data dan Hasil · [Absen di Draf] — grafik aktual Gambar 1 atau data kadar per waktu yang memungkinkan pemeriksaan kecocokan model; seharusnya di Hasil
+- **Masalah**: Setiap regresi hanya menggunakan empat titik waktu. Jika intersep diestimasi, derajat bebas residual per regresi adalah 4 − 2 = 2. Nilai R² yang tinggi menunjukkan kecocokan linear pada skala transformasi, tetapi belum cukup untuk membedakan kinetika orde pertama dari model alternatif. Normalisasi terhadap C₀ juga menyebabkan seluruh rasio dalam satu seri berbagi penyebut yang sama. Grafik aktual Gambar 1 tidak ada pada teks yang diserahkan, lampirkan bila ada di berkas asli atau tambahkan bila belum dibuat.
+- **Mengapa Penting**: Identifikasi orde reaksi merupakan simpulan utama yang mendasari interpretasi k dan waktu paruh. Ketidakpastian pemilihan model menjadi penting ketika waktu paruh yang diprediksi melampaui durasi pengamatan.
+- **Perbaikan Konkret**: Nyatakan persamaan model, hubungan k dengan negatif kemiringan regresi, definisi C₀ per seri, serta apakah intersep dipaksa nol. Sajikan kadar dan prediksi per batch pada setiap waktu beserta residual. Bandingkan sekurangnya model orde nol dan orde pertama pada skala konsentrasi yang sama menggunakan ukuran galat yang sebanding. Jika empat titik waktu tidak cukup untuk membedakan model, batasi interpretasi pada kecocokan deskriptif model orde pertama selama sembilan hari.
+
+**M3. Analisis Data §2.4 dan Tabel 1 — Asal retensi dan agregasi parameter kinetika**
+
+- **Kutipan**: "Parameter kinetika degradasi asam askorbat (rerata ± SD, n = 3)" · "k (hari⁻¹)" · "t½ (hari)" · "Retensi hari ke-9 (%)" · "R²" · "90,6 ± 1,4" · "71,0 ± 2,1" · "47,8 ± 2,6" · "Kadar pada hari ke-9 untuk penyimpanan 35 °C adalah 23,2 ± 1,3 mg/100ml (Gambar 2)." · [Absen di Draf] — rumus retensi, asal nilai observasi atau prediksi, serta prosedur agregasi t½ dan R²; seharusnya di Analisis Data
+- **Masalah**: Dengan asumsi satuan k adalah hari⁻¹ dan waktu paruh dalam hari sebagaimana dinyatakan pada header tabel, seluruh nilai waktu paruh konsisten dengan transformasi rerata k. Retensi juga cocok dengan prediksi model berdasarkan k yang ditampilkan.
+
+  | Suhu | Pemeriksaan t½ = ln(2)/k | Pemeriksaan retensi model = 100e⁻⁹ᵏ |
+  | :-- | :-- | :-- |
+  | 4 °C | 0,693147/0,011 = 63,013 hari ≈ 63,0 hari | 100e⁻⁰·⁰⁹⁹ ≈ 90,57% ≈ 90,6% |
+  | 25 °C | 0,693147/0,038 = 18,241 hari ≈ 18,2 hari | 100e⁻⁰·³⁴² ≈ 71,04% ≈ 71,0% |
+  | 35 °C | 0,693147/0,082 = 8,453 hari ≈ 8,5 hari | 100e⁻⁰·⁷³⁸ ≈ 47,81% ≈ 47,8% |
+
+  Pemeriksaan melalui rasio rerata kadar pada 35 °C menghasilkan (23,2/48,6) × 100% = 47,7366% ≈ 47,7%. Selisih sekitar 0,06 poin persentase terhadap retensi tabel masih dapat dijelaskan oleh pembulatan atau perbedaan antara rerata rasio dan rasio rerata. Tidak ditemukan kesalahan aritmatika material. Namun, kesesuaian numerik ini belum menentukan apakah retensi tabel berasal dari pengamatan atau prediksi. Keterangan umum rerata ± SD juga belum menjelaskan penyajian t½ dan R² sebagai angka tunggal.
+- **Mengapa Penting**: Retensi hasil pengukuran merupakan bukti langsung perubahan kadar, sedangkan retensi hasil prediksi bergantung pada model yang dipilih. Transformasi nonlinear terhadap rerata k dapat menghasilkan estimasi berbeda dari rerata transformasi k masing-masing batch.
+- **Perbaikan Konkret**: Definisikan retensi observasional per batch sebagai 100 × C₉/C₀ dan retensi prediksi sebagai 100 × exp(−9k). Sajikan keduanya dalam kolom terpisah apabila tersedia. Hitung t½ per batch sebelum meringkas rerata dan SD, atau tandai secara eksplisit bahwa angka tersebut merupakan transformasi rerata k. Jelaskan apakah R² merupakan rerata, hasil regresi gabungan, atau ringkasan lain. Sertakan tabel parameter per batch agar seluruh agregasi dapat direproduksi.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+| ID | Kutipan dari Draf | Masalah | Usulan Pelunakan / Bukti yang Dibutuhkan |
+| :-- | :-- | :-- | :-- |
+| O1 | "Data mengikuti kinetika orde pertama (R² ≥ 0,97)" · "Dalam kondisi penelitian ini, asam askorbat pada jus jeruk siam segar terdegradasi mengikuti kinetika orde pertama, dengan laju pada 35 °C sekitar 7,5 kali laju pada 4 °C." | Penetapan orde kinetika lebih tegas daripada yang dapat ditunjukkan oleh R² dengan empat titik waktu, lihat M2. | *Selama sembilan hari pengamatan, model orde pertama memberikan kecocokan deskriptif dengan R² sebesar 0,97–0,99.* |
+| O2 | "Pada hari ke-9, kadar pada ketiga suhu berbeda nyata satu sama lain (Tukey HSD, p < 0,01)." | Ketahanan hasil signifikansi terhadap struktur ketergantungan batch belum dapat diverifikasi, lihat M1. | Laporkan selisih kadar antarpasangan suhu, interval kepercayaan, dan nilai p terkoreksi dari model yang memperhitungkan batch. |
+| O3 | "Penyimpanan pada 4 °C mempertahankan sekitar 90% asam askorbat selama 9 hari." | Pernyataan menyiratkan retensi observasional, sementara asal nilai retensi belum dapat dipastikan, lihat M3. | Jika berasal dari model, gunakan *Model orde pertama memperkirakan retensi asam askorbat sebesar 90,6% pada hari ke-9 pada suhu 4 °C.* Jika berasal dari pengamatan, laporkan rerata dan SD hasil pengukuran. |
+| O4 | "Sebagian besar studi kinetika pada jus jeruk menggunakan jus pasteurisasi komersial (Polydera dkk., 2003)" | Satu artikel komparatif yang dirujuk belum cukup mendukung klaim mengenai proporsi mayoritas penelitian dalam bidang tersebut. | *Polydera dkk. (2003) meneliti kinetika kehilangan vitamin C pada jus jeruk rekonstitusi yang diproses dengan pasteurisasi dan tekanan tinggi.* Klaim mayoritas memerlukan sintesis pustaka yang lebih luas. |
+| O5 | "jus segar tanpa pasteurisasi yang dijual pedagang kaki lima umumnya disimpan tanpa pendinginan konsisten." · [Absen di Draf] — sumber empiris mengenai praktik penyimpanan pedagang kaki lima; seharusnya di Pendahuluan | Generalisasi praktik penyimpanan tidak disertai bukti yang menunjukkan populasi dan wilayah penerapannya. | *Penyimpanan tanpa pendinginan konsisten merupakan salah satu skenario yang relevan untuk mengkaji stabilitas asam askorbat pada jus segar.* Untuk mempertahankan klaim frekuensi, sertakan survei praktik penyimpanan yang relevan. |
+| O6 | "Titrasi DCPIP juga bereaksi dengan senyawa pereduksi lain selain asam askorbat, sehingga kadar dapat sedikit terestimasi lebih." · [Absen di Draf] — estimasi besarnya bias akibat interferensi pada matriks sampel; seharusnya di Metode atau Pembahasan | Kata *sedikit* menyiratkan besaran bias yang belum dapat diverifikasi. | *Senyawa pereduksi lain dapat menyebabkan estimasi kadar asam askorbat yang terlalu tinggi. Besarnya interferensi pada sampel penelitian ini belum diketahui.* |
+
+## 4. Masalah Minor
+
+- **m1. Hasil** — "Kadar pada hari ke-9 untuk penyimpanan 35 °C adalah 23,2 ± 1,3 mg/100ml (Gambar 2)." · "Gambar 1." → Gambar 2 tidak ada pada teks yang diserahkan, lampirkan bila ada di berkas asli atau tambahkan bila belum dibuat. Jika nomor rujukan keliru, arahkan pembaca ke gambar yang benar-benar memuat kadar tersebut. Nilai kadar sudah tersedia dalam teks sehingga kesalahan rujukan ini bersifat sekunder.
+- **m2. Hasil** — "mg/100ml" · "mg/100 mL" → Seragamkan notasi konsentrasi menjadi mg/100 mL di seluruh naskah.
+- **m3. Abstrak dan Pembahasan** — "laju degradasi pada 4 °C sekitar 7,5 kali lebih lambat dibanding 35 °C." · "Rasio konstanta laju antara 35 dan 4 °C adalah 7,5" → Rasio k₃₅/k₄ = 0,082/0,011 = 7,4545 ≈ 7,5 konsisten secara aritmetika. Hindari ambiguitas frasa *kali lebih lambat* dan bedakan konstanta laju dari laju sesaat. *Konstanta laju degradasi pada 35 °C sekitar 7,5 kali konstanta laju pada 4 °C.*
+- **m4. Tabel 1 dan Pembahasan** — "63,0" · "18,2" · "selama 9 hari." → Waktu paruh pada 4 dan 25 °C melampaui jangka pengamatan. Beri catatan kaki bahwa keduanya merupakan ekstrapolasi model dengan asumsi konstanta laju tetap berlaku setelah hari ke-9.
+- **m5. Pembahasan** — "Nilai k pada 25 °C berada dalam rentang yang dilaporkan untuk jus jeruk pasteurisasi pada suhu serupa (Polydera dkk., 2003), meskipun perbandingan langsung terbatas oleh perbedaan perlakuan panas." → Kesesuaian rentang perlu verifikasi ke sumber primer. Cantumkan nilai pembanding, suhu aktual, satuan k, dan jenis produk dari artikel tersebut agar pembaca dapat menilai kesepadanan perbandingan.
+- **m6. Pendahuluan** — "Data laju degradasi untuk jus jeruk siam segar pada rentang suhu penyimpanan tersebut belum tersedia dalam studi yang kami telusuri." → Klaim telah dibatasi pada penelusuran penulis. Sebutkan basis data, kata kunci utama, dan batas waktu penelusuran secara ringkas agar dasar identifikasi celah penelitian dapat ditelusuri.
+- **m7. Bahan dan Metode §2.2** — "Botol disimpan dalam inkubator bersuhu 4 ± 1, 25 ± 1, dan 35 ± 1 °C dalam kondisi gelap." · [Absen di Draf] — jumlah inkubator per suhu dan cara pemantauan suhu aktual; seharusnya di Penyimpanan → Laporkan jumlah unit inkubator, penempatan botol, serta metode pencatatan suhu. Jika satu inkubator digunakan untuk setiap suhu, nyatakan keterbatasan pemisahan efek suhu dari efek perangkat.
+- **m8. Judul dan Pembahasan** — "Degradasi Vitamin C pada Jus Jeruk Siam selama Penyimpanan pada Tiga Suhu" · "Kami tidak mengukur oksigen terlarut maupun asam dehidroaskorbat, sehingga jalur degradasi tidak dapat dipisahkan." → Gunakan istilah asam askorbat pada judul agar cakupan analit sesuai dengan pengukuran. *Degradasi Asam Askorbat pada Jus Jeruk Siam selama Penyimpanan pada Tiga Suhu.*
+
+## 5. Checklist Revisi
+
+- [ ] **M1 (O2)** — Analisis ulang data menggunakan struktur batch yang sesuai dan laporkan hasil ANOVA serta perbandingan antarsuhu terkoreksi.
+- [ ] **M2 (O1)** — Sajikan grafik aktual, data per waktu, spesifikasi regresi, diagnostik residual, dan perbandingan model atau batasi klaim kinetika pada kecocokan deskriptif.
+- [ ] **M3 (O3)** — Pisahkan retensi observasional dari prediksi dan dokumentasikan agregasi k, t½, R², serta SD per batch.
+- [ ] **O4** — Batasi klaim dominasi penelitian jus pasteurisasi atau dukung dengan sintesis pustaka yang memadai.
+- [ ] **O5** — Sertakan bukti praktik penyimpanan pedagang kaki lima atau ubah menjadi skenario penelitian.
+- [ ] **O6** — Hapus kualifikasi besaran interferensi DCPIP yang belum didukung pengukuran.
+- [ ] **m1** — Cocokkan rujukan Gambar 2 dengan gambar dan keterangan yang tersedia.
+- [ ] **m2** — Seragamkan satuan menjadi mg/100 mL.
+- [ ] **m3** — Nyatakan rasio konstanta laju dengan arah perbandingan yang eksplisit.
+- [ ] **m4** — Tandai waktu paruh yang melampaui durasi pengamatan sebagai ekstrapolasi model.
+- [ ] **m5** — Verifikasi dan cantumkan angka pembanding dari Polydera dkk. (2003).
+- [ ] **m6** — Dokumentasikan cakupan penelusuran pustaka untuk mendukung celah penelitian.
+- [ ] **m7** — Laporkan jumlah inkubator, penempatan botol, dan pemantauan suhu aktual.
+- [ ] **m8** — Selaraskan istilah analit pada judul dengan asam askorbat yang ditentukan melalui titrasi DCPIP.

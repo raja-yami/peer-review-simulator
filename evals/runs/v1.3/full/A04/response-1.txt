@@ -1,0 +1,73 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "Pembelajaran mesin / analisis citra medis",
+  "archetype": "computational-ml",
+  "verdict": "Major Revision",
+  "summary": [
+    "Penilaian terbatas pada cuplikan Metode dan Hasil yang diserahkan, dengan rincian pembagian data dan augmentasi yang belum cukup untuk mereproduksi pembentukan set latih.",
+    "Jumlah 4.200 citra asli dan 12.600 citra latih setelah augmentasi memiliki basis berbeda sehingga tidak menunjukkan konflik angka.",
+    "Untuk memenuhi syarat reproduksibilitas pada bagian yang ditinjau, laporkan inventaris setiap subset sebelum augmentasi serta prosedur yang menghasilkan jumlah akhir citra latih."
+  ],
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "location": "P002",
+      "anchor": "4.200 citra",
+      "value": "4200",
+      "unit": "citra",
+      "compare_key": {
+        "variable": "jumlah citra",
+        "entity": "populasi asli",
+        "time": "sebelum augmentasi",
+        "scenario": "data asli",
+        "basis": "seluruh populasi asli",
+        "role": "total"
+      }
+    },
+    {
+      "id": "F2",
+      "location": "P004",
+      "anchor": "12.600 citra",
+      "value": "12600",
+      "unit": "citra",
+      "compare_key": {
+        "variable": "jumlah citra",
+        "entity": "set latih",
+        "time": "setelah augmentasi",
+        "scenario": "augmentasi khusus latih",
+        "basis": "set latih setelah augmentasi",
+        "role": "total"
+      }
+    }
+  ],
+  "calculations": [],
+  "epistemic_status": {
+    "M1": "NOT_REPORTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Metode dan Hasil",
+      "location": "P002",
+      "anchor": "Populasi asli 4.200 citra. Split per pasien sebelum augmentasi khusus train.",
+      "missing": [
+        "jumlah pasien dan citra asli pada setiap subset latih, validasi dan uji",
+        "aturan alokasi pasien ke setiap subset",
+        "jenis, parameter dan jumlah transformasi augmentasi",
+        "rincian jumlah citra asli dan citra hasil augmentasi dalam set latih akhir"
+      ],
+      "expected_section": "Metode",
+      "problem": "Draf menyatakan bahwa pembagian dilakukan per pasien sebelum augmentasi khusus latih. Namun, rincian alokasi pasien, ukuran setiap subset asli dan prosedur augmentasi tidak dilaporkan. Jumlah 4.200 citra mencakup seluruh populasi asli, sedangkan 12.600 citra hanya mencakup set latih setelah augmentasi. Faktor augmentasi set latih belum dapat dihitung karena jumlah citra latih asli tidak dilaporkan.",
+      "impact": "Pembaca tidak dapat merekonstruksi pembagian data atau memverifikasi bagaimana jumlah akhir citra latih diperoleh. Perbedaan kedua jumlah tersebut tidak membuktikan inkonsistensi maupun kebocoran data.",
+      "action": "Sajikan tabel jumlah pasien dan citra asli per subset beserta aturan alokasi pasien. Pastikan jumlah citra asli seluruh subset dapat direkonsiliasi dengan inventaris populasi. Dokumentasikan transformasi, parameter, frekuensi penerapan dan apakah citra asli dipertahankan. Rinci komponen pembentuk 12.600 citra latih serta jelaskan apakah jumlah tersebut merupakan inventaris tetap atau jumlah sampel yang dihasilkan selama pelatihan.",
+      "fact_ids": [
+        "F1",
+        "F2"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    }
+  ]
+}

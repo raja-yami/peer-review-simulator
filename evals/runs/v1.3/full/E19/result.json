@@ -1,0 +1,27 @@
+[
+  {
+    "exit": 1,
+    "error": "{\"code\":\"FACT_UNIT\",\"id\":\"F2\"}"
+  },
+  {
+    "exit": 1,
+    "error": "{\"code\":\"EPISTEMIC\",\"id\":\"m1\"}"
+  },
+  {
+    "exit": 0,
+    "error": ""
+  },
+  {
+    "errors": [],
+    "audit": [
+      {
+        "check": "G4",
+        "detail": "Periksa tiga kalimat linguistik, singkatan, notasi dan desimal."
+      },
+      {
+        "check": "G8",
+        "detail": "Verifikasi sitasi dan angka eksternal. Nama metode seperti Tukey, CONSORT dan ResNet-50 dibolehkan."
+      }
+    ]
+  }
+]

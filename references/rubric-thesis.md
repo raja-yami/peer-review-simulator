@@ -1,5 +1,7 @@
 # Rubrik Mode `thesis`
 
+Gunakan arketipe metode di domain-checks.md. Proposal yang dapat diperbaiki dengan topik tetap mendapat Major Revision. Untuk tahap final periksa kemungkinan analisis ulang data asli. Reject memerlukan kerusakan inti yang tak dapat dipulihkan sesuai rubrik. Jika artefak tidak terlihat, tulis “lampirkan bila tersedia atau tambahkan bila belum dibuat”. Diamnya teks tidak membuktikan kegiatan tidak dilakukan.
+
 > Terapkan bersama cek prioritas bidang di [`domain-checks.md`](./domain-checks.md).
 
 Standar acuan: dosen pembimbing dan penguji seminar proposal, seminar hasil, atau sidang skripsi/tesis (termasuk padanan *thesis/dissertation* internasional bila review berbahasa Inggris). Fokus utama: **keselarasan logika** dari masalah sampai kesimpulan, dan kemampuan mahasiswa mempertahankan setiap pilihan metodologis.
@@ -24,6 +26,8 @@ Standar acuan: dosen pembimbing dan penguji seminar proposal, seminar hasil, ata
 Sitasi yatim atau janggal perlu verifikasi ke sumber primer. Periksa rencana etik saat proposal. Untuk pengumpulan data manusia/hewan, IRB wajib tak dilaporkan → Major Revision, terbukti tanpa izin wajib → Reject.
 
 ## Pemicu Blocker (Mayor)
+
+Detail pelengkap yang tidak membantah klaim utama dan ruang lingkup yang sudah dinyatakan jujur hanya boleh dinilai minor atau dicatat untuk klarifikasi. Keduanya tidak boleh menjadi blocker atau alasan Major Revision. Hormati batas eksplorasi, perbedaan basis atau waktu yang dilabeli dan interpretasi terbatas pada arsip yang dianalisis. Untuk menetapkan blocker, tunjukkan masalah terpisah yang menggugurkan klaim inti atau syarat wajib.
 
 Terapkan syarat definisi operasional/indikator, sampling, hipotesis dan uji instrumen hanya bila berlaku untuk desain penelitian.
 

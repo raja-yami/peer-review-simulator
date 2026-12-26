@@ -1,0 +1,36 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: coursework · **Domain**: transportasi perkotaan
+**Variable Ledger**: Kemacetan di semua kota (Esai, diatribusikan kepada Sari, 2099, digunakan sebagai dasar simpulan) · Kebutuhan evaluasi transportasi (Esai, diturunkan dari klaim kemacetan) · Rudi (2020), Mobilitas (Daftar pustaka, keterkaitan dengan argumen belum dapat diverifikasi).
+
+Simpulan utama tidak mengikuti premis secara logis dan sumber pendukungnya belum dapat diverifikasi. Klaim universal tentang kemacetan bertumpu pada sitasi bertahun janggal yang tidak memiliki entri daftar pustaka. Vonis dapat naik menjadi Minor Revision jika sumber diverifikasi, cakupan klaim disesuaikan dengan bukti, dan simpulan dibangun kembali melalui argumentasi yang relevan.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Argumentasi dan Simpulan**
+- **Kutipan**: "Menurut Sari (2099), semua kota bebas macet." · "Maka transportasi tak perlu dievaluasi."
+- **Masalah**: Sekalipun premis tentang kemacetan benar, premis tersebut tidak cukup untuk menyimpulkan bahwa evaluasi transportasi tidak diperlukan.
+- **Mengapa Penting**: Kemacetan hanyalah salah satu aspek kinerja transportasi. Keselamatan, aksesibilitas, dan keterjangkauan juga dapat menjadi alasan evaluasi.
+- **Perbaikan Konkret**: Uraikan hubungan antara indikator kemacetan dan tujuan evaluasi transportasi. Batasi simpulan pada aspek yang didukung bukti atau sertakan analisis indikator lain yang relevan.
+
+**M2. Dasar Bukti dan Sitasi**
+- **Kutipan**: "Menurut Sari (2099), semua kota bebas macet." · "Rudi (2020). Mobilitas." · [Absen di Draf] — entri bibliografis Sari (2099); seharusnya di Daftar pustaka · [Absen di Draf] — cakupan kota, periode pengamatan, dan indikator kemacetan; seharusnya di Esai
+- **Masalah**: Tahun 2099 berada di masa depan dan sitasi Sari tidak memiliki pasangan dalam daftar pustaka. Cakupan empiris yang mendukung generalisasi seluruh kota tidak dilaporkan. Identitas, tahun, dan isi rujukan perlu verifikasi ke sumber primer.
+- **Mengapa Penting**: Premis utama esai belum dapat ditelusuri maupun diuji kesesuaiannya dengan bukti.
+- **Perbaikan Konkret**: Periksa dokumen asli, cocokkan penulis dan tahun, lalu cantumkan entri bibliografis lengkap. Sajikan wilayah, periode, indikator, dan hasil yang benar-benar didukung sumber. Hapus klaim universal jika cakupan sumber tidak memadai.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+| ID | Kutipan dari Draf | Masalah | Usulan Pelunakan / Bukti yang Dibutuhkan |
+| :-- | :-- | :-- | :-- |
+| O1 | "Maka transportasi tak perlu dievaluasi." | Simpulan meniadakan seluruh kebutuhan evaluasi berdasarkan satu aspek kinerja, lihat M1. | *Kondisi kemacetan saja tidak cukup untuk menentukan kebutuhan evaluasi sistem transportasi.* |
+| O2 | "Menurut Sari (2099), semua kota bebas macet." | Generalisasi universal belum memiliki dukungan yang dapat diverifikasi, lihat M2. | *Menurut [penulis dan tahun terverifikasi], kondisi kemacetan di [wilayah kajian] selama [periode] menunjukkan [hasil sesuai sumber].* |
+
+## 4. Masalah Minor
+
+- **m1. Daftar pustaka** — "Rudi (2020). Mobilitas." · [Absen di Draf] — sitasi Rudi (2020) dalam teks; seharusnya di Esai → Keterkaitan rujukan dengan argumentasi belum dapat diverifikasi. Periksa sumber primer, gunakan sitasi pada pernyataan yang relevan dan lengkapi identitas publikasinya, atau hapus entri jika tidak digunakan.
+
+## 5. Checklist Revisi
+
+- [ ] **M1 (O1)** — Susun kembali hubungan premis dan simpulan dengan mempertimbangkan tujuan serta indikator evaluasi transportasi.
+- [ ] **M2 (O2)** — Verifikasi sumber Sari, tahun terbit, dan entri bibliografisnya serta batasi generalisasi sesuai cakupan bukti.
+- [ ] **m1** — Cocokkan entri Rudi (2020) dengan sitasi dalam teks atau hapus jika tidak digunakan.

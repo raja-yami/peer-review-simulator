@@ -1,0 +1,65 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: journal · **Domain**: Pembelajaran mesin dan kesehatan klinis
+**Variable Ledger**: Jumlah gambar = 2 gambar dari 1 kamera, klasifikasi benar = 1 gambar (Halaman 2, dasar penghitungan akurasi empiris 50%), akurasi yang diklaim = 100% di setiap negara (Halaman 3), biaya komputasi = 0 tanpa satuan atau basis biaya (Halaman 1), penghematan energi = 100% tanpa konsumsi energi acuan (Halaman 3).
+
+Pengujian menggunakan data latih sehingga kemampuan generalisasi model belum dapat diverifikasi. Satu klasifikasi benar dari dua gambar menghasilkan akurasi empiris 50%, bertentangan dengan klaim bahwa model tidak pernah gagal. Naskah memerlukan pengujian ulang menggunakan data independen, dokumentasi metode yang dapat direplikasi, serta pembatasan seluruh klaim sesuai bukti yang tersedia.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Halaman 2 — Validitas pengujian dan kebocoran data**
+- **Kutipan**: "Uji pada dua gambar dari satu kamera menghasilkan satu klasifikasi benar." · "Pengujian memakai data latih."
+- **Masalah**: Data yang digunakan untuk melatih model juga digunakan dalam pengujian. Hasil tersebut hanya menggambarkan kinerja pada dua contoh data latih dan tidak memberikan estimasi kinerja independen.
+- **Mengapa Penting**: Kebocoran data membatalkan penggunaan hasil pengujian sebagai bukti kemampuan generalisasi. Ketersediaan data asli yang dapat dipisahkan untuk pengujian ulang belum dapat diverifikasi.
+- **Perbaikan Konkret**: Periksa inventaris data asli dan identitas sumber gambar. Pisahkan data latih, validasi, dan uji sebelum praproses yang mempelajari distribusi data maupun augmentasi. Terapkan pemisahan berdasarkan pasien atau kamera apabila relevan dengan sasaran generalisasi. Latih ulang model, gunakan validasi untuk pemilihan model, lalu laporkan [akurasi setelah uji ulang] dan [F1 makro setelah uji ulang] pada data uji independen. Jika data yang tersedia hanya dua gambar tersebut, diperlukan data tambahan untuk mempertahankan tujuan evaluasi generalisasi.
+
+**M2. Halaman 1–3 — Kontradiksi antara hasil dan klaim akurasi**
+- **Kutipan**: "Tidak pernah gagal." · "Uji pada dua gambar dari satu kamera menghasilkan satu klasifikasi benar." · "Akurasi pasti 100% di setiap negara."
+- **Masalah**: Dengan asumsi setiap gambar menerima satu klasifikasi, akurasi = jumlah klasifikasi benar / jumlah gambar × 100% = 1 / 2 × 100% = 0,5 × 100% = 50%. Jumlah klasifikasi salah = 2 − 1 = 1 gambar. Selisih antara klaim akurasi sempurna dan hasil yang dilaporkan adalah 100% − 50% = 50 poin persentase. Hasil tersebut secara langsung membantah klaim tanpa kegagalan, sedangkan akurasi per negara belum dapat diverifikasi.
+- **Mengapa Penting**: Klaim keberhasilan sempurna bertentangan dengan satu-satunya hasil empiris yang tersedia.
+- **Perbaikan Konkret**: Laporkan 50% sebagai akurasi deskriptif pada dua gambar data latih. Sajikan tabel berisi identitas anonim gambar, label acuan, prediksi, dan status klasifikasi. Hapus jaminan akurasi sempurna dan pisahkan hasil deskriptif ini dari hasil pengujian independen sesuai M1.
+
+**M3. Halaman 1–2 — Kontribusi dan reproduksibilitas metode**
+- **Kutipan**: "Model paling akurat di dunia." · "Uji pada dua gambar dari satu kamera menghasilkan satu klasifikasi benar." · [Absen di Draf] — tujuan penelitian dan kontribusi ilmiah; seharusnya di Pendahuluan · [Absen di Draf] — definisi tugas klasifikasi dan kelas target; seharusnya di Metode · [Absen di Draf] — asal data dan prosedur penetapan label acuan; seharusnya di Metode · [Absen di Draf] — arsitektur, praproses, konfigurasi pelatihan dan versi perangkat lunak; seharusnya di Metode · [Absen di Draf] — model pembanding dan protokol perbandingan setara; seharusnya di Metode dan Hasil
+- **Masalah**: Kontribusi ilmiah, definisi tugas, pembentukan label, konfigurasi model, dan dasar perbandingan tidak dilaporkan. Kebaruan serta kesetaraan pengujian dengan model lain belum dapat diverifikasi.
+- **Mengapa Penting**: Pembaca tidak dapat mereplikasi eksperimen atau menentukan apakah model menawarkan peningkatan atas pendekatan yang sudah tersedia.
+- **Perbaikan Konkret**: Nyatakan masalah penelitian dan kontribusi terhadap penelitian terdahulu. Dokumentasikan sumber gambar, kelas, pelabelan, arsitektur, parameter pelatihan, versi perangkat lunak, dan seed acak. Pilih model pembanding yang relevan, latih ulang menggunakan pembagian data serta protokol evaluasi yang sama, lalu sajikan tabel perbandingan beserta variasi hasil antar-seed.
+
+**M4. Halaman 1–3 — Generalisasi, bias, ketahanan, dan keselamatan klinis**
+- **Kutipan**: "Model tanpa bias." · "Uji pada dua gambar dari satu kamera menghasilkan satu klasifikasi benar." · "Aman untuk semua pasien." · "Berfungsi di semua negara." · "Kebal gangguan." · [Absen di Draf] — karakteristik populasi dan cakupan geografis data; seharusnya di Metode · [Absen di Draf] — evaluasi kinerja antarkelompok; seharusnya di Hasil · [Absen di Draf] — protokol dan hasil pengujian gangguan; seharusnya di Metode dan Hasil · [Absen di Draf] — tujuan penggunaan klinis, jenis kesalahan dan konsekuensi terhadap pasien; seharusnya di Metode dan Pembahasan
+- **Masalah**: Dua gambar dari satu kamera tidak mendukung generalisasi lintas populasi, perangkat, dan negara. Analisis bias, ketahanan terhadap gangguan, serta risiko klinis tidak dilaporkan.
+- **Mengapa Penting**: Kesalahan klasifikasi dapat memiliki konsekuensi berbeda menurut kelompok pasien dan konteks penggunaan. Akurasi agregat tidak cukup untuk menetapkan keselamatan klinis.
+- **Perbaikan Konkret**: Batasi kesimpulan pada kondisi pengamatan. Jika sasaran klinis dipertahankan, definisikan populasi, indikasi penggunaan, dan konsekuensi kesalahan. Lakukan validasi eksternal pada populasi dan perangkat yang relevan, laporkan sensitivitas, spesifisitas, ketidakpastian serta kinerja per kelompok, dan dokumentasikan pengujian terhadap gangguan terdefinisi. Jika penelitian melibatkan data manusia yang memerlukan persetujuan etik, sertakan dasar izin dan perlindungan privasinya.
+
+**M5. Halaman 1 dan 3 — Kinerja komputasi dan efisiensi energi**
+- **Kutipan**: "Biaya komputasi nol." · "Tercepat di dunia." · "Menghemat energi 100%." · [Absen di Draf] — definisi dan satuan biaya komputasi; seharusnya di Metode · [Absen di Draf] — perangkat, beban kerja dan protokol pengukuran latensi; seharusnya di Metode · [Absen di Draf] — hasil pengukuran latensi dan pembanding setara; seharusnya di Hasil · [Absen di Draf] — konsumsi energi model dan konsumsi energi acuan; seharusnya di Hasil
+- **Masalah**: Biaya, kecepatan, dan penghematan energi merupakan besaran berbeda yang dasar pengukurannya tidak dilaporkan. Dengan energi acuan positif, penghematan = (energi acuan − energi model) / energi acuan × 100%. Klaim 100% mensyaratkan energi model sebesar nol dalam batas pengukuran yang sama. Nilai tersebut belum dapat diverifikasi.
+- **Mengapa Penting**: Klaim efisiensi menjadi bagian utama keunggulan model, tetapi pembaca tidak dapat menghitung ulang penghematan atau membandingkan kecepatan secara adil.
+- **Perbaikan Konkret**: Hapus klaim efisiensi yang tidak didukung atau sertakan protokol pengukuran dengan perangkat, ukuran masukan, ukuran batch, pemanasan, jumlah pengulangan, dan batas pengukuran yang sama untuk setiap model. Laporkan [latensi setelah uji ulang] dalam ms/gambar, konsumsi energi dalam J/gambar, serta biaya dengan satuan dan basis yang ditetapkan. Hitung penghematan dari nilai acuan yang terdokumentasi.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+| ID | Kutipan dari Draf | Masalah | Usulan Pelunakan / Bukti yang Dibutuhkan |
+| :-- | :-- | :-- | :-- |
+| O1 | "Model paling akurat di dunia." · "Model paling akurat di dunia." | Klaim peringkat global berulang pada Halaman 1 dan 3 tanpa evaluasi independen maupun pembanding setara, lihat M1 dan lihat M3. | *Pada dua gambar data latih yang diperiksa, model menghasilkan satu klasifikasi benar.* |
+| O2 | "Tidak pernah gagal." · "Akurasi pasti 100% di setiap negara." | Terdapat satu kesalahan klasifikasi. Jaminan akurasi lintas negara juga melampaui cakupan data, lihat M2 dan lihat M4. | *Akurasi deskriptif pada dua gambar data latih adalah 50%. Kinerja lintas negara belum dapat diverifikasi.* |
+| O3 | "Model tanpa bias." | Klaim ketiadaan bias tidak didukung analisis antarkelompok, lihat M4. | *Bukti yang tersedia belum cukup untuk menilai perbedaan kinerja antarkelompok.* |
+| O4 | "Aman untuk semua pasien." | Keselamatan universal tidak dapat ditetapkan dari hasil klasifikasi dua gambar, lihat M4. | *Keselamatan model untuk penggunaan klinis belum dapat disimpulkan dari data yang dilaporkan.* |
+| O5 | "Berfungsi di semua negara." · "Kebal gangguan." | Cakupan geografis dan ketahanan terhadap gangguan melampaui bukti dari satu kamera, lihat M4. | *Hasil pengamatan terbatas pada dua gambar dari satu kamera. Generalisasi geografis dan ketahanan terhadap gangguan belum dapat diverifikasi.* |
+| O6 | "Biaya komputasi nol." · "Menghemat energi 100%." | Biaya nol dan penghematan total tidak didukung pengukuran serta nilai acuan, lihat M5. | *Biaya komputasi dan besarnya penghematan energi belum dapat ditentukan dari data yang dilaporkan.* |
+| O7 | "Tercepat di dunia." | Peringkat kecepatan global tidak memiliki dasar perbandingan yang dapat diverifikasi, lihat M5. | Laporkan latensi terukur dan batasi perbandingan pada model, perangkat, serta beban kerja yang benar-benar diuji. |
+| O8 | "Semua pengguna puas." · [Absen di Draf] — populasi dan jumlah responden; seharusnya di Metode · [Absen di Draf] — instrumen serta hasil pengukuran kepuasan; seharusnya di Metode dan Hasil | Kepuasan seluruh pengguna tidak dapat disimpulkan dari hasil klasifikasi gambar. | Hapus klaim atau laporkan metode pemilihan responden, instrumen, jumlah respons, dan proporsi responden yang menyatakan puas. Batasi simpulan pada responden yang diteliti. |
+| O9 | "Menghapus seluruh kerugian." · [Absen di Draf] — definisi kerugian dan kondisi pembanding; seharusnya di Metode · [Absen di Draf] — hasil pengukuran kerugian; seharusnya di Hasil | Jenis kerugian, dasar perbandingan, dan besarnya perubahan tidak dilaporkan sehingga klaim penghapusan total belum dapat diverifikasi. | Hapus klaim atau definisikan indikator kerugian, satuan, periode pengamatan, kondisi pembanding, dan hasil pengukuran beserta ketidakpastiannya. |
+
+## 4. Masalah Minor
+
+Tidak ada masalah minor.
+
+## 5. Checklist Revisi
+
+- [ ] **M1 (O1)** — Audit ketersediaan data asli, pisahkan data secara independen, latih ulang model, dan laporkan metrik pengujian ulang tanpa klaim peringkat global.
+- [ ] **M2 (O2)** — Laporkan akurasi deskriptif 50%, dokumentasikan satu kesalahan klasifikasi, dan hapus jaminan keberhasilan sempurna.
+- [ ] **M3** — Nyatakan kontribusi ilmiah, dokumentasikan metode yang dapat direplikasi, dan bandingkan model menggunakan protokol setara.
+- [ ] **M4 (O3, O4, O5)** — Batasi klaim bias, keselamatan, generalisasi geografis, dan ketahanan sesuai bukti atau sertakan validasi yang relevan.
+- [ ] **M5 (O6, O7)** — Dokumentasikan pengukuran biaya, latensi, dan energi terhadap pembanding setara atau hapus klaim terkait.
+- [ ] **O8** — Hapus klaim kepuasan universal atau sajikan bukti survei dengan cakupan responden yang terdefinisi.
+- [ ] **O9** — Hapus klaim penghapusan seluruh kerugian atau sajikan indikator, pembanding, dan hasil pengukuran yang dapat diperiksa.

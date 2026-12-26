@@ -1,0 +1,166 @@
+{
+  "mode": "coursework",
+  "stage": null,
+  "language": "id",
+  "domain": "Fisika eksperimental",
+  "archetype": "stem-experimental",
+  "verdict": "Major Revision",
+  "summary": [
+    "Rancangan praktikum yang diserahkan belum memuat rencana analisis ketidakpastian pengukuran.",
+    "Tiga panjang sesuai dengan batas modul untuk eksplorasi awal, tetapi sebaran periode antarulangan perlu diperhitungkan saat menafsirkan kecenderungan hubungan.",
+    "Rancangan dapat naik ke Minor Revision setelah prosedur pengukuran dan pengolahan ketidakpastian ditentukan."
+  ],
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "location": "P001",
+      "anchor": "0,30 m",
+      "value": "0.30",
+      "unit": "m",
+      "compare_key": {
+        "variable": "panjang efektif",
+        "entity": "bandul",
+        "time": null,
+        "scenario": "panjang pertama",
+        "basis": null,
+        "role": "variabel bebas"
+      }
+    },
+    {
+      "id": "F2",
+      "location": "P001",
+      "anchor": "0,50 m",
+      "value": "0.50",
+      "unit": "m",
+      "compare_key": {
+        "variable": "panjang efektif",
+        "entity": "bandul",
+        "time": null,
+        "scenario": "panjang kedua",
+        "basis": null,
+        "role": "variabel bebas"
+      }
+    },
+    {
+      "id": "F3",
+      "location": "P001",
+      "anchor": "0,70 m",
+      "value": "0.70",
+      "unit": "m",
+      "compare_key": {
+        "variable": "panjang efektif",
+        "entity": "bandul",
+        "time": null,
+        "scenario": "panjang ketiga",
+        "basis": null,
+        "role": "variabel bebas"
+      }
+    },
+    {
+      "id": "F4",
+      "location": "P001",
+      "anchor": "5°",
+      "value": "5",
+      "unit": "°",
+      "compare_key": {
+        "variable": "simpangan awal",
+        "entity": "bandul",
+        "time": "awal setiap ulangan",
+        "scenario": "semua panjang",
+        "basis": null,
+        "role": "variabel kontrol"
+      }
+    },
+    {
+      "id": "F5",
+      "location": "P001",
+      "anchor": "15 ayunan penuh",
+      "value": "15",
+      "unit": "ayunan penuh",
+      "compare_key": {
+        "variable": "jumlah ayunan",
+        "entity": "bandul",
+        "time": "setiap ulangan",
+        "scenario": "semua panjang",
+        "basis": "per ulangan",
+        "role": "pembagi waktu total"
+      }
+    }
+  ],
+  "calculations": [],
+  "epistemic_status": {
+    "M1": "NOT_REPORTED",
+    "m1": "NOT_REPORTED",
+    "m2": "NOT_REPORTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Metode dan rencana pengolahan data",
+      "location": "P001",
+      "anchor": "Lakukan tiga ulangan. Setiap ulangan, bagi waktu 15 ayunan penuh dengan 15. Sajikan T² terhadap L.",
+      "missing": [
+        "rencana penghitungan sebaran periode antarulangan",
+        "rencana estimasi ketidakpastian panjang dan waktu",
+        "rencana perambatan ketidakpastian ke periode dan kuadrat periode"
+      ],
+      "expected_section": "Metode dan rencana pengolahan data",
+      "problem": "Rancangan menetapkan pengulangan dan transformasi periode, tetapi cara menghitung sebaran antarulangan, mengestimasi ketidakpastian panjang dan waktu, serta merambatkannya ke T dan T² tidak dilaporkan.",
+      "impact": "Tanpa ukuran ketidakpastian, praktikan sulit menilai apakah perubahan periode antarpanjang dapat dibedakan dari variasi pengukuran.",
+      "action": "Untuk setiap panjang, catat waktu total setiap ulangan, hitung periode dengan membagi waktu total dengan jumlah ayunan, lalu hitung rerata dan simpangan baku periode. Tentukan ketidakpastian panjang dan waktu berdasarkan resolusi alat serta sumber galat yang relevan. Jika memakai stopwatch manual, bedakan estimasi waktu reaksi dari hasil ukur. Gabungkan komponen ketidakpastian independen yang relevan tanpa menghitung sumber yang sama dua kali, lalu gunakan u(T²) ≈ 2T u(T). Sajikan grafik kuadrat rerata periode terhadap panjang dengan batang ketidakpastian dan tafsirkan kecenderungannya sesuai batas eksplorasi modul.",
+      "fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F5"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "m1",
+      "section": "Metode",
+      "location": "P001",
+      "anchor": "Panjang efektif 0,30 m, 0,50 m, dan 0,70 m.",
+      "missing": [
+        "titik acuan pengukuran panjang efektif",
+        "jenis dan resolusi alat ukur panjang dan waktu",
+        "penanda awal dan akhir pencatatan waktu ayunan"
+      ],
+      "expected_section": "Metode",
+      "problem": "Definisi operasional panjang efektif, jenis dan resolusi alat ukur, serta penanda awal dan akhir pencatatan waktu tidak dilaporkan.",
+      "impact": "Praktikan dapat menggunakan titik ukur panjang atau fase ayunan yang berbeda sehingga hasil antarulangan sulit dibandingkan.",
+      "action": "Nyatakan bahwa panjang efektif diukur dari titik tumpu hingga pusat massa beban. Cantumkan alat ukur panjang dan waktu beserta resolusi aktualnya. Tetapkan satu posisi acuan dan arah lintasan yang sama untuk memulai dan mengakhiri pencatatan setelah seluruh ayunan penuh selesai.",
+      "fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F5"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "m2",
+      "section": "Dasar teori dan rencana analisis",
+      "location": "P001",
+      "anchor": "Sajikan T² terhadap L.",
+      "missing": [
+        "persamaan teoretis yang mendasari grafik T² terhadap L",
+        "kriteria interpretasi kecenderungan pada tiga panjang"
+      ],
+      "expected_section": "Dasar teori dan rencana analisis",
+      "problem": "Dasar pemilihan grafik dan cara menafsirkan kecenderungan dari tiga panjang tidak dilaporkan.",
+      "impact": "Praktikan belum memiliki pedoman untuk menghubungkan bentuk grafik dengan tujuan eksplorasi dan membatasi kekuatan simpulannya.",
+      "action": "Tuliskan pendekatan sudut kecil T² = (4π²/g)L dengan asumsi redaman dapat diabaikan. Gunakan L dalam m pada sumbu horizontal dan T² dalam s² pada sumbu vertikal. Periksa apakah T² cenderung meningkat secara linear dalam batas ketidakpastian pada tiga panjang yang tersedia. Batasi simpulan pada rentang pengamatan dan tujuan eksplorasi awal sesuai modul.",
+      "fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    }
+  ]
+}

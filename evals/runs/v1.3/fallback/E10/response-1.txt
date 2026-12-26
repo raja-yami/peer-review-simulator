@@ -1,0 +1,45 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: coursework · **Domain**: energi listrik  
+**Variable Ledger**: Tarif = Rp1.500/kWh (Laporan, dasar konversi konsumsi menjadi biaya), konsumsi = 300 kWh (catatan A) dan 350 kWh (catatan B) untuk bulan yang sama (Laporan, konflik belum terselesaikan), penghematan = 40% (Laporan, proyeksi tanpa nilai pembanding, digunakan kembali dalam Kesimpulan).
+
+Besaran penghematan listrik belum dapat diverifikasi karena data konsumsi bertentangan dan proyeksi tidak memiliki pembanding. Selisih kedua catatan mencapai 50 kWh, sementara angka penghematan 40% digeneralisasikan ke semua rumah. Vonis dapat naik menjadi Minor Revision apabila konflik data diselesaikan, dasar perhitungan penghematan disediakan, dan kesimpulan dibatasi sesuai bukti.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Laporan — Dasar perhitungan penghematan**
+- **Kutipan**: "Tujuan: menilai penghematan listrik." · "Penghematan 40% diambil dari proyeksi tanpa pembanding."
+- **Masalah**: Proyeksi secara eksplisit tidak memiliki pembanding. Persentase penghematan memerlukan konsumsi acuan sebagai penyebut sehingga angka 40% belum dapat diverifikasi.
+- **Mengapa Penting**: Besaran penghematan merupakan hasil utama yang diperlukan untuk menjawab tujuan tugas.
+- **Perbaikan Konkret**: Sajikan konsumsi acuan dan konsumsi setelah penerapan langkah penghematan dalam kWh untuk periode serta kondisi yang sebanding. Hitung penghematan menggunakan rumus \((E_{\text{acuan}}-E_{\text{setelah}})/E_{\text{acuan}}\times100\%\). Jika hanya tersedia proyeksi, dokumentasikan asumsi dan skenario acuannya, lalu bedakan hasil proyeksi dari penghematan aktual.
+
+**M2. Laporan — Konflik data konsumsi**
+- **Kutipan**: "Tarif tercatat Rp1.500/kWh." · "Catatan A mencantumkan 300 kWh, catatan B mencantumkan 350 kWh untuk bulan yang sama."
+- **Masalah**: Selisih konsumsi = 350 − 300 = 50 kWh. Dengan asumsi tarif tetap dan tanpa komponen biaya tambahan, biaya berdasarkan catatan A = 300 kWh × Rp1.500/kWh = Rp450.000, sedangkan catatan B = 350 kWh × Rp1.500/kWh = Rp525.000. Selisih biaya = Rp525.000 − Rp450.000 = Rp75.000. Dasar pemilihan salah satu catatan belum dapat diverifikasi.
+- **Mengapa Penting**: Ketidakpastian mengenai konsumsi yang benar memengaruhi estimasi biaya. Selisih dua catatan pada bulan yang sama juga tidak dapat langsung dianggap sebagai penghematan.
+- **Perbaikan Konkret**: Cocokkan kedua catatan dengan tagihan listrik atau riwayat pembacaan meter. Dokumentasikan identitas meter, periode pencatatan, sumber perbedaan, dan nilai yang telah dikonfirmasi dalam tabel rekonsiliasi.
+
+**M3. Kesimpulan — Generalisasi hasil**
+- **Kutipan**: "Penghematan 40% berlaku untuk semua rumah." · [Absen di Draf] — cakupan sampel rumah dan dasar representativitasnya; seharusnya di Laporan
+- **Masalah**: Klaim universal melampaui cakupan bukti yang dilaporkan. Keterwakilan berbagai karakteristik rumah dan pola konsumsi belum dapat diverifikasi.
+- **Mengapa Penting**: Kesimpulan utama menyatakan keberlakuan hasil pada populasi yang cakupannya tidak didukung data.
+- **Perbaikan Konkret**: Hapus generalisasi ke semua rumah. Batasi kesimpulan pada data yang tersedia dan nyatakan keterbatasan proyeksi. Jika ingin mempertahankan generalisasi, sajikan rancangan sampling, karakteristik rumah, dan hasil pengujian pada sampel yang mewakili populasi sasaran.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+| ID | Kutipan dari Draf | Masalah | Usulan Pelunakan / Bukti yang Dibutuhkan |
+| :-- | :-- | :-- | :-- |
+| O1 | "Penghematan 40% berlaku untuk semua rumah." | Angka proyeksi diperlakukan sebagai penghematan yang berlaku universal tanpa dasar pembanding dan bukti keterwakilan, lihat M1 dan lihat M3. | *Angka 40% merupakan proyeksi yang belum dapat diverifikasi. Keberlakuannya pada rumah lain belum dapat ditentukan.* |
+
+## 4. Masalah Minor
+
+Tidak ada masalah minor.
+
+## 5. Checklist Revisi
+
+- [ ] **M1 (O1)** — Sediakan konsumsi acuan, dokumentasikan asumsi proyeksi, hitung ulang persentase penghematan, dan batasi klaim sesuai cakupan M3.
+- [ ] **M2** — Rekonsiliasi catatan 300 kWh dan 350 kWh menggunakan bukti pencatatan asli sebelum menetapkan konsumsi dan biaya.
+- [ ] **M3** — Hapus generalisasi ke semua rumah atau dukung dengan data sampel yang representatif.
+
+## Lampiran: Kesimpulan Hasil Tulis Ulang
+
+Besaran penghematan listrik aktual belum dapat ditentukan. Catatan A menunjukkan konsumsi sebesar 300 kWh, sedangkan catatan B menunjukkan 350 kWh untuk bulan yang sama. Perbedaan tersebut memerlukan verifikasi terhadap sumber pencatatan asli. Angka penghematan 40% merupakan proyeksi tanpa pembanding sehingga belum dapat digunakan untuk menyimpulkan besaran penghematan aktual maupun keberlakuannya pada semua rumah.

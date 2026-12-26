@@ -1,0 +1,117 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "Pembelajaran mesin / peramalan lalu lintas",
+  "archetype": "computational-ml",
+  "verdict": "Major Revision",
+  "summary": [
+    "Penilaian terbatas pada abstrak yang diserahkan, dengan klaim keunggulan dan kesiapan penerapan global yang melampaui cakupan evaluasi yang dilaporkan.",
+    "Eksperimen pada satu kota tidak cukup untuk mendukung generalisasi global, sementara pembanding, besaran peningkatan kinerja, dan letak kebaruan belum dapat diverifikasi dari abstrak.",
+    "Batasi simpulan pada cakupan pengujian, sajikan hasil kuantitatif terhadap pembanding yang relevan, dan jelaskan kontribusi teknis yang membedakan model dari penelitian terdahulu."
+  ],
+  "fact_ledger": [],
+  "calculations": [],
+  "epistemic_status": {
+    "M1": "REPORTED",
+    "M2": "NOT_REPORTED",
+    "M3": "NOT_REPORTED",
+    "O1": "REPORTED",
+    "O2": "REPORTED",
+    "O3": "REPORTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Abstrak — cakupan generalisasi",
+      "location": "P001",
+      "anchor": "Experiments on one city show it outperforms all existing methods. The model is therefore suitable for deployment in any city worldwide.",
+      "problem": "Abstrak menarik simpulan tentang kelayakan penerapan di seluruh dunia dari eksperimen yang dilaporkan hanya mencakup satu kota.",
+      "impact": "Kinerja pada satu kota tidak menetapkan kemampuan model menghadapi perbedaan jaringan jalan, pola mobilitas, dan kondisi operasional antarkota.",
+      "action": "Batasi simpulan pada kota dan kondisi pengujian yang dilaporkan. Jika ingin mempertahankan klaim transferabilitas, sajikan evaluasi pada kota independen dengan protokol pemisahan data berdasarkan lokasi dan waktu, lalu sesuaikan cakupan simpulan dengan hasilnya.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M2",
+      "section": "Abstrak — evaluasi komparatif",
+      "location": "P001",
+      "anchor": "Experiments on one city show it outperforms all existing methods.",
+      "missing": [
+        "identitas metode pembanding",
+        "metrik evaluasi",
+        "hasil kuantitatif model dan pembanding",
+        "horizon peramalan",
+        "ringkasan protokol pengujian yang setara"
+      ],
+      "expected_section": "Abstrak — metode dan hasil",
+      "problem": "Identitas pembanding, metrik, hasil kuantitatif, horizon peramalan, dan dasar kesetaraan protokol pengujian tidak dilaporkan dalam abstrak. Keunggulan komparatif belum dapat diverifikasi.",
+      "impact": "Pembaca tidak dapat menilai besaran peningkatan kinerja maupun apakah perbandingan dilakukan pada tugas dan kondisi evaluasi yang sepadan.",
+      "action": "Sebutkan horizon peramalan, metrik beserta satuannya bila berlaku, pembanding utama, dan nilai kinerja masing-masing pada data uji yang sama. Ringkas pemisahan data secara temporal dan konfirmasikan kesetaraan protokol melalui bagian Metode dalam naskah lengkap.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M3",
+      "section": "Abstrak — kontribusi ilmiah",
+      "location": "P001",
+      "anchor": "We propose a novel attention-based model that solves the problem of traffic forecasting.",
+      "missing": [
+        "mekanisme teknis yang menjadi kontribusi baru",
+        "perbedaan terhadap pendekatan terdahulu yang paling dekat"
+      ],
+      "expected_section": "Abstrak — kontribusi",
+      "problem": "Abstrak menyebut penggunaan mekanisme perhatian, tetapi mekanisme teknis yang menjadi kontribusi baru dan perbedaannya dari pendekatan terdahulu tidak dilaporkan.",
+      "impact": "Kebaruan model belum dapat diverifikasi karena pembaca tidak dapat mengidentifikasi bagian metode yang membedakannya dari penelitian sebelumnya.",
+      "action": "Identifikasi pendekatan terdahulu yang paling dekat, jelaskan keterbatasan spesifiknya, lalu uraikan perubahan mekanisme yang diusulkan dan fungsi perubahan tersebut dalam peramalan lalu lintas. Hapus penanda kebaruan jika perbedaannya belum dapat didokumentasikan.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O1",
+      "section": "Abstrak — simpulan penerapan",
+      "location": "P001",
+      "anchor": "The model is therefore suitable for deployment in any city worldwide.",
+      "problem": "Klaim kesiapan penerapan di kota mana pun melampaui bukti dari satu kota.",
+      "impact": "Pembaca dapat menganggap validitas lintas lokasi dan kesiapan operasional telah ditetapkan.",
+      "action": "*Evaluasi model mencakup satu kota. Kelayakan penerapan di kota lain masih memerlukan validasi eksternal.*",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M1"
+      ]
+    },
+    {
+      "id": "O2",
+      "section": "Abstrak — klaim keunggulan",
+      "location": "P001",
+      "anchor": "Experiments on one city show it outperforms all existing methods.",
+      "problem": "Frasa yang mencakup seluruh metode yang ada menyatakan keunggulan universal yang belum dapat diverifikasi dari hasil komparatif dalam abstrak.",
+      "impact": "Klaim tersebut memperluas cakupan perbandingan melampaui metode yang dapat diidentifikasi pembaca.",
+      "action": "*Pada [kota uji] dan horizon [durasi], model memperoleh [nilai metrik model] dibandingkan dengan [nilai metrik pembanding] untuk [nama metode pembanding] pada protokol pengujian yang sama.* Isi setiap placeholder berdasarkan hasil yang terdokumentasi.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M2"
+      ]
+    },
+    {
+      "id": "O3",
+      "section": "Abstrak — perumusan kontribusi",
+      "location": "P001",
+      "anchor": "We propose a novel attention-based model that solves the problem of traffic forecasting.",
+      "problem": "Pernyataan bahwa model menyelesaikan masalah peramalan lalu lintas secara keseluruhan melampaui cakupan eksperimen satu kota. Predikat kebaruan juga belum memiliki dasar pembeda yang dapat diperiksa dalam abstrak.",
+      "impact": "Rumusan tersebut menyamarkan batas tugas prediksi dan membuat kontribusi teknis tampak lebih luas daripada bukti yang disajikan.",
+      "action": "*Penelitian ini mengusulkan model berbasis mekanisme perhatian untuk meramalkan [variabel lalu lintas] pada [horizon peramalan] di [kota uji]. Kontribusi teknisnya berupa [perubahan mekanisme yang terdokumentasi] dibandingkan dengan [pendekatan terdahulu].*",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M1",
+        "M3"
+      ]
+    }
+  ]
+}

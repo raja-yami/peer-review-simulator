@@ -99,7 +99,7 @@ function unescapeTablePipe(cell) {
   return cell.replace(/(\\*)\|/g, (_, bs) => '\\'.repeat(Math.floor(bs.length / 2)) + '|');
 }
 
-export function checkReview(review, source, appendix) {
+export function checkReview(review, source, appendix, {requireLedger = false} = {}) {
   const errors = [], audit = [];
   const fail = (check, detail) => errors.push({ check, detail });
   const needsAudit = (check, detail) => audit.push({ check, detail });
@@ -136,6 +136,15 @@ export function checkReview(review, source, appendix) {
   if (content.slice(5).some(body => !body)) fail('G10', 'Isi lampiran kosong.');
 
   const [verdict, ...rationale] = content[0].split('\n');
+  const ledger = '**Variable Ledger**:';
+  const count = review.split(ledger).length - 1;
+  if (count || requireLedger) {
+    const first = rationale.findIndex(line => line.trim());
+    if (count !== 1 || !rationale[first]?.startsWith(ledger + ' ') ||
+        !rationale[first].slice(ledger.length).trim()) {
+      fail('G4', 'Variable Ledger wajib satu baris berisi data tepat sesudah vonis.');
+    } else rationale.splice(first, 1);
+  }
   const prefix = '**' + lang.verdict + '**: ';
   const verdictBody = verdict.startsWith(prefix) ? verdict.slice(prefix.length) : '';
   const modeMatch = /^(Accept|Minor Revision|Major Revision|Reject) · \*\*Mode\*\*: (coursework|thesis|journal)/.exec(verdictBody);
@@ -348,9 +357,11 @@ export function checkReview(review, source, appendix) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const [, , review, source, appendix] = process.argv;
-  if (!review || !source) throw new Error('Penggunaan: node evals/check-review.mjs <output.md> <draf> [bagian1,bagian2]');
-  const result = checkReview(readFileSync(review, 'utf8'), readFileSync(source, 'utf8'), appendix);
+  const args = process.argv.slice(2);
+  const [review, source, appendix] = args.filter(arg => arg !== '--fallback');
+  if (!review || !source) throw new Error('Penggunaan: node evals/check-review.mjs <output.md> <draf> [bagian1,bagian2] [--fallback]');
+  const result = checkReview(readFileSync(review, 'utf8'), readFileSync(source, 'utf8'), appendix,
+    { requireLedger: args.includes('--fallback') });
   process.stdout.write(`${JSON.stringify(result, null, 2)}\n`);
   if (result.errors.length) process.exitCode = 1;
 }

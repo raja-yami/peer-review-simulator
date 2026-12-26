@@ -1,0 +1,21 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: coursework · **Domain**: Matematika
+**Variable Ledger**: Sisi persegi = 3 cm (soal, digunakan dalam perhitungan luas), luas = 12 cm² (perhitungan dan kesimpulan), luas terkoreksi = 9 cm² (hitung ulang).
+
+Kesalahan perkalian menyebabkan jawaban utama keliru. Dengan panjang sisi 3 cm, luas persegi yang benar adalah 9 cm². Perbaiki hasil perkalian dan sesuaikan kesimpulan agar jawaban memenuhi tujuan tugas.
+
+## 2. Masalah Mayor (Blocker)
+**M1. Perhitungan dan Kesimpulan**
+- **Kutipan**: "Hitung luas persegi sisi 3 cm." · "Luas = 3 × 3 = 12 cm²." · "Jadi luasnya 12 cm²."
+- **Masalah**: Hasil perkalian salah. Perhitungan yang benar adalah L = s² = (3 cm)² = 3 cm × 3 cm = 9 cm². Nilai yang dilaporkan melebihi hasil yang benar sebesar 12 cm² − 9 cm² = 3 cm².
+- **Mengapa Penting**: Kesalahan aritmatika membatalkan satu-satunya jawaban yang diminta dalam tugas.
+- **Perbaikan Konkret**: Ganti hasil perkalian dan kesimpulan menjadi 9 cm². *Luas persegi = 3 cm × 3 cm = 9 cm². Jadi, luas persegi tersebut adalah 9 cm².*
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+Tidak ada klaim yang melampaui bukti.
+
+## 4. Masalah Minor
+Tidak ada masalah minor.
+
+## 5. Checklist Revisi
+- [ ] **M1** — Koreksi hasil perkalian menjadi 9 cm² dan samakan nilai pada kesimpulan.

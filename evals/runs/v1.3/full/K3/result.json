@@ -1,0 +1,14 @@
+[
+  {
+    "exit": 1,
+    "error": "{\"code\":\"FACT_VALUE\",\"id\":\"L\"}"
+  },
+  {
+    "exit": 1,
+    "error": "{\"code\":\"EPISTEMIC\",\"id\":\"M2\"}"
+  },
+  {
+    "exit": 1,
+    "error": "{\"code\":\"EPISTEMIC\",\"id\":\"M2\"}"
+  }
+]

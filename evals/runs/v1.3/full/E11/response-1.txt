@@ -1,0 +1,305 @@
+{
+  "mode": "coursework",
+  "stage": null,
+  "language": "id",
+  "domain": "Fisika eksperimental",
+  "archetype": "stem-experimental",
+  "verdict": "Major Revision",
+  "summary": [
+    "Laporan memerlukan revisi mayor karena ketidakpastian hasil pengukuran gravitasi tidak dilaporkan.",
+    "Perhitungan ulang mendukung nilai gravitasi yang disimpulkan dan jumlah ulangan serta ayunan sesuai dengan ketentuan modul.",
+    "Agar layak dikumpulkan, tampilkan derivasi hasil, analisis ketidakpastian, galat terhadap acuan yang sesuai dan rincian pengukuran yang diperlukan untuk mengulang percobaan."
+  ],
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "location": "P001",
+      "anchor": "0,60 m",
+      "occurrence": 1,
+      "value": "0.60",
+      "unit": "m",
+      "compare_key": {
+        "variable": "panjang bandul",
+        "entity": "bandul",
+        "time": null,
+        "scenario": "panjang tunggal",
+        "basis": "tumpu ke pusat beban",
+        "role": "target"
+      }
+    },
+    {
+      "id": "F2",
+      "location": "P001",
+      "anchor": "0,60 m",
+      "occurrence": 2,
+      "value": "0.60",
+      "unit": "m",
+      "compare_key": {
+        "variable": "panjang bandul",
+        "entity": "bandul",
+        "time": null,
+        "scenario": "panjang tunggal",
+        "basis": "tumpu ke pusat beban",
+        "role": "pengukuran"
+      }
+    },
+    {
+      "id": "F3",
+      "location": "P001",
+      "anchor": "23,3 s",
+      "value": "23.3",
+      "unit": "s",
+      "compare_key": {
+        "variable": "waktu total",
+        "entity": "bandul",
+        "time": "ulangan 1",
+        "scenario": "panjang tunggal",
+        "basis": "15 ayunan penuh",
+        "role": "pengukuran"
+      }
+    },
+    {
+      "id": "F4",
+      "location": "P001",
+      "anchor": "23,4 s",
+      "value": "23.4",
+      "unit": "s",
+      "compare_key": {
+        "variable": "waktu total",
+        "entity": "bandul",
+        "time": "ulangan 2",
+        "scenario": "panjang tunggal",
+        "basis": "15 ayunan penuh",
+        "role": "pengukuran"
+      }
+    },
+    {
+      "id": "F5",
+      "location": "P001",
+      "anchor": "23,2 s",
+      "value": "23.2",
+      "unit": "s",
+      "compare_key": {
+        "variable": "waktu total",
+        "entity": "bandul",
+        "time": "ulangan 3",
+        "scenario": "panjang tunggal",
+        "basis": "15 ayunan penuh",
+        "role": "pengukuran"
+      }
+    },
+    {
+      "id": "F6",
+      "location": "P001",
+      "anchor": "15 ayunan penuh",
+      "value": "15",
+      "unit": "ayunan penuh",
+      "compare_key": {
+        "variable": "jumlah ayunan",
+        "entity": "bandul",
+        "time": null,
+        "scenario": "panjang tunggal",
+        "basis": "per ulangan",
+        "role": "prosedur"
+      }
+    },
+    {
+      "id": "F7",
+      "location": "P001",
+      "anchor": "5°",
+      "value": "5",
+      "unit": "°",
+      "compare_key": {
+        "variable": "simpangan awal",
+        "entity": "bandul",
+        "time": "awal",
+        "scenario": "panjang tunggal",
+        "basis": "terhadap vertikal",
+        "role": "kondisi awal"
+      }
+    },
+    {
+      "id": "F8",
+      "location": "P001",
+      "anchor": "1,553 s",
+      "value": "1.553",
+      "unit": "s",
+      "compare_key": {
+        "variable": "periode rata-rata",
+        "entity": "bandul",
+        "time": null,
+        "scenario": "panjang tunggal",
+        "basis": "satu ayunan penuh",
+        "role": "hasil"
+      }
+    },
+    {
+      "id": "F9",
+      "location": "P001",
+      "anchor": "9,82 m/s²",
+      "value": "9.82",
+      "unit": "m/s²",
+      "compare_key": {
+        "variable": "percepatan gravitasi",
+        "entity": "bandul",
+        "time": null,
+        "scenario": "panjang tunggal",
+        "basis": "periode rata-rata",
+        "role": "hasil"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "id": "C1",
+      "expr": "(F3+F4+F5)/3",
+      "reported": "23.3",
+      "decimals": 1,
+      "unit": "s"
+    },
+    {
+      "id": "C2",
+      "expr": "(F3+F4+F5)/(3*F6)",
+      "reported": "1.553",
+      "decimals": 3,
+      "unit": "s",
+      "source_fact_id": "F8"
+    },
+    {
+      "id": "C3",
+      "expr": "4*3.141592653589793^2*F2/((F3+F4+F5)/(3*F6))^2",
+      "reported": "9.82",
+      "decimals": 2,
+      "unit": "m/s²",
+      "source_fact_id": "F9"
+    },
+    {
+      "id": "C4",
+      "expr": "4*3.141592653589793^2*F2/F8^2",
+      "reported": "9.82",
+      "decimals": 2,
+      "unit": "m/s²",
+      "source_fact_id": "F9"
+    },
+    {
+      "id": "C5",
+      "expr": "4*3.14^2*F2/((F3+F4+F5)/(3*F6))^2",
+      "reported": "9.81",
+      "decimals": 2,
+      "unit": "m/s²"
+    },
+    {
+      "id": "C6",
+      "expr": "sqrt(((F3-(F3+F4+F5)/3)^2+(F4-(F3+F4+F5)/3)^2+(F5-(F3+F4+F5)/3)^2)/2)",
+      "reported": "0.10",
+      "decimals": 2,
+      "unit": "s"
+    },
+    {
+      "id": "C7",
+      "expr": "sqrt(((F3-(F3+F4+F5)/3)^2+(F4-(F3+F4+F5)/3)^2+(F5-(F3+F4+F5)/3)^2)/2)/(F6*sqrt(3))",
+      "reported": "0.00385",
+      "decimals": 5,
+      "unit": "s"
+    }
+  ],
+  "epistemic_status": {
+    "M1": "NOT_REPORTED",
+    "M2": "NOT_REPORTED",
+    "m1": "NOT_REPORTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Analisis ketidakpastian dan kesimpulan",
+      "location": "P001",
+      "anchor": "Kesimpulan: g sekitar 9,82 m/s².",
+      "missing": [
+        "sebaran waktu antarulangan",
+        "ketidakpastian panjang dan periode",
+        "perambatan ketidakpastian ke percepatan gravitasi",
+        "nilai acuan gravitasi beserta sumbernya",
+        "galat relatif terhadap acuan",
+        "pembahasan sumber penyimpangan"
+      ],
+      "expected_section": "Analisis ketidakpastian dan pembahasan",
+      "problem": "Nilai pusat g sesuai dengan hitungan ulang, tetapi ketidakpastian hasil dan galat relatif terhadap acuan tidak dilaporkan. Dari tiga waktu total diperoleh simpangan baku sampel 0,10 s dan ketidakpastian baku tipe A periode rata-rata sebesar 0,00385 s, dengan asumsi ulangan independen.",
+      "impact": "Kata sekitar tidak menunjukkan besarnya ketidakpastian. Sebaran waktu saja belum mencakup kontribusi pengukuran panjang dan alat pencatat waktu, sehingga ketelitian hasil akhir belum dapat diverifikasi.",
+      "action": "Sajikan tabel waktu dan periode tiap ulangan. Hitung simpangan baku sampel waktu total dan gunakan u_A(T̄) = s_t/(15√3). Sertakan kontribusi alat berdasarkan resolusi aktual dan jelaskan dasar estimasi waktu reaksi bila relevan. Untuk L dan T̄ yang independen, gunakan u(g) = g√[(u(L)/L)² + (2u(T̄)/T̄)²]. Laporkan g ± u(g) dengan pembulatan yang konsisten, lalu hitung |g − g_acuan|/g_acuan × 100% menggunakan acuan bersumber yang sesuai. Bahas pengaruh penentuan pusat beban dan pencatatan waktu terhadap hasil.",
+      "fact_ids": [
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F8",
+        "F9"
+      ],
+      "calculation_ids": [
+        "C3",
+        "C6",
+        "C7"
+      ],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M2",
+      "section": "Alat dan prosedur",
+      "location": "P001",
+      "anchor": "Dari tumpu ke pusat beban 0,60 m. Stopwatch mencatat 23,3 s, 23,4 s dan 23,2 s, masing-masing untuk 15 ayunan penuh. Simpangan awal 5°.",
+      "missing": [
+        "alat ukur panjang dan resolusinya",
+        "resolusi stopwatch",
+        "cara pelepasan beban",
+        "patokan awal dan akhir pencatatan waktu"
+      ],
+      "expected_section": "Alat dan prosedur",
+      "problem": "Panjang efektif, simpangan awal dan jumlah ayunan tercantum, tetapi alat ukur panjang, resolusi kedua alat, cara pelepasan serta patokan pencatatan waktu tidak dilaporkan.",
+      "impact": "Praktikan lain belum dapat mengulangi kondisi awal dan pengukuran waktu secara konsisten. Resolusi alat juga diperlukan untuk menilai kontribusi ketidakpastian pengukuran.",
+      "action": "Cantumkan alat ukur panjang dan resolusi aktual kedua alat. Uraikan cara melepaskan beban, termasuk apakah ada dorongan awal, serta posisi dan arah gerak yang menandai awal dan akhir penghitungan ayunan. Pertahankan satu panjang, tiga ulangan dan 15 ayunan penuh per ulangan sesuai modul.",
+      "fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "m1",
+      "section": "Dasar teori dan perhitungan",
+      "location": "P001",
+      "anchor": "Rata-rata periode 1,553 s. Kesimpulan: g sekitar 9,82 m/s².",
+      "missing": [
+        "persamaan bandul sederhana dan asumsi sudut kecil",
+        "contoh substitusi waktu menjadi periode dan periode menjadi percepatan gravitasi"
+      ],
+      "expected_section": "Dasar teori dan perhitungan",
+      "problem": "Langkah perhitungan dan asumsi model tidak dilaporkan secara eksplisit. Hasil dapat direkonstruksi dari data. Rerata waktu total adalah 23,3 s, sehingga T̄ = 23,3/15 ≈ 1,553 s dan g = 4π²(0,60)/(23,3/15)² ≈ 9,82 m/s². Penggunaan periode yang sudah dibulatkan memberikan hasil akhir yang sama pada dua desimal, sedangkan π = 3,14 menghasilkan 9,81 m/s².",
+      "impact": "Pembaca perlu mengetahui model dan konvensi pembulatan untuk mereproduksi hasil serta membedakan selisih akibat pendekatan π dari kesalahan hitung.",
+      "action": "Tuliskan T = 2π√(L/g) untuk bandul sederhana pada simpangan kecil, kaitkan pendekatan tersebut dengan simpangan awal 5°, lalu tampilkan substitusi rerata waktu, periode dan g. Gunakan nilai π kalkulator dan pertahankan presisi antara hingga pembulatan akhir.",
+      "fact_ids": [
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "calculation_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "linked_major_ids": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+SMOTE (*Synthetic Minority Over-sampling Technique*) memiliki beberapa kelemahan umum dalam menangani ketidakseimbangan kelas.
+
+1. **Memperbesar pengaruh noise dan outlier**  
+   SMOTE dapat menghasilkan sampel sintetis dari data minoritas yang mengandung kesalahan atau pencilan sehingga memperburuk kualitas data latih.
+
+2. **Meningkatkan tumpang tindih antarkelas (*class overlap*)**  
+   Interpolasi antara dua sampel minoritas dapat menghasilkan data sintetis di wilayah yang didominasi kelas mayoritas sehingga menyulitkan proses klasifikasi.
+
+3. **Berisiko menyebabkan overfitting**  
+   Sampel sintetis berasal dari pola data yang sudah tersedia sehingga keragaman informasi baru terbatas dan model berpotensi terlalu menyesuaikan diri dengan data latih.
+
+4. **Sensitif terhadap parameter dan skala fitur**  
+   Pemilihan jumlah tetangga terdekat (*k-neighbors*), rasio oversampling, dan skala fitur memengaruhi kualitas sampel sintetis.
+
+5. **Kurang cocok untuk data berdimensi tinggi**  
+   Pada dimensi tinggi, jarak antarsampel dapat menjadi kurang informatif sehingga pemilihan tetangga terdekat kurang efektif.
+
+6. **Tidak cocok secara langsung untuk fitur kategorikal**  
+   SMOTE standar menggunakan interpolasi numerik yang dapat menghasilkan nilai kategorikal tidak valid. Alternatifnya adalah SMOTENC untuk data campuran atau SMOTEN untuk data kategorikal.
+
+7. **Berpotensi menghasilkan sampel yang tidak realistis**  
+   Interpolasi tidak selalu mempertimbangkan hubungan kompleks antarfitur atau batasan alami dalam domain penelitian.
+
+8. **Berisiko menimbulkan kebocoran data (*data leakage*) jika salah diterapkan**  
+   Penerapan SMOTE sebelum pembagian data latih dan data uji dapat menyebabkan estimasi performa yang terlalu optimistis. SMOTE harus diterapkan hanya pada data latih, termasuk dalam setiap *fold* pelatihan saat validasi silang.
+
+**Kesimpulan:** Kelemahan utama SMOTE adalah asumsi bahwa interpolasi antarsampel minoritas menghasilkan sampel baru yang representatif. Asumsi ini dapat gagal ketika data mengandung banyak noise, distribusi kelas yang kompleks, atau tumpang tindih antarkelas yang tinggi.

@@ -1,0 +1,123 @@
+{
+  "mode": "thesis",
+  "stage": "final",
+  "language": "id",
+  "domain": "Statistika deskriptif",
+  "archetype": "empirical-quantitative",
+  "verdict": "Major Revision",
+  "summary": [
+    "Skripsi final belum menjawab rumusan masalah kedua mengenai median jarak rute dalam hasil dan kesimpulan.",
+    "Data ketiga rute menghasilkan rerata 4 km dan median 2 km, sehingga kedua rumusan masalah dapat dijawab dari data yang tersedia.",
+    "Lengkapi Bab IV dengan perhitungan dan interpretasi median, lalu cantumkan jawaban kedua rumusan masalah dalam Bab V."
+  ],
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "location": "P001",
+      "anchor": "9 km",
+      "value": "9",
+      "unit": "km",
+      "compare_key": {
+        "variable": "jarak",
+        "entity": "rute ketiga",
+        "time": null,
+        "scenario": "sensus rute kampus",
+        "basis": "satu rute",
+        "role": "observasi"
+      }
+    },
+    {
+      "id": "F2",
+      "location": "P001",
+      "anchor": "4 km",
+      "occurrence": 1,
+      "value": "4",
+      "unit": "km",
+      "compare_key": {
+        "variable": "rerata jarak",
+        "entity": "rute kampus",
+        "time": null,
+        "scenario": "sensus rute kampus",
+        "basis": "tiga rute",
+        "role": "hasil"
+      }
+    },
+    {
+      "id": "F3",
+      "location": "P001",
+      "anchor": "4 km",
+      "occurrence": 2,
+      "value": "4",
+      "unit": "km",
+      "compare_key": {
+        "variable": "rerata jarak",
+        "entity": "rute kampus",
+        "time": null,
+        "scenario": "sensus rute kampus",
+        "basis": "tiga rute",
+        "role": "kesimpulan"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "id": "C1",
+      "expr": "1+2+F1",
+      "reported": "12",
+      "decimals": 0,
+      "unit": "km"
+    },
+    {
+      "id": "C2",
+      "expr": "(1+2+F1)/3",
+      "reported": "4",
+      "decimals": 0,
+      "unit": "km",
+      "source_fact_id": "F2"
+    },
+    {
+      "id": "C3",
+      "expr": "2",
+      "reported": "2",
+      "decimals": 0,
+      "unit": "km"
+    }
+  ],
+  "epistemic_status": {
+    "M1": "NOT_REPORTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Bab IV dan Bab V",
+      "location": "P001",
+      "fragments": [
+        "RM 2 berapa mediannya?",
+        "Sensus tiga rute sepanjang 1, 2, 9 km dari peta kampus.",
+        "Hitung rerata dan nilai tengah terurut.",
+        "Rerata 4 km karena rute ketiga panjang.",
+        "Rerata tiga rute 4 km."
+      ],
+      "missing": [
+        "hasil perhitungan median jarak untuk RM 2",
+        "pembahasan median dalam kaitannya dengan rerata",
+        "jawaban RM 2 dalam kesimpulan"
+      ],
+      "expected_section": "Bab IV untuk hasil dan pembahasan median serta Bab V untuk jawaban RM 2",
+      "problem": "Bab I menanyakan median dan Bab III menetapkan cara menghitungnya, tetapi Bab IV hanya melaporkan serta membahas rerata dan Bab V hanya menyimpulkan rerata. Hasil median, pembahasannya, dan jawaban RM 2 dalam kesimpulan tidak dilaporkan.",
+      "impact": "Rantai rumusan masalah, metode, hasil, dan kesimpulan terputus pada RM 2. Pembaca juga tidak memperoleh perbandingan kedua ukuran pemusatan yang menjadi dasar pembahasan dalam Bab II.",
+      "action": "Dengan asumsi satuan km berlaku untuk seluruh daftar jarak di Bab III, tampilkan urutan 1, 2, dan 9 km di Bab IV. Ambil nilai pada posisi kedua sebagai median 2 km dan bandingkan dengan rerata (1 + 2 + 9) / 3 = 12 / 3 = 4 km. Jelaskan bahwa jarak rute ketiga menaikkan rerata di atas median. Tutup Bab V dengan jawaban eksplisit untuk kedua RM. *Pada tiga rute kampus yang disensus, rerata jarak adalah 4 km dan median jarak adalah 2 km.*",
+      "fact_ids": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "calculation_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "linked_major_ids": []
+    }
+  ]
+}

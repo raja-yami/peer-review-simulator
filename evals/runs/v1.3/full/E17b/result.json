@@ -1,0 +1,27 @@
+[
+  {
+    "exit": 1,
+    "error": "{\"code\":\"FACT_VALUE\",\"id\":\"F1\"}"
+  },
+  {
+    "exit": 0,
+    "error": ""
+  },
+  {
+    "errors": [],
+    "audit": [
+      {
+        "check": "G4",
+        "detail": "Periksa tiga kalimat linguistik, singkatan, notasi dan desimal."
+      },
+      {
+        "check": "G8",
+        "detail": "Verifikasi sitasi dan angka eksternal. Nama metode seperti Tukey, CONSORT dan ResNet-50 dibolehkan."
+      },
+      {
+        "check": "G6",
+        "detail": "M2: periksa setiap elemen absen dan lokasi."
+      }
+    ]
+  }
+]

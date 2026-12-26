@@ -1,0 +1,14 @@
+{
+  "mode":"coursework","stage":null,"language":"id","domain":"Fisika",
+  "archetype":"stem-experimental","verdict":"Major Revision",
+  "summary":["Hasil utama perlu dihitung ulang.","Panjang dan periode tersedia untuk memeriksa hasil.","Perbaiki nilai gravitasi dan tampilkan substitusi untuk mengatasi masalah ini."],
+  "fact_ledger":[
+    {"id":"L","location":"P002","anchor":"50 cm","value":"50","unit":"cm","compare_key":null},
+    {"id":"T","location":"P002","anchor":"1,42 s","value":"1.42","unit":"s","compare_key":null},
+    {"id":"G","location":"P003","anchor":"9,95 m/s²","value":"9.95","unit":"m/s²","compare_key":null}
+  ],
+  "calculations":[{"id":"A1","expr":"4*3.14^2*(L/100)/T^2","reported":"9.7794","decimals":4,"unit":"m/s²","source_fact_id":"G"}],
+  "epistemic_status":{"M1":"CONTRADICTED"},
+  "findings":[{"id":"M1","section":"Pengamatan","location":"P003","anchor":"Hasil percobaan adalah 9,95 m/s².","fact_ids":["L","T","G"],"calculation_ids":["A1"],"problem":"Hasil tidak sesuai dengan substitusi data.","impact":"Nilai gravitasi menjadi tidak akurat.","action":"Konversikan panjang ke meter dan hitung ulang dengan periode terukur.","linked_major_ids":[]}],
+  "external_evidence":[]
+}

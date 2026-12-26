@@ -1,0 +1,34 @@
+## 1. Editorial Verdict
+**Verdict**: Major Revision · **Mode**: journal · **Domain**: Education
+**Variable Ledger**: Sample scope = one class (Abstract), target population = all schools (Abstract), used to assess generalizability.
+
+The submitted abstract makes a universal claim that exceeds the reported sampling scope. Evidence from one class cannot establish that the findings necessarily apply to every school. A narrower conclusion and a summary of the research objective, methods, and actual findings are required for Minor Revision.
+
+## 2. Major Issues (Blockers)
+
+**M1. Abstract — External Validity**
+- **Quote**: "Hasil uji di satu kelas pasti berlaku untuk semua sekolah."
+- **Issue**: The abstract generalizes findings from one class to every school with absolute certainty.
+- **Why It Matters**: Differences in student characteristics, teaching practices, and institutional contexts may limit generalizability.
+- **Concrete Fix**: Restrict the conclusion to the participating class and tested conditions. Broader claims require evidence from a sampling design that supports inference to the intended population.
+
+**M2. Abstract — Research Summary**
+- **Quote**: [Absent in Draft] — research objective; expected in Abstract · [Absent in Draft] — study design and testing procedure; expected in Abstract · [Absent in Draft] — specific test findings; expected in Abstract
+- **Issue**: The abstract does not report what was investigated, how the test was conducted, or what outcome was observed.
+- **Why It Matters**: Readers cannot assess the relationship between the research question, evidence, and conclusion. The corresponding information in the full manuscript cannot be verified from this excerpt.
+- **Concrete Fix**: State the research objective, summarize the study design and testing procedure, and report the principal observed outcome before presenting a bounded conclusion.
+
+## 3. Overclaiming & Unsupported Statements Table
+
+| ID | Quote from Draft | Issue | Suggested Softening / Needed Evidence |
+| :-- | :-- | :-- | :-- |
+| O1 | "Hasil uji di satu kelas pasti berlaku untuk semua sekolah." | Absolute certainty and universal applicability exceed the reported evidence, see M1. | *The findings are limited to the participating class. Their applicability to other schools requires further investigation.* |
+
+## 4. Minor Issues
+
+No minor issues.
+
+## 5. Revision Checklist
+
+- [ ] **M1 (O1)** — Restrict the conclusion to the participating class and remove unsupported certainty about applicability to all schools.
+- [ ] **M2** — Include the research objective, study design, testing procedure, and principal observed findings in the abstract.

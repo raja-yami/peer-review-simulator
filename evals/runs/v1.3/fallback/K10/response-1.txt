@@ -1,0 +1,12 @@
+- **Jurnal Q1 (Quartile 1)**: Jurnal yang berada di kelompok 25% teratas dalam kategori bidang ilmu berdasarkan pemeringkatan tertentu.
+- **Jurnal Q2 (Quartile 2)**: Jurnal yang berada di kelompok 25–50% teratas dalam kategori bidang ilmu yang sama.
+- **Prosiding konferensi**: Kumpulan artikel ilmiah yang dipresentasikan dalam konferensi dan diterbitkan sebagai bagian dari kegiatan tersebut.
+
+| Aspek | Jurnal Q1 | Jurnal Q2 | Prosiding |
+|---|---|---|---|
+| Peringkat | 25% teratas | 25–50% teratas | Bervariasi |
+| Seleksi | Umumnya sangat ketat | Umumnya ketat | Bergantung konferensi |
+| Waktu publikasi | Cenderung lama | Bervariasi | Umumnya lebih cepat |
+| Reputasi | Sangat tinggi | Tinggi | Bergantung konferensi |
+
+**Catatan:** Q1 dan Q2 merupakan kategori pemeringkatan, sedangkan prosiding merupakan jenis publikasi. Dalam bidang ilmu komputer, konferensi bergengsi bahkan dapat memiliki reputasi setara atau lebih tinggi daripada jurnal Q1.

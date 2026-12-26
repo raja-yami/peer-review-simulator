@@ -1,0 +1,147 @@
+{
+  "mode": "coursework",
+  "stage": null,
+  "language": "id",
+  "domain": "Analisis fraksi volume",
+  "archetype": "empirical-quantitative",
+  "verdict": "Major Revision",
+  "summary": [
+    "Pada bagian Hasil dan Kesimpulan yang diserahkan, fraksi volume pulih berbeda antarbagian.",
+    "Pembagian volume pulih dengan volume total menghasilkan 35%, sedangkan Kesimpulan menyatakan 53%.",
+    "Selaraskan Kesimpulan dengan hasil perhitungan dan cantumkan dasar pembagian agar angka utama dapat diverifikasi."
+  ],
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "location": "P002",
+      "anchor": "3,5 juta L",
+      "value": "3.5",
+      "unit": "juta L",
+      "compare_key": {
+        "variable": "volume pulih",
+        "entity": "volume yang dilaporkan",
+        "time": null,
+        "scenario": null,
+        "basis": null,
+        "role": "pembilang"
+      }
+    },
+    {
+      "id": "F2",
+      "location": "P002",
+      "anchor": "10 juta L",
+      "value": "10",
+      "unit": "juta L",
+      "compare_key": {
+        "variable": "volume total",
+        "entity": "volume yang dilaporkan",
+        "time": null,
+        "scenario": null,
+        "basis": null,
+        "role": "penyebut"
+      }
+    },
+    {
+      "id": "F3",
+      "location": "P002",
+      "anchor": "35%",
+      "value": "35",
+      "unit": "%",
+      "compare_key": {
+        "variable": "fraksi volume pulih",
+        "entity": "volume yang dilaporkan",
+        "time": null,
+        "scenario": null,
+        "basis": "volume total 10 juta L",
+        "role": "hasil"
+      }
+    },
+    {
+      "id": "F4",
+      "location": "P004",
+      "anchor": "53%",
+      "value": "53",
+      "unit": "%",
+      "compare_key": {
+        "variable": "fraksi volume pulih",
+        "entity": "volume yang dilaporkan",
+        "time": null,
+        "scenario": null,
+        "basis": "volume total 10 juta L",
+        "role": "hasil"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "id": "C1",
+      "expr": "F1/F2",
+      "reported": "0.35",
+      "decimals": 2,
+      "unit": "1"
+    },
+    {
+      "id": "C2",
+      "expr": "F1/F2*100",
+      "reported": "35",
+      "decimals": 0,
+      "unit": "%",
+      "source_fact_id": "F3"
+    },
+    {
+      "id": "C3",
+      "expr": "F4-F3",
+      "reported": "18",
+      "decimals": 0,
+      "unit": "poin persentase"
+    }
+  ],
+  "epistemic_status": {
+    "M1": "CONTRADICTED",
+    "O1": "CONTRADICTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Hasil dan Kesimpulan",
+      "location": "P004",
+      "anchor": "Fraksi volume pulih sebesar 53%.",
+      "problem": "Dengan asumsi kedua bagian menggunakan volume total yang sama, fraksi volume pulih = volume pulih / volume total × 100% = (3,5 juta L / 10 juta L) × 100% = 0,35 × 100% = 35%. Angka 53% pada Kesimpulan melebihi hasil tersebut sebesar 18 poin persentase.",
+      "impact": "Kesimpulan menyajikan nilai utama yang bertentangan dengan data volume dan persentase pada Hasil.",
+      "action": "Cantumkan substitusi volume pulih dan volume total pada Hasil, lalu ganti 53% pada Kesimpulan menjadi 35% sesuai pasangan volume yang dilaporkan.",
+      "fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "calculation_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O1",
+      "section": "Kesimpulan",
+      "location": "P004",
+      "anchor": "Fraksi volume pulih sebesar 53%.",
+      "problem": "Klaim 53% melampaui fraksi 35% yang didukung oleh pasangan volume pada Hasil.",
+      "impact": "Pembaca yang hanya membaca Kesimpulan akan memperoleh gambaran pemulihan volume yang terlalu tinggi.",
+      "action": "*Volume yang pulih sebesar 3,5 juta L dari total 10 juta L, sehingga fraksi volume pulih adalah 35%.*",
+      "fact_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "calculation_ids": [
+        "C2"
+      ],
+      "linked_major_ids": [
+        "M1"
+      ]
+    }
+  ]
+}

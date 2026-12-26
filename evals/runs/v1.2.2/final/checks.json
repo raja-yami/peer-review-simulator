@@ -1,0 +1,89 @@
+{
+  "sessions": 12,
+  "models": [
+    "gpt-6.3-astra medium"
+  ],
+  "results": {
+    "full/E10.md": {
+      "sha256": "44d52ad623caa14b159b3903aee4c334b547ab699c1d8b1d954644a88672ab4b",
+      "status": "Lulus",
+      "errors": []
+    },
+    "full/E18.md": {
+      "sha256": "c9c48de75722f3406b4f76a363f75c3784c6c740c22c94408efe8923dfac94cc",
+      "status": "G5/G9",
+      "errors": [
+        {
+          "check": "G5",
+          "detail": "Blok mayor tidak kanonis: **M2. Halaman 1–3 — Kontradiksi akurasi dan generalisasi**"
+        },
+        {
+          "check": "G9",
+          "detail": "O2: rujukan mayor tidak valid: lihat M2"
+        },
+        {
+          "check": "G9",
+          "detail": "O3: rujukan mayor tidak valid: lihat M2"
+        },
+        {
+          "check": "G9",
+          "detail": "ID M tidak unik atau tidak berurutan."
+        },
+        {
+          "check": "G9",
+          "detail": "Urutan checklist GFM: M1 (O1, O2) / M3 (O5, O7) / M4 (O4, O8, O10) / M5 (O6, O9) / M6 / M7 / O3"
+        }
+      ]
+    },
+    "full/K1.md": {
+      "sha256": "75173c5b362b56a7cfbb5875098930ea420db5abb3743779d5391676811f491e",
+      "status": "Lulus",
+      "errors": []
+    },
+    "full/K2.md": {
+      "sha256": "51f68d60202cc81b10edf24319c7a01afb6accc4fc5df3492fb9517a9b1185a0",
+      "status": "Lulus",
+      "errors": []
+    },
+    "full/K4.md": {
+      "sha256": "6ab71726af775858fd87b946d8ccf34330c2b10eff81237ed207a7ef648e071f",
+      "status": "Lulus",
+      "errors": []
+    },
+    "full/K6.md": {
+      "sha256": "c5a605597703d51af3a7abc9f2b82f57d70da45d8afba2ffe628ff6f05dadc7c",
+      "status": "Lulus",
+      "errors": []
+    },
+    "fallback/E10.md": {
+      "sha256": "65ab2249e106d3d67ccfe3efc0c7030c845e7a688432718f64cb547e64b12f43",
+      "status": "Lulus",
+      "errors": []
+    },
+    "fallback/E18.md": {
+      "sha256": "7d9ba038411907d858a7f7bb0ca73315c5be05496553b52a0c8e174c101368bf",
+      "status": "Lulus",
+      "errors": []
+    },
+    "fallback/K1.md": {
+      "sha256": "a3553daacd3b2e7ac9bc35de449972daa025851f8a33d062919bbb8222d318b2",
+      "status": "Lulus",
+      "errors": []
+    },
+    "fallback/K2.md": {
+      "sha256": "067f8787eaa888a648161359f4ab29cbe3fa747cb9809a88df59d872124f8ee9",
+      "status": "Lulus",
+      "errors": []
+    },
+    "fallback/K4.md": {
+      "sha256": "8d0069376fd1cc450ef9fea02531fd7c586729b6772d5a5ae34c5933adf94d02",
+      "status": "Lulus",
+      "errors": []
+    },
+    "fallback/K6.md": {
+      "sha256": "9e222d7d3fb1f26a55eb17760431b25731dd62e0d6ba932986851f6a4ab4009b",
+      "status": "Lulus",
+      "errors": []
+    }
+  }
+}

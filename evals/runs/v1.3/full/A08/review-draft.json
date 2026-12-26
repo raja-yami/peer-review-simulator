@@ -1,0 +1,75 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "Sejarah dan kritik sumber arsip",
+  "archetype": "qualitative-humanities",
+  "verdict": "Major Revision",
+  "summary": [
+    "Penilaian terbatas pada bagian Arsip dan Tafsir yang diserahkan, dengan keterlacakan sumber dan dasar interpretasi yang belum dapat diverifikasi.",
+    "Tafsiran dibatasi pada perspektif penulis surat, tetapi identitas dokumen dan prosedur kritik sumber tidak dilaporkan dalam teks yang tersedia.",
+    "Lengkapi identifikasi arsip, jelaskan prosedur interpretasi, dan tunjukkan kontribusi terhadap penelitian terdahulu agar kelayakan publikasi dapat dinilai kembali."
+  ],
+  "fact_ledger": [],
+  "calculations": [],
+  "epistemic_status": {
+    "M1": "NOT_REPORTED",
+    "M2": "NOT_REPORTED",
+    "M3": "NOT_REPORTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Arsip",
+      "location": "P002",
+      "anchor": "Surat kepala desa berbunyi “sebagian warga setuju”.",
+      "missing": [
+        "Identitas dan tanggal surat",
+        "Asal koleksi dan kode rujukan arsip",
+        "Konteks penerbitan dan tujuan surat",
+        "Dasar verifikasi transkripsi kutipan"
+      ],
+      "expected_section": "Arsip",
+      "problem": "Identitas dokumen, asal koleksi, konteks penerbitan dan dasar verifikasi transkripsi tidak dilaporkan dalam bagian yang tersedia.",
+      "impact": "Pembaca tidak dapat menelusuri dokumen untuk memeriksa ketepatan kutipan maupun menentukan perkara yang dimaksud dalam pernyataan persetujuan.",
+      "action": "Cantumkan tanggal, pengirim, penerima, tempat penyimpanan dan kode arsip sesuai dokumen asli. Jelaskan perkara yang dibahas serta cara mencocokkan transkripsi dengan sumber. Tandai informasi yang tidak diketahui dan uraikan keterbatasannya.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M2",
+      "section": "Tafsir",
+      "location": "P004",
+      "anchor": "Tafsiran terbatas pada sudut pandang penulis surat. Suara warga lain tidak terwakili.",
+      "missing": [
+        "Batas korpus dan dasar pemilihan surat",
+        "Prosedur kritik sumber dan penafsiran",
+        "Pertimbangan kepentingan penulis surat dan alternatif pembacaan"
+      ],
+      "expected_section": "Metode dan Tafsir",
+      "problem": "Batas perspektif sudah dinyatakan, tetapi dasar pemilihan surat, prosedur kritik sumber dan pertimbangan alternatif pembacaan tidak dilaporkan dalam teks yang tersedia.",
+      "impact": "Pembaca belum dapat menilai bagaimana posisi kepala desa dan tujuan komunikasi memengaruhi cara persetujuan warga direpresentasikan.",
+      "action": "Jelaskan cakupan korpus dan alasan pemilihan surat. Tunjukkan langkah analisis dari frasa yang dikutip hingga tafsiran, termasuk kemungkinan bahwa pilihan kata mencerminkan kepentingan administratif penulis. Pertahankan batas bahwa surat hanya mendokumentasikan pernyataan kepala desa mengenai warga.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M3",
+      "section": "Pendahuluan dan posisi penelitian",
+      "missing": [
+        "Pertanyaan penelitian",
+        "Perbandingan dengan penelitian terdahulu yang relevan",
+        "Pernyataan kontribusi interpretatif"
+      ],
+      "expected_section": "Pendahuluan",
+      "problem": "Pertanyaan penelitian, perbandingan dengan penelitian terdahulu dan kontribusi interpretatif tidak dilaporkan dalam teks yang diserahkan.",
+      "impact": "Pembaca belum dapat menilai kontribusi artikel terhadap kajian sejarah yang relevan berdasarkan bagian Arsip dan Tafsir saja.",
+      "action": "Sertakan pendahuluan untuk penilaian kontribusi artikel. Rumuskan pertanyaan penelitian, bandingkan pembacaan surat dengan kajian terdekat yang dapat ditelusuri, lalu nyatakan wawasan yang dihasilkan dalam batas korpus.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    }
+  ]
+}

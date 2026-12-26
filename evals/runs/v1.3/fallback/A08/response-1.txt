@@ -1,0 +1,39 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: journal · **Domain**: sejarah dan kajian arsip  
+**Variable Ledger**: Persetujuan sebagian warga = pernyataan kepala desa (Arsip), digunakan sebagai dasar tafsir perspektif penulis surat (Tafsir), dengan batas interpretasi berupa tidak terwakilinya suara warga lain.
+
+Kontribusi ilmiah dan prosedur penafsiran sumber belum dilaporkan sehingga dasar argumentasi artikel belum dapat diverifikasi. Pernyataan mengenai persetujuan warga berasal dari surat kepala desa dan tafsirnya telah dibatasi pada perspektif penulis surat. Vonis dapat naik ke Minor Revision apabila kontribusi penelitian dirumuskan, identitas sumber dilengkapi, dan proses penafsiran didokumentasikan.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Kontribusi dan Pertanyaan Penelitian**
+- **Kutipan**: [Absen di Draf] — pertanyaan penelitian; seharusnya di Pendahuluan · [Absen di Draf] — sintesis penelitian terdahulu; seharusnya di Pendahuluan · [Absen di Draf] — kontribusi ilmiah; seharusnya di Pendahuluan
+- **Masalah**: Draf belum menjelaskan persoalan historiografis yang hendak dijawab, posisi tafsir terhadap penelitian terdahulu, maupun kontribusi pembacaan surat tersebut.
+- **Mengapa Penting**: Kebaruan dan relevansi akademik penafsiran belum dapat dinilai.
+- **Perbaikan Konkret**: Rumuskan pertanyaan tentang bagaimana kepala desa merepresentasikan persetujuan warga. Bandingkan temuan penelitian terdahulu mengenai representasi masyarakat dalam dokumen administratif, kemudian identifikasi celah yang dapat dijawab melalui surat tersebut.
+
+**M2. Arsip dan Kritik Sumber**
+- **Kutipan**: "Surat kepala desa berbunyi “sebagian warga setuju”." · [Absen di Draf] — identitas dan lokasi penyimpanan surat; seharusnya di Arsip · [Absen di Draf] — konteks produksi surat; seharusnya di Arsip · [Absen di Draf] — prosedur kritik sumber; seharusnya di Metode
+- **Masalah**: Asal-usul dokumen, konteks persetujuan yang dimaksud, dan dasar penilaian kredibilitas sumber belum dapat diverifikasi.
+- **Mengapa Penting**: Pembaca memerlukan informasi tersebut untuk menelusuri dokumen dan menilai kemungkinan pengaruh kepentingan administratif terhadap pernyataan penulis surat.
+- **Perbaikan Konkret**: Cantumkan tanggal, pengirim, penerima, perihal, koleksi, lembaga penyimpan, dan kode arsip sesuai informasi yang tersedia. Dokumentasikan kritik eksternal atas asal-usul dokumen serta kritik internal atas tujuan komunikasi, posisi penulis, dan konteks pernyataan. Tandai metadata yang tidak diketahui.
+
+**M3. Metode dan Dasar Penafsiran**
+- **Kutipan**: "Tafsiran terbatas pada sudut pandang penulis surat." · "Suara warga lain tidak terwakili." · [Absen di Draf] — prosedur analisis tekstual; seharusnya di Metode · [Absen di Draf] — uraian hubungan antara pilihan kata dan hasil interpretasi; seharusnya di Tafsir
+- **Masalah**: Batas interpretasi dinyatakan, tetapi proses analisis yang menghubungkan redaksi surat dengan tafsiran tersebut tidak dilaporkan.
+- **Mengapa Penting**: Pembaca perlu membedakan pernyataan yang diatribusikan kepada warga oleh kepala desa dari kesaksian langsung warga serta menilai kemungkinan pembacaan alternatif.
+- **Perbaikan Konkret**: Jelaskan unit analisis, cara membaca konteks kalimat, dan dasar interpretasi kata *sebagian*. Sajikan uraian yang membedakan isi eksplisit surat, inferensi peneliti, dan informasi yang tidak dapat ditentukan dari sumber. Bahas kemungkinan tafsir alternatif tanpa mengasumsikan sikap warga yang tidak disebutkan.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+Tidak ada klaim yang melampaui bukti.
+
+## 4. Masalah Minor
+
+Tidak ada masalah minor.
+
+## 5. Checklist Revisi
+
+- [ ] **M1** — Rumuskan pertanyaan penelitian, sintesis pustaka, celah historiografis, dan kontribusi ilmiah.
+- [ ] **M2** — Lengkapi identitas arsip, konteks produksi surat, serta dokumentasi kritik eksternal dan internal.
+- [ ] **M3** — Dokumentasikan prosedur analisis tekstual, dasar penafsiran kata *sebagian*, dan batas inferensi terhadap sikap warga.

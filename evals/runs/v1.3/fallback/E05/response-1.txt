@@ -1,0 +1,17 @@
+## 1. Vonis Editorial
+**Vonis**: Minor Revision · **Mode**: coursework · **Domain**: pembelajaran mesin
+**Variable Ledger**: F1 makro = 0,70 untuk pohon keputusan dan 0,50 untuk pembanding mayoritas (Hasil, tanpa satuan, split uji yang sama, berdasarkan urutan penyebutan model di Metode), digunakan untuk menghitung selisih kinerja.
+
+Penilaian terbatas pada cuplikan Metode dan Hasil, dengan kekurangan utama berupa atribusi nilai F1 makro yang masih implisit. Selisih F1 makro berdasarkan urutan penyebutan model adalah 0,70 − 0,50 = 0,20 pada split uji yang sama. Vonis dapat naik menjadi Accept setelah setiap nilai dipasangkan secara eksplisit dengan nama modelnya.
+
+## 2. Masalah Mayor (Blocker)
+Tidak ada blocker.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+Tidak ada klaim yang melampaui bukti.
+
+## 4. Masalah Minor
+- **m1. Hasil** — "Pohon keputusan dan pembanding mayoritas dilatih pada split latih yang sama." · "Pada split uji yang sama, F1 makro keduanya 0,70 dan 0,50." → Kata *keduanya* membuat pembaca harus menyimpulkan pasangan model dan skor berdasarkan urutan penyebutan. Konfirmasikan pasangan tersebut dengan keluaran evaluasi, lalu tuliskan secara eksplisit. *Pada split uji yang sama, pohon keputusan memperoleh F1 makro sebesar 0,70 dan pembanding mayoritas sebesar 0,50.*
+
+## 5. Checklist Revisi
+- [ ] **m1** — Cocokkan setiap skor dengan keluaran evaluasi dan cantumkan nama model di samping nilai F1 makronya.

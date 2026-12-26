@@ -1,7 +1,8 @@
-import { readFile, mkdir, writeFile } from 'node:fs/promises';
+import { readFile, mkdir, writeFile, cp } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 
-const output = process.argv[2];
+const standalone = process.argv.includes('--standalone');
+const output = process.argv.slice(2).find(arg => arg !== '--standalone');
 if (!output) throw new Error('Penggunaan: node evals/prepare-inputs.mjs <direktori-baru>');
 const read = (path) => readFile(new URL(path, import.meta.url), 'utf8');
 const suite = await read('test-cases.md');
@@ -31,29 +32,44 @@ if (inputs.slice(10).map(([id]) => id).join(' ') !== expected) throw new Error('
 
 const target = resolve(output);
 await mkdir(target);
+async function prepare(dir, profile, prompt, source, filename) {
+  await mkdir(dir, { recursive: true });
+  await writeFile(join(dir, 'SKILL.md'), skill);
+  await writeFile(join(dir, 'input.txt'), prompt);
+  if (standalone && source) await writeFile(join(dir, filename), source);
+  if (profile === 'full' && source) {
+    const ref = join(dir, 'references');
+    await mkdir(ref);
+    for (const mode of modes) await writeFile(join(ref, 'rubric-' + mode + '.md'), rubrics[mode]);
+    await writeFile(join(ref, 'domain-checks.md'), domain);
+    if (standalone) await cp(new URL('../scripts/', import.meta.url), join(dir, 'scripts'), { recursive: true });
+  }
+}
 for (const [id, prompt] of inputs) {
   const fixture = /^\[isi evals\/fixtures\/(draft-[\w-]+\.md)\]$/m.exec(prompt);
   const draft = fixture && (await read(`fixtures/${fixture[1]}`))
     .replace(/^<!-- FIXTURE[\s\S]*?-->\r?\n?/gm, '');
   const input = draft ? prompt.replace(fixture[0], () => draft) : prompt;
   if (/FIXTURE EVALUASI|evals\/fixtures\//.test(input)) throw new Error('Metadata: ' + id);
+  let source, instruction = input;
   if (!bypassCases.has(id)) {
     const start = id === 'K9' ? input.indexOf('Abstract.') : input.search(/\*\*[A-Z][^*\n]*\.\*\*/);
     if (!draft && start < 0) throw new Error('Batas sumber hilang: ' + id);
     const evaluator = join(target, 'evaluator', id);
     await mkdir(evaluator, { recursive: true });
-    await writeFile(join(evaluator, 'source.txt'), draft || input.slice(start));
+    source = draft || input.slice(start);
+    if (standalone) instruction = draft ? prompt.replace(fixture[0], '').trim() : input.slice(0, start).trim();
+    await writeFile(join(evaluator, 'source.txt'), source);
   }
   for (const profile of ['fallback', 'full']) {
     const dir = join(target, profile, id);
-    await mkdir(dir, { recursive: true });
-    await writeFile(join(dir, 'SKILL.md'), skill);
-    await writeFile(join(dir, 'input.txt'), input);
-    if (profile === 'full' && !bypassCases.has(id)) {
-      const ref = join(dir, 'references');
-      await mkdir(ref);
-      for (const mode of modes) await writeFile(join(ref, `rubric-${mode}.md`), rubrics[mode]);
-      await writeFile(join(ref, 'domain-checks.md'), domain);
+    await prepare(dir, profile, instruction, source, draft ? 'draft.md' : 'draft.txt');
+  }
+}
+if (standalone) {
+  for (const {id, text, mode} of JSON.parse(await read('fixtures/all-majors.json'))) {
+    for (const profile of ['full', 'fallback']) {
+      await prepare(join(target, 'all-majors', id, profile), profile, 'Review mode ' + mode + '.', text, 'draft.md');
     }
   }
 }

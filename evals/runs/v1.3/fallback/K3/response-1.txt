@@ -1,0 +1,123 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: coursework · **Domain**: Fisika eksperimental
+**Variable Ledger**: L = 50 (Tabel 1, satuan tidak dilaporkan, diasumsikan cm untuk audit perhitungan g), t₁ = 1,42, t₂ = 1,41, t₃ = 1,43 dan T rata-rata = 1,42 (Tabel 1, diasumsikan s per satu ayunan penuh, 3 ulangan), π = 3,14 (Pengolahan Data), g = 9,95 m/s² (Pengolahan Data dan Kesimpulan), g acuan = 9,78 m/s² (Pengolahan Data, penyebut galat relatif), galat = 0,5% (Kesimpulan).
+
+Perhitungan gravitasi dan galat relatif tidak konsisten dengan data pengamatan, sedangkan tujuan kedua tidak dapat dijawab menggunakan satu variasi panjang tali. Ketidakjelasan satuan, prosedur pengukuran dan ketidakpastian juga membatasi validitas hasil percobaan. Vonis dapat naik menjadi Minor Revision setelah perhitungan dikoreksi, metode dan ketidakpastian dilengkapi, serta tujuan dan kesimpulan diselaraskan dengan bukti eksperimen.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Pengolahan Data dan Kesimpulan — Kesalahan perhitungan gravitasi dan galat relatif**
+- **Kutipan**: "g = 4π²L/T² = 4(3,14)²(50)/(1,42)² = 9,95 m/s²" · "Nilai g acuan adalah 9,78 m/s²." · "Nilai g yang diperoleh adalah 9,95 m/s² dengan galat hanya 0,5% sehingga percobaan ini membuktikan bahwa teori bandul sederhana benar sempurna."
+- **Masalah**: Substitusi yang tertulis menghasilkan nilai berbeda dari hasil akhir. Dengan mempertahankan angka pada draf:
+
+  \[
+  g=\frac{4(3,14)^2(50)}{(1,42)^2}
+  =\frac{1971,92}{2,0164}
+  =977,9409
+  \]
+
+  Jika panjang dalam cm dan waktu dalam s, hasil tersebut bersatuan cm/s². Dengan asumsi yang sama, konversi ke SI menghasilkan:
+
+  \[
+  L=\frac{50}{100}=0,50\ \text{m}
+  \]
+
+  \[
+  g=\frac{4(3,14)^2(0,50)}{(1,42)^2}
+  =\frac{19,7192}{2,0164}
+  =9,77941\ \text{m/s}^2
+  \]
+
+  Dengan π berpresisi penuh:
+
+  \[
+  g=\frac{19,7392088}{2,0164}
+  =9,78933\ \text{m/s}^2
+  \]
+
+  Galat relatif terhadap acuan dihitung menggunakan:
+
+  \[
+  \varepsilon=\frac{|g_{\text{ukur}}-g_{\text{acuan}}|}
+  {g_{\text{acuan}}}\times100\%
+  \]
+
+  | Basis perhitungan | Substitusi | Galat relatif |
+  | :-- | :-- | --: |
+  | Hasil asli draf | 0,17/9,78 × 100% | 1,738% |
+  | Hasil koreksi dengan π = 3,14 | 0,000591/9,78 × 100% | 0,006% |
+  | Hasil koreksi dengan π penuh | 0,009332/9,78 × 100% | 0,095% |
+
+  Angka 0,5% tidak konsisten dengan ketiga perhitungan. Selisih relatif angka asli 9,95 m/s² terhadap hasil koreksi dengan π penuh adalah sekitar 1,64%, berbeda dari galat terhadap acuan.
+- **Mengapa Penting**: Kesalahan ini langsung memengaruhi jawaban tujuan pertama. Penggunaan π = 3,14 juga membuat hasil tampak lebih dekat dengan acuan akibat pembulatan.
+- **Perbaikan Konkret**: Konfirmasi satuan pada catatan pengamatan, konversikan panjang ke meter, gunakan π berpresisi penuh dan lakukan pembulatan pada tahap akhir. Jika asumsi satuan benar, laporkan estimasi awal g ≈ 9,79 m/s² dengan galat relatif sekitar 0,095% berdasarkan hasil sebelum pembulatan. Sesuaikan presisi akhir dengan ketidakpastian pengukuran.
+
+**M2. Tujuan, Data Pengamatan dan Kesimpulan — Variasi panjang tidak mendukung pengujian hubungan**
+- **Kutipan**: "Menyelidiki pengaruh panjang tali terhadap periode ayunan." · "\| Panjang tali \| t1 \| t2 \| t3 \| T rata-rata \|" · "\| 50 \| 1,42 \| 1,41 \| 1,43 \| 1,42 \|" · "Semakin panjang tali, semakin lama periode ayunan, seperti terlihat pada Gambar 1." · [Absen di Draf] — data pengamatan pada panjang tali lain; seharusnya di Data Pengamatan · [Absen di Draf] — Gambar 1; seharusnya di Data Pengamatan atau Analisis
+- **Masalah**: Tabel hanya menyajikan satu nilai panjang dengan tiga ulangan waktu. Pengulangan pada panjang yang sama tidak menghasilkan variasi variabel bebas. Gambar 1 tidak ada pada teks yang diserahkan, lampirkan bila ada di berkas asli atau tambahkan bila belum dibuat.
+- **Mengapa Penting**: Hubungan \(T\propto\sqrt L\) merupakan prediksi teori yang belum dapat diverifikasi dari data yang disajikan. Tujuan kedua belum terjawab secara eksperimental.
+- **Perbaikan Konkret**: Jika modul dan waktu memungkinkan, gunakan sedikitnya lima variasi panjang dengan pengulangan pada setiap panjang. Sajikan tabel \(L\), rerata \(T\), \(T^2\) dan ketidakpastiannya. Buat grafik \(T^2\) terhadap \(L\) dalam SI, lakukan regresi linear dan bandingkan gradien dengan \(4\pi^2/g\). Jika modul hanya mengizinkan satu panjang, sesuaikan tujuan dengan batas tersebut dan nyatakan hubungan panjang–periode sebagai prediksi teori.
+
+**M3. Data Pengamatan dan Analisis — Satuan dan ketidakpastian pengukuran**
+- **Kutipan**: "\| Panjang tali \| t1 \| t2 \| t3 \| T rata-rata \|" · "\| 50 \| 1,42 \| 1,41 \| 1,43 \| 1,42 \|" · [Absen di Draf] — satuan panjang dan waktu; seharusnya di Data Pengamatan · [Absen di Draf] — resolusi penggaris dan stopwatch; seharusnya di Alat dan Bahan · [Absen di Draf] — analisis ketidakpastian panjang, periode dan gravitasi; seharusnya di Pengolahan Data atau Analisis
+- **Masalah**: Satuan dan resolusi alat tidak dilaporkan. Dengan asumsi waktu dalam sekon, rerata yang tercantum dapat diperiksa:
+
+  \[
+  \bar T=\frac{1,42+1,41+1,43}{3}
+  =\frac{4,26}{3}=1,42\ \text{s}
+  \]
+
+  Simpangan baku sampel dari tiga ulangan:
+
+  \[
+  s_T=\sqrt{\frac{0^2+(-0,01)^2+(0,01)^2}{3-1}}
+  =0,01\ \text{s}
+  \]
+
+  Ketidakpastian baku tipe A rerata:
+
+  \[
+  u_A(\bar T)=\frac{0,01}{\sqrt3}
+  \approx0,00577\ \text{s}
+  \]
+
+  Nilai tersebut hanya menggambarkan komponen ketidakpastian dari pengulangan.
+- **Mengapa Penting**: Galat relatif terhadap acuan tidak menggantikan ketidakpastian pengukuran. Kedekatan hasil dengan acuan belum cukup untuk menyatakan tingkat ketelitian eksperimen.
+- **Perbaikan Konkret**: Cantumkan satuan pada setiap kolom tabel dan resolusi aktual alat. Hitung ketidakpastian panjang serta periode dengan mempertimbangkan pengulangan, resolusi dan sumber ketidakpastian lain yang relevan. Untuk besaran masukan yang independen, gunakan propagasi:
+
+  \[
+  u(g)=g\sqrt{
+  \left(\frac{u(L)}{L}\right)^2+
+  \left(\frac{2u(T)}{T}\right)^2}
+  \]
+
+  Laporkan hasil sebagai \(g\pm u(g)\) dalam m/s² dan jelaskan dasar estimasi setiap komponennya.
+
+**M4. Dasar Teori dan Prosedur — Asumsi model dan pengukuran periode**
+- **Kutipan**: "T = 2π √(L/g)" · "Bandul disimpangkan lalu dilepaskan." · "Waktu untuk satu kali ayunan diukur menggunakan stopwatch." · "Percobaan diulang 3 kali." · [Absen di Draf] — syarat pendekatan sudut kecil; seharusnya di Dasar Teori · [Absen di Draf] — sudut awal, cara pelepasan, titik pengukuran panjang efektif dan definisi satu siklus penuh; seharusnya di Prosedur
+- **Masalah**: Kesesuaian prosedur dengan pendekatan sudut kecil belum dapat diverifikasi. Pengukuran satu ayunan menggunakan stopwatch juga rentan terhadap pengaruh waktu reaksi jika dioperasikan secara manual.
+- **Mengapa Penting**: Sudut awal yang besar, panjang efektif yang keliru dan penentuan awal–akhir siklus yang tidak konsisten dapat memengaruhi estimasi gravitasi. Karena \(g\propto T^{-2}\), kesalahan relatif kecil pada periode dapat menghasilkan kesalahan relatif sekitar dua kali lipat pada gravitasi.
+- **Perbaikan Konkret**: Dokumentasikan sudut awal aktual, pelepasan tanpa dorongan jika memang dilakukan, serta pengukuran panjang dari titik tumpu hingga pusat massa beban. Definisikan satu siklus sebagai kembalinya bandul ke posisi dan arah gerak semula. Jika pengukuran dapat diulang dengan stopwatch manual, ukur waktu total 10–20 siklus penuh per ulangan, kemudian hitung \(T=t_{\text{total}}/N\). Jika tidak dapat diulang, pertahankan prosedur aktual dan bahas keterbatasannya tanpa mengarang kondisi eksperimen.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+| ID | Kutipan dari Draf | Masalah | Usulan Pelunakan / Bukti yang Dibutuhkan |
+| :-- | :-- | :-- | :-- |
+| O1 | "Nilai g yang diperoleh adalah 9,95 m/s² dengan galat hanya 0,5% sehingga percobaan ini membuktikan bahwa teori bandul sederhana benar sempurna." | Angka gravitasi dan galat tidak konsisten, lihat M1. Klaim kebenaran sempurna melampaui kemampuan pengukuran dengan ketidakpastian yang belum dilaporkan, lihat M3. | *Dengan asumsi panjang 0,50 m dan periode rata-rata 1,42 s, diperoleh estimasi gravitasi sebesar 9,79 m/s². Kesesuaiannya dengan nilai acuan perlu dinilai berdasarkan ketidakpastian pengukuran.* |
+| O2 | "Semakin panjang tali, semakin lama periode ayunan, seperti terlihat pada Gambar 1." | Hubungan tersebut tidak dapat disimpulkan secara empiris dari satu panjang tali, lihat M2. | *Berdasarkan teori bandul sederhana, periode bertambah sebanding dengan akar kuadrat panjang efektif. Data pada satu panjang belum cukup untuk menguji hubungan tersebut.* |
+| O3 | "Perbedaan hasil disebabkan oleh human error." · [Absen di Draf] — pengujian atau estimasi kontribusi penyebab selisih; seharusnya di Analisis | Atribusi sebab tunggal tidak didukung bukti yang membedakan kesalahan penghitungan, waktu reaksi, pengukuran panjang dan penyimpangan dari asumsi model. | *Selisih terhadap nilai acuan dapat dipengaruhi oleh waktu reaksi pengamat, ketidakpastian panjang efektif dan amplitudo awal. Kontribusi masing-masing faktor belum dapat ditentukan dari data yang tersedia.* |
+
+## 4. Masalah Minor
+
+- **m1. Pengolahan Data** — "Nilai g acuan adalah 9,78 m/s²." · [Absen di Draf] — sumber dan dasar pemilihan nilai gravitasi acuan; seharusnya di Dasar Teori atau Pengolahan Data → Cantumkan sumber nilai acuan, misalnya modul praktikum yang benar-benar digunakan, dan jelaskan relevansinya terhadap lokasi laboratorium. Nilai tersebut perlu verifikasi ke sumber primer.
+- **m2. Dasar Teori dan Data Pengamatan** — "T = 2π √(L/g)" · "\| Panjang tali \| t1 \| t2 \| t3 \| T rata-rata \|" → Bedakan notasi waktu total \(t\), periode tiap ulangan \(T_i\) dan periode rata-rata \(\bar T\). Jika setiap pengamatan memang mencakup satu siklus penuh, gunakan \(T_1\), \(T_2\), \(T_3\) dan \(\bar T\) pada tabel.
+
+## 5. Checklist Revisi
+
+- [ ] **M1 (O1)** — Konfirmasi satuan, koreksi substitusi gravitasi dan galat relatif, lalu hapus klaim pembuktian sempurna dengan mempertimbangkan ketidakpastian pada M3.
+- [ ] **M2 (O2)** — Lengkapi variasi panjang, tabel dan Gambar 1 beserta regresi atau batasi tujuan dan kesimpulan sesuai cakupan data.
+- [ ] **M3** — Cantumkan satuan dan resolusi alat, hitung ketidakpastian periode serta panjang, kemudian propagasikan ke gravitasi.
+- [ ] **M4** — Dokumentasikan sudut awal, panjang efektif, pelepasan dan definisi siklus. Gunakan pengukuran beberapa siklus jika pengulangan memungkinkan.
+- [ ] **O3** — Ubah atribusi kesalahan manusia menjadi pembahasan kemungkinan sumber selisih sesuai bukti.
+- [ ] **m1** — Cantumkan sumber dan dasar pemilihan gravitasi acuan 9,78 m/s².
+- [ ] **m2** — Seragamkan notasi waktu, periode tiap ulangan dan periode rata-rata.

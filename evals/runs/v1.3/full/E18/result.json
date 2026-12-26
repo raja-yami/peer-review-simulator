@@ -1,0 +1,14 @@
+[
+  {
+    "exit": 1,
+    "error": "{\"code\":\"FACT_VALUE\",\"id\":\"N\"}"
+  },
+  {
+    "exit": 1,
+    "error": "{\"code\":\"FACT_VALUE\",\"id\":\"E\"}"
+  },
+  {
+    "exit": 1,
+    "error": "{\"code\":\"ANCHOR_AMBIGUOUS\",\"id\":\"O2\"}"
+  }
+]

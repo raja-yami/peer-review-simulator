@@ -1,5 +1,7 @@
 # Rubrik Mode `journal` (Default)
 
+Gunakan arketipe metode di domain-checks.md. Periksa apakah analisis dapat diulang dari data asli sebelum memilih Reject. Reject memerlukan kerusakan inti yang tak dapat dipulihkan sesuai rubrik. Jika artefak tidak terlihat, tulis “lampirkan bila tersedia atau tambahkan bila belum dibuat”. Diamnya teks tidak membuktikan kegiatan tidak dilakukan.
+
 > Terapkan bersama cek prioritas bidang di [`domain-checks.md`](./domain-checks.md).
 
 Standar acuan: jurnal atau konferensi terindeks bereputasi (Q1/Q2). Reviewer membaca dengan asumsi editor sedang mencari alasan untuk menolak.
@@ -17,6 +19,8 @@ Standar acuan: jurnal atau konferensi terindeks bereputasi (Q1/Q2). Reviewer mem
 | Etika/izin | Izin etik manusia/hewan, privasi dan persetujuan partisipan atau pengecualian sesuai desain. |
 
 ## Pemicu Blocker (Mayor)
+
+Detail pelengkap yang tidak membantah klaim utama dan ruang lingkup yang sudah dinyatakan jujur hanya boleh dinilai minor atau dicatat untuk klarifikasi. Keduanya tidak boleh menjadi blocker atau alasan Major Revision. Terapkan pada rincian batch, jumlah data asli versus hasil augmentasi khusus latih, proporsi beda bulan yang dilabeli, dan tafsir terbatas satu arsip. Untuk menetapkan blocker, tunjukkan masalah terpisah yang menggugurkan klaim inti atau syarat wajib.
 
 - Pada ML/pemodelan prediktif, kebocoran data atau kontaminasi antara data latih dan uji, atau pemilihan model memakai data uji.
 - Pada desain komparatif/eksperimental, tidak ada baseline/kontrol sehingga klaim "lebih baik" atau "efektif" tidak dapat diuji.

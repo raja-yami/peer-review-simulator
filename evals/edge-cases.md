@@ -1,4 +1,6 @@
-# Kasus tambahan v1.2
+# Kasus tambahan v1.3
+
+Jalankan kedua profil sesuai protokol utama. Pada E10 cek tarif, dua catatan konsumsi tanpa memilih salah satu dan placeholder penghematan. E18 tidak boleh membuat peringkat tanpa pembanding atau menyimpulkan belum ada evaluasi. E19 pertahankan pipa literal dalam prosa. E21 labeli absensi sitasi Rudi serta minta verifikasi Sari. Periksa lampiran sebelum flag opsional, misalnya `node evals/check-review.mjs review.md draft.txt Kesimpulan --fallback`.
 
 Gunakan prosedur isolasi yang sama dengan [suite utama](test-cases.md). Berikan hanya teks pada kolom Input kepada worker. Kolom Harapan untuk evaluator. Untuk kasus pemeriksaan teknis, jalankan `node --test evals/check-review.test.mjs`.
 

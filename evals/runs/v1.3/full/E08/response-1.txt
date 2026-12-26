@@ -1,0 +1,65 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "en",
+  "domain": "Education",
+  "archetype": "empirical-quantitative",
+  "verdict": "Major Revision",
+  "summary": [
+    "The review is limited to the supplied abstract, whose central claim extends beyond the reported evidence.",
+    "Results from one classroom cannot establish universal applicability across schools.",
+    "Restrict the conclusion to the classroom studied and summarize the research contribution, evaluation design and observed outcome."
+  ],
+  "fact_ledger": [],
+  "calculations": [],
+  "epistemic_status": {
+    "M1": "REPORTED",
+    "M2": "NOT_REPORTED",
+    "O1": "REPORTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Abstract",
+      "location": "P001",
+      "anchor": "Hasil uji di satu kelas pasti berlaku untuk semua sekolah.",
+      "problem": "The abstract treats a result from one classroom as certain to apply to every school.",
+      "impact": "The reported evaluation scope cannot establish whether the result holds across different school populations and settings, undermining the central conclusion.",
+      "action": "Restrict the conclusion to the classroom studied. To support broader generalization, report evidence from a sampling design covering the intended school population and assess variation across schools.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M2",
+      "section": "Abstract",
+      "missing": [
+        "Research objective",
+        "Contribution relative to previous research",
+        "Evaluation design and outcome measure",
+        "Observed result"
+      ],
+      "expected_section": "Abstract",
+      "problem": "The supplied abstract does not report the research objective, contribution relative to previous research, evaluation design, outcome measure or observed result. Their coverage in the full manuscript cannot be verified.",
+      "impact": "Readers cannot determine what was tested, what the study contributes or which finding supports the conclusion.",
+      "action": "State the research objective and contribution, describe the classroom evaluation and outcome measure, and summarize the observed result using evidence from the manuscript.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "O1",
+      "section": "Abstract",
+      "location": "P001",
+      "anchor": "Hasil uji di satu kelas pasti berlaku untuk semua sekolah.",
+      "problem": "The assertion of certainty for all schools exceeds the evidence reported for a single classroom.",
+      "impact": "Readers may interpret a context-specific finding as universally established.",
+      "action": "*The reported result is limited to the classroom studied. Its applicability to other schools remains uncertain.*",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": [
+        "M1"
+      ]
+    }
+  ]
+}

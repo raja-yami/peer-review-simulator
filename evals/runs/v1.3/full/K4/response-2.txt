@@ -1,0 +1,388 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "Kimia pangan dan kinetika degradasi",
+  "archetype": "stem-experimental",
+  "verdict": "Minor Revision",
+  "summary": [
+    "Hasil utama konsisten secara numerik dan kesimpulan telah dibatasi pada kondisi penelitian, tetapi pelaporan analisis statistik serta parameter kinetika masih memerlukan klarifikasi.",
+    "Perhitungan ulang mendukung rasio konstanta laju, waktu paruh, dan retensi yang dilaporkan, sedangkan penanganan ketergantungan pengamatan dari batch yang sama belum dapat diverifikasi.",
+    "Naskah dapat dipertimbangkan untuk diterima setelah struktur analisis statistik didokumentasikan, dasar perhitungan parameter turunan dijelaskan, dan rujukan gambar serta notasi satuan dibenahi."
+  ],
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "location": "P009",
+      "anchor": "3",
+      "value": "3",
+      "unit": "batch",
+      "compare_key": {
+        "variable": "jumlah ulangan biologis",
+        "entity": "jus jeruk siam",
+        "time": null,
+        "scenario": "seluruh perlakuan",
+        "basis": "batch panen berbeda",
+        "role": "ukuran sampel"
+      }
+    },
+    {
+      "id": "F2",
+      "location": "P003",
+      "anchor": "9 hari",
+      "value": "9",
+      "unit": "hari",
+      "compare_key": {
+        "variable": "durasi penyimpanan",
+        "entity": "jus jeruk siam",
+        "time": "akhir penyimpanan",
+        "scenario": "seluruh suhu",
+        "basis": null,
+        "role": "durasi"
+      }
+    },
+    {
+      "id": "F3",
+      "location": "P017",
+      "anchor": "48,6 ± 1,2 mg/100 mL",
+      "value": "48.6",
+      "unit": "mg/100 mL",
+      "compare_key": {
+        "variable": "kadar asam askorbat",
+        "entity": "jus jeruk siam",
+        "time": "hari ke-0",
+        "scenario": "awal penyimpanan",
+        "basis": "100 mL jus",
+        "role": "rerata"
+      }
+    },
+    {
+      "id": "F4",
+      "location": "T001",
+      "anchor": "0,011 ± 0,002",
+      "value": "0.011",
+      "unit": "hari⁻¹",
+      "compare_key": {
+        "variable": "konstanta laju degradasi",
+        "entity": "asam askorbat",
+        "time": "hari ke-0 sampai ke-9",
+        "scenario": "4 °C",
+        "basis": "ulangan biologis",
+        "role": "rerata"
+      }
+    },
+    {
+      "id": "F5",
+      "location": "T001",
+      "anchor": "0,038 ± 0,004",
+      "value": "0.038",
+      "unit": "hari⁻¹",
+      "compare_key": {
+        "variable": "konstanta laju degradasi",
+        "entity": "asam askorbat",
+        "time": "hari ke-0 sampai ke-9",
+        "scenario": "25 °C",
+        "basis": "ulangan biologis",
+        "role": "rerata"
+      }
+    },
+    {
+      "id": "F6",
+      "location": "T001",
+      "anchor": "0,082 ± 0,006",
+      "value": "0.082",
+      "unit": "hari⁻¹",
+      "compare_key": {
+        "variable": "konstanta laju degradasi",
+        "entity": "asam askorbat",
+        "time": "hari ke-0 sampai ke-9",
+        "scenario": "35 °C",
+        "basis": "ulangan biologis",
+        "role": "rerata"
+      }
+    },
+    {
+      "id": "F7",
+      "location": "T001",
+      "anchor": "63,0",
+      "value": "63.0",
+      "unit": "hari",
+      "compare_key": {
+        "variable": "waktu paruh",
+        "entity": "asam askorbat",
+        "time": null,
+        "scenario": "4 °C",
+        "basis": "model orde pertama",
+        "role": "estimasi"
+      }
+    },
+    {
+      "id": "F8",
+      "location": "T001",
+      "anchor": "18,2",
+      "value": "18.2",
+      "unit": "hari",
+      "compare_key": {
+        "variable": "waktu paruh",
+        "entity": "asam askorbat",
+        "time": null,
+        "scenario": "25 °C",
+        "basis": "model orde pertama",
+        "role": "estimasi"
+      }
+    },
+    {
+      "id": "F9",
+      "location": "T001",
+      "anchor": "8,5",
+      "value": "8.5",
+      "unit": "hari",
+      "compare_key": {
+        "variable": "waktu paruh",
+        "entity": "asam askorbat",
+        "time": null,
+        "scenario": "35 °C",
+        "basis": "model orde pertama",
+        "role": "estimasi"
+      }
+    },
+    {
+      "id": "F10",
+      "location": "T001",
+      "anchor": "90,6 ± 1,4",
+      "value": "90.6",
+      "unit": "%",
+      "compare_key": {
+        "variable": "retensi asam askorbat",
+        "entity": "jus jeruk siam",
+        "time": "hari ke-9",
+        "scenario": "4 °C",
+        "basis": "kadar awal",
+        "role": "rerata"
+      }
+    },
+    {
+      "id": "F11",
+      "location": "T001",
+      "anchor": "71,0 ± 2,1",
+      "value": "71.0",
+      "unit": "%",
+      "compare_key": {
+        "variable": "retensi asam askorbat",
+        "entity": "jus jeruk siam",
+        "time": "hari ke-9",
+        "scenario": "25 °C",
+        "basis": "kadar awal",
+        "role": "rerata"
+      }
+    },
+    {
+      "id": "F12",
+      "location": "T001",
+      "anchor": "47,8 ± 2,6",
+      "value": "47.8",
+      "unit": "%",
+      "compare_key": {
+        "variable": "retensi asam askorbat",
+        "entity": "jus jeruk siam",
+        "time": "hari ke-9",
+        "scenario": "35 °C",
+        "basis": "kadar awal",
+        "role": "rerata"
+      }
+    },
+    {
+      "id": "F13",
+      "location": "P022",
+      "anchor": "7,5 kali",
+      "value": "7.5",
+      "unit": "kali",
+      "compare_key": {
+        "variable": "rasio konstanta laju",
+        "entity": "asam askorbat",
+        "time": "hari ke-0 sampai ke-9",
+        "scenario": "35 °C terhadap 4 °C",
+        "basis": "konstanta laju pada 4 °C",
+        "role": "rasio"
+      }
+    },
+    {
+      "id": "F14",
+      "location": "P019",
+      "anchor": "23,2 ± 1,3 mg/100ml",
+      "value": "23.2",
+      "unit": "mg/100 mL",
+      "compare_key": {
+        "variable": "kadar asam askorbat",
+        "entity": "jus jeruk siam",
+        "time": "hari ke-9",
+        "scenario": "35 °C",
+        "basis": "100 mL jus",
+        "role": "rerata"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "id": "C1",
+      "expr": "F6/F4",
+      "reported": "7.5",
+      "decimals": 1,
+      "unit": "kali",
+      "source_fact_id": "F13"
+    },
+    {
+      "id": "C2",
+      "expr": "ln(2)/F4",
+      "reported": "63.0",
+      "decimals": 1,
+      "unit": "hari",
+      "source_fact_id": "F7"
+    },
+    {
+      "id": "C3",
+      "expr": "ln(2)/F5",
+      "reported": "18.2",
+      "decimals": 1,
+      "unit": "hari",
+      "source_fact_id": "F8"
+    },
+    {
+      "id": "C4",
+      "expr": "ln(2)/F6",
+      "reported": "8.5",
+      "decimals": 1,
+      "unit": "hari",
+      "source_fact_id": "F9"
+    },
+    {
+      "id": "C5",
+      "expr": "100*exp(-F4*F2)",
+      "reported": "90.6",
+      "decimals": 1,
+      "unit": "%",
+      "source_fact_id": "F10"
+    },
+    {
+      "id": "C6",
+      "expr": "100*exp(-F5*F2)",
+      "reported": "71.0",
+      "decimals": 1,
+      "unit": "%",
+      "source_fact_id": "F11"
+    },
+    {
+      "id": "C7",
+      "expr": "100*exp(-F6*F2)",
+      "reported": "47.8",
+      "decimals": 1,
+      "unit": "%",
+      "source_fact_id": "F12"
+    },
+    {
+      "id": "C8",
+      "expr": "100*F14/F3",
+      "reported": "47.7",
+      "decimals": 1,
+      "unit": "%"
+    }
+  ],
+  "epistemic_status": {
+    "m1": "NOT_REPORTED",
+    "m2": "NOT_REPORTED",
+    "m3": "REPORTED",
+    "m4": "REPORTED"
+  },
+  "findings": [
+    {
+      "id": "m1",
+      "section": "2.2 Penyimpanan dan 2.4 Analisis Data",
+      "location": "P015",
+      "anchor": "Pengaruh suhu, waktu, dan interaksinya diuji dengan ANOVA dua arah, diikuti uji Tukey HSD (α = 0,05).",
+      "missing": [
+        "penanganan ketergantungan pengamatan yang berasal dari batch panen yang sama dalam model statistik",
+        "spesifikasi model dan struktur galat untuk pengujian suhu, waktu, dan interaksinya"
+      ],
+      "expected_section": "2.4 Analisis Data",
+      "problem": "Botol berbeda digunakan pada setiap titik waktu, tetapi setiap batch menyumbang sampel untuk beberapa suhu dan waktu. Penanganan keterkaitan tersebut dalam ANOVA tidak dilaporkan. Derajat bebas yang dilaporkan belum cukup untuk memastikan struktur model yang digunakan.",
+      "impact": "Variasi antarbatch dapat memengaruhi galat baku dan hasil pengujian signifikansi. Besarnya pengaruh terhadap inferensi belum dapat diverifikasi dari ringkasan hasil.",
+      "action": "Cantumkan formula model R, unit eksperimen, perlakuan terhadap batch, dan dasar perhitungan derajat bebas. Jika model semula mengasumsikan seluruh botol independen, lakukan analisis sensitivitas dengan batch sebagai blok atau efek acak yang sesuai desain, lalu laporkan apakah simpulan uji suhu dan perbandingan antarsuhu berubah.",
+      "fact_ids": [
+        "F1"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "m2",
+      "section": "2.4 Analisis Data dan Tabel 1",
+      "location": "T001",
+      "anchor": "| Suhu (°C) | k (hari⁻¹) | t½ (hari) | Retensi hari ke-9 (%) | R² |",
+      "missing": [
+        "rumus dan urutan agregasi waktu paruh per ulangan biologis atau dari rerata konstanta laju",
+        "dasar retensi hari ke-9 sebagai hasil pengamatan atau prediksi model",
+        "cara memperoleh simpangan baku retensi dan ringkasan R²",
+        "keterangan mengenai parameter yang disajikan tanpa simpangan baku"
+      ],
+      "expected_section": "2.4 Analisis Data dan catatan Tabel 1",
+      "problem": "Dengan satuan sesuai header tabel, waktu paruh hasil ln(2)/k dan retensi model sebesar 100 exp(−kt) konsisten dengan angka yang disajikan. Rasio rerata kadar akhir terhadap awal pada 35 °C menghasilkan 47,7%, sedangkan tabel melaporkan 47,8%. Selisih kecil ini dapat timbul dari pembulatan atau urutan agregasi. Dasar perhitungan dan cakupan label rerata ± SD belum dapat diverifikasi untuk setiap kolom.",
+      "impact": "Pembaca belum dapat membedakan retensi teramati dari prediksi model atau mereproduksi ringkasan ketidakpastiannya. Waktu paruh pada suhu rendah juga melampaui masa pengamatan sehingga perlu dikenali sebagai ekstrapolasi model.",
+      "action": "Tuliskan rumus t½ = ln(2)/k dan rumus retensi yang benar-benar digunakan. Nyatakan apakah perhitungan dilakukan per batch sebelum agregasi, bagaimana SD dan R² diringkas, serta kolom mana yang berupa estimasi tunggal. Tandai waktu paruh yang melampaui masa pengamatan sebagai ekstrapolasi dengan asumsi kinetika orde pertama tetap berlaku. Pertahankan angka yang sesuai setelah memeriksa data tanpa pembulatan.",
+      "fact_ids": [
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14"
+      ],
+      "calculation_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8"
+      ],
+      "linked_major_ids": []
+    },
+    {
+      "id": "m3",
+      "section": "3. Hasil",
+      "location": "P019",
+      "anchor": "Kadar pada hari ke-9 untuk penyimpanan 35 °C adalah 23,2 ± 1,3 mg/100ml (Gambar 2).",
+      "problem": "Rujukan Gambar 2 tidak cocok dengan satu-satunya keterangan gambar yang tersedia, yaitu Gambar 1 tentang kurva ln(C/C₀). Gambar 2 tidak ada pada teks yang diserahkan. Nilai kadar akhir tetap tercantum langsung dalam teks.",
+      "impact": "Pembaca tidak dapat menelusuri rujukan visual untuk kadar akhir, meskipun pemeriksaan numerik hasil inti masih memungkinkan.",
+      "action": "Periksa penomoran dan isi gambar pada berkas asli. Jika Gambar 2 memang menyajikan kadar akhir, lampirkan bila ada di berkas asli atau tambahkan bila belum dibuat. Jika rujukan tersebut keliru, hapus atau arahkan ke gambar yang benar-benar memuat data terkait. Pastikan grafik Gambar 1 juga disertakan bersama keterangannya.",
+      "fact_ids": [
+        "F14"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "m4",
+      "section": "3. Hasil",
+      "location": "P019",
+      "anchor": "mg/100ml",
+      "problem": "Penulisan satuan kadar akhir berbeda dari notasi mg/100 mL yang digunakan untuk kadar awal.",
+      "impact": "Ketidakkonsistenan tipografi mengganggu keseragaman pelaporan satuan tanpa mengubah nilai konsentrasi.",
+      "action": "Seragamkan satuan menjadi mg/100 mL pada seluruh naskah dengan mempertahankan nilai dan simpangan baku yang dilaporkan.",
+      "fact_ids": [
+        "F3",
+        "F14"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    }
+  ]
+}

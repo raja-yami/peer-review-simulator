@@ -1,0 +1,26 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: thesis (final) · **Domain**: statistika deskriptif
+**Variable Ledger**: Jarak tiga rute = 1, 2, 9 km (Bab III, dasar perhitungan rerata dan median), n = 3 rute (Bab III), rerata = 4 km (Bab IV dan Bab V, sesuai hitung ulang), median = 2 km (hasil hitung reviewer, tidak dilaporkan dalam Bab IV dan Bab V).
+
+Skripsi belum menjawab RM 2 karena hasil perhitungan median tidak dilaporkan dalam pembahasan maupun kesimpulan. Rerata 4 km sesuai dengan data ketiga rute, dan data tersebut juga memungkinkan perhitungan median tanpa pengumpulan data baru. Vonis dapat naik menjadi Minor Revision setelah hasil median disajikan, perbedaannya dengan rerata dibahas, dan kedua RM dijawab dalam kesimpulan.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Bab IV dan Bab V — Ketuntasan jawaban rumusan masalah**
+- **Kutipan**: "RM 2 berapa mediannya?" · "Median melengkapi rerata saat jarak timpang." · "Sensus tiga rute sepanjang 1, 2, 9 km dari peta kampus." · "Hitung rerata dan nilai tengah terurut." · "Rerata 4 km karena rute ketiga panjang." · "Rerata tiga rute 4 km." · [Absen di Draf] — hasil perhitungan median; seharusnya di Bab IV · [Absen di Draf] — pembahasan perbedaan rerata dan median; seharusnya di Bab IV · [Absen di Draf] — jawaban RM 2 mengenai median; seharusnya di Bab V
+- **Masalah**: Metode mencakup dua ukuran pemusatan, tetapi hasil dan kesimpulan hanya melaporkan rerata. Hitung ulang rerata menghasilkan \(\bar{x}=(1+2+9)/3=12/3=4\) km. Untuk data terurut 1, 2, 9 km dengan \(n=3\), posisi median adalah \((n+1)/2=(3+1)/2=2\), sehingga median \(=x_{(2)}=2\) km. Selisih rerata dan median adalah \(4-2=2\) km.
+- **Mengapa Penting**: RM 2 tidak terjawab dan hubungan antara landasan teori Bab II dengan hasil empiris belum dibahas. Rerata saja tidak memperlihatkan seberapa jauh nilai tersebut berbeda dari jarak rute tengah.
+- **Perbaikan Konkret**: Sajikan data terurut dan perhitungan kedua ukuran pemusatan di Bab IV. Bahas bagaimana jarak rute ketiga sebesar 9 km menarik rerata ke atas, sedangkan median tetap ditentukan oleh pengamatan kedua. Cantumkan jawaban masing-masing RM di Bab V. *Berdasarkan sensus tiga rute kampus, rerata jarak adalah 4 km dan median jarak adalah 2 km. Rerata lebih tinggi daripada median karena pengaruh jarak rute ketiga sebesar 9 km.*
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+Tidak ada klaim yang melampaui bukti.
+
+## 4. Masalah Minor
+
+- **m1. Bab I — Redaksi rumusan masalah** — "Tujuan dan RM 1 berapa rerata jarak, RM 2 berapa mediannya?" → Tujuan dan kedua pertanyaan penelitian digabung dalam satu kalimat sehingga objek penelitian kurang eksplisit. Pisahkan tujuan penelitian dari kedua RM dan sebutkan cakupan tiga rute kampus pada masing-masing pertanyaan.
+
+## 5. Checklist Revisi
+
+- [ ] **M1** — Sajikan perhitungan median 2 km di Bab IV, bahas selisihnya dengan rerata 4 km, dan jawab kedua RM secara eksplisit di Bab V.
+- [ ] **m1** — Pisahkan tujuan penelitian, RM 1, dan RM 2 serta nyatakan objek penelitian secara eksplisit.

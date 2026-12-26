@@ -1,0 +1,61 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "transportasi publik",
+  "archetype": "empirical-quantitative",
+  "verdict": "Minor Revision",
+  "summary": [
+    "Penilaian terbatas pada abstrak yang diserahkan, dengan kekurangan utama pada pelaporan cakupan pengamatan.",
+    "Median waktu tunggu dibatasi pada satu halte dan hari Senin, tetapi jumlah pengamatan serta rentang waktu pencatatan tidak dilaporkan.",
+    "Cantumkan jumlah pengamatan dan periode pencatatan agar pembaca dapat menilai dasar median yang dilaporkan."
+  ],
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "location": "P001",
+      "anchor": "8 menit",
+      "value": "8",
+      "unit": "menit",
+      "compare_key": {
+        "variable": "waktu tunggu",
+        "entity": "satu halte",
+        "time": "Senin",
+        "scenario": null,
+        "basis": null,
+        "role": "median"
+      }
+    }
+  ],
+  "calculations": [],
+  "epistemic_status": {
+    "m1": "NOT_REPORTED"
+  },
+  "findings": [
+    {
+      "id": "m1",
+      "section": "Abstrak",
+      "location": "P001",
+      "anchor": "Median waktu tunggu pada Senin adalah 8 menit.",
+      "missing": [
+        "jumlah pengamatan yang mendasari median",
+        "rentang waktu pencatatan pada hari Senin"
+      ],
+      "expected_section": "Abstrak",
+      "problem": "Jumlah pengamatan yang mendasari median dan rentang waktu pencatatan pada hari Senin tidak dilaporkan.",
+      "impact": "Pembaca belum dapat menilai berapa banyak pengamatan yang diringkas atau apakah median tersebut mewakili jam tertentu saja.",
+      "action": "Tambahkan jumlah pengamatan yang digunakan untuk menghitung median serta jam mulai dan selesai pencatatan sesuai catatan lapangan. Pertahankan batas hasil pada halte dan periode yang diamati.",
+      "fact_ids": [
+        "F1"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    }
+  ],
+  "appendices": [
+    {
+      "name": "Abstrak",
+      "text": "We recorded waiting times at one bus stop. The median waiting time on Monday was 8 minutes."
+    }
+  ]
+}

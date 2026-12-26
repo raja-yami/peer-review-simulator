@@ -1,5 +1,16 @@
 # Cek Sadar-Domain (Berlaku untuk Semua Mode)
 
+Bandingkan hanya populasi, waktu, tahap pemrosesan dan basis yang sepadan. Rincian pelengkap serta batas interpretasi yang sudah dinyatakan secara jujur cukup dicatat sebagai klarifikasi atau minor jika klaim utama tetap didukung.
+
+Pilih metode primer dan satu pemeriksaan tambahan untuk metode campuran. Mode menentukan ambang akademik. Gunakan batas empiris hanya jika sumber, konteks, basis dan unit cocok. Minta verifikasi untuk nilai di luar rentang.
+
+| Arketipe | Pemeriksaan |
+| --- | --- |
+| stem-experimental | Rekonstruksi pengukuran, kalibrasi, konversi satuan, replikasi dan ketidakpastian. Bedakan pembulatan dari konflik. |
+| computational-ml | Telusuri populasi asli, pembagian latih/validasi/uji dan kebocoran akibat augmentasi atau pemilihan model. |
+| empirical-quantitative | Uji sampling, denominator, waktu pengukuran dan perancu sebelum menafsirkan asosiasi sebagai kausalitas. |
+| qualitative-humanities | Lakukan kritik sumber, cek transkripsi dan konteks arsip, refleksivitas, kasus penyangkal dan batas interpretasi tanpa mewajibkan statistik. |
+
 Gabungkan baris relevan sesuai desain. Di luar daftar gunakan empat alur umum di [SKILL.md](../SKILL.md).
 
 | Domain | Cek prioritas |
