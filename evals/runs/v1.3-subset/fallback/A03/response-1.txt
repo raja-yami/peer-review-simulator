@@ -1,0 +1,32 @@
+## 1. Vonis Editorial
+**Vonis**: Major Revision · **Mode**: journal · **Domain**: pembelajaran mesin
+**Variable Ledger**: Populasi asli = 5.000 citra (Abstrak) dan 4.200 citra (Metode), keduanya berbasis citra asli sebelum augmentasi dan digunakan untuk memeriksa konsistensi ukuran dataset serta dasar pembagian data.
+
+Pada cuplikan Abstrak dan Metode yang diserahkan, jumlah populasi asli bertentangan dan urutan augmentasi berisiko menyebabkan kebocoran data. Selisih populasi mencapai 800 citra, sementara independensi data latih dan uji belum dapat diverifikasi. Vonis dapat naik ke Minor Revision jika inventaris citra asli direkonsiliasi dan evaluasi diulang menggunakan pembagian data sebelum augmentasi.
+
+## 2. Masalah Mayor (Blocker)
+
+**M1. Metode — Risiko kebocoran data**
+- **Kutipan**: "Split setelah augmentasi seluruh citra."
+- **Masalah**: Augmentasi dilakukan sebelum pembagian data sehingga citra asli dan turunannya berpotensi tersebar di subset berbeda. Keberadaan tumpang tindih aktual belum dapat diverifikasi.
+- **Mengapa Penting**: Kemiripan antara citra latih dan uji dapat menghasilkan estimasi kinerja yang terlalu optimistis dan mengganggu validitas evaluasi generalisasi.
+- **Perbaikan Konkret**: Pulihkan inventaris citra asli dan bagi menjadi subset latih, validasi, serta uji sebelum augmentasi. Gunakan pengelompokan berdasarkan subjek atau sumber bila relevan. Terapkan augmentasi hanya pada data latih, gunakan validasi untuk pemilihan model, lalu latih dan uji ulang model beserta pembanding bila ada. Sertakan daftar ID tiap subset dan hasil pemeriksaan tumpang tindih.
+
+**M2. Abstrak dan Metode — Konflik ukuran populasi**
+- **Kutipan**: "Populasi asli 5.000 citra." · "Populasi asli 4.200 citra."
+- **Masalah**: Kedua bagian menyatakan ukuran populasi asli dengan basis yang sama, tetapi menghasilkan selisih absolut sebesar |5.000 − 4.200| = 800 citra. Jumlah yang benar belum dapat ditentukan dari cuplikan.
+- **Mengapa Penting**: Konflik ini mengaburkan jumlah observasi independen dan dasar perhitungan ukuran setiap subset.
+- **Perbaikan Konkret**: Cocokkan kedua angka dengan inventaris citra asli, catatan eksklusi dan hasil deduplikasi. Sajikan tabel alur jumlah citra sejak pengumpulan hingga pembagian data. Jika kedua angka mewakili tahap berbeda, beri label tahap masing-masing dan selaraskan Abstrak dengan Metode.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+Tidak ada klaim yang melampaui bukti.
+
+## 4. Masalah Minor
+
+Tidak ada masalah minor.
+
+## 5. Checklist Revisi
+
+- [ ] **M1** — Bagi citra asli sebelum augmentasi, dokumentasikan independensi subset, lalu ulangi pelatihan dan evaluasi.
+- [ ] **M2** — Rekonsiliasi selisih 800 citra berdasarkan inventaris asli dan selaraskan jumlah populasi di seluruh bagian.

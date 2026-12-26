@@ -1,0 +1,19 @@
+## 1. Vonis Editorial
+**Vonis**: Minor Revision · **Mode**: journal · **Domain**: epidemiologi
+**Variable Ledger**: Responden sakit pada Mei = 20 dari 80 responden (25%, Hasil), digunakan sebagai pembanding temporal; proporsi sakit pada Juni = 40% (Tindak lanjut), pembilang dan penyebut Juni tidak dilaporkan; interpretasi dibatasi pada asosiasi.
+
+Penilaian terbatas pada cuplikan Hasil dan Tindak lanjut, dengan kekurangan pelaporan pada proporsi Juni. Proporsi Mei sesuai dengan perhitungan 20/80 × 100% = 25%, sedangkan perbedaan proporsi antarbulan tidak menunjukkan kontradiksi internal. Cantumkan basis perhitungan Juni dan identifikasi hubungan yang dimaksud agar interpretasi dapat ditelusuri.
+
+## 2. Masalah Mayor (Blocker)
+Tidak ada blocker.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+Tidak ada klaim yang melampaui bukti.
+
+## 4. Masalah Minor
+- **m1. Tindak lanjut** — "Pada Juni proporsinya 40%." · [Absen di Draf] — jumlah responden sakit dan jumlah responden yang diamati pada Juni; seharusnya di Tindak lanjut → Proporsi Juni belum dapat dihitung ulang. Cantumkan pembilang dan penyebut aktual serta nyatakan apakah responden Juni merupakan kelompok yang sama dengan responden Mei.
+- **m2. Tindak lanjut** — "Hubungan ini hanya asosiasi." → Rujukan kata *ini* kurang spesifik. Sebutkan variabel yang dimaksud dan pertahankan batas interpretasi nonkausal. Jika analisis hanya deskriptif, cukup laporkan perbedaan proporsi yang diamati antarbulan.
+
+## 5. Checklist Revisi
+- [ ] **m1** — Laporkan pembilang, penyebut, dan kesetaraan kelompok responden antarbulan.
+- [ ] **m2** — Identifikasi variabel yang berasosiasi atau gunakan deskripsi proporsi sesuai analisis yang dilakukan.

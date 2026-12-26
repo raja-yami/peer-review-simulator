@@ -1,0 +1,44 @@
+## 1. Vonis Editorial
+**Vonis**: Minor Revision · **Mode**: journal · **Domain**: kimia pangan dan kinetika degradasi
+**Variable Ledger**: C₀ = 48,6 ± 1,2 mg/100 mL (Hasil, basis perhitungan retensi) · n = 3 batch biologis dengan titrasi duplo (Metode) · t = 0, 3, 6, 9 hari (Abstrak) · suhu = 4, 25, 35 °C (Metode) · k = 0,011, 0,038, 0,082 hari⁻¹ (Tabel 1, digunakan untuk waktu paruh, retensi model dan rasio laju) · t½ = 63,0, 18,2, 8,5 hari (Tabel 1) · retensi hari ke-9 = 90,6%, 71,0%, 47,8% (Tabel 1) · R² = 0,97, 0,99, 0,98 (Tabel 1) · C₉ pada 35 °C = 23,2 ± 1,3 mg/100 mL (Hasil) · rasio k₃₅/k₄ = 7,5 (Pembahasan).
+
+Pelaporan struktur ANOVA dan dasar perhitungan parameter kinetika memerlukan penjelasan tambahan untuk memastikan interpretasi statistiknya tepat. Perhitungan ulang waktu paruh, retensi berdasarkan model, kadar akhir pada 35 °C dan rasio konstanta laju konsisten dengan angka yang dilaporkan dalam batas pembulatan. Naskah dapat mencapai Accept setelah struktur analisis statistik dikonfirmasi, klaim pendahuluan dilunakkan dan ketidaksesuaian pelaporan diperbaiki.
+
+## 2. Masalah Mayor (Blocker)
+
+Tidak ada blocker.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+
+| ID | Kutipan dari Draf | Masalah | Usulan Pelunakan / Bukti yang Dibutuhkan |
+| :-- | :-- | :-- | :-- |
+| O1 | "Sebagian besar studi kinetika pada jus jeruk menggunakan jus pasteurisasi komersial (Polydera dkk., 2003)" | Satu artikel komparatif belum cukup untuk mendukung klaim mengenai proporsi mayoritas penelitian dalam bidang tersebut. | *Penelitian terdahulu telah mengkaji kinetika kehilangan vitamin C pada jus jeruk yang dipasteurisasi (Polydera dkk., 2003).* Pertahankan klaim mayoritas hanya jika tersedia sintesis pustaka yang mendukungnya. |
+| O2 | "sementara jus segar tanpa pasteurisasi yang dijual pedagang kaki lima umumnya disimpan tanpa pendinginan konsisten." · [Absen di Draf] — sumber empiris mengenai praktik penyimpanan pedagang kaki lima; seharusnya di Pendahuluan | Frekuensi praktik penyimpanan tersebut belum dapat diverifikasi dari pustaka yang disajikan. | *Penyimpanan jus segar tanpa pendinginan yang konsisten dapat meningkatkan paparan terhadap suhu lingkungan.* Jika konteks pedagang dipertahankan, sertakan survei atau observasi yang relevan dengan wilayah penelitian. |
+
+## 4. Masalah Minor
+
+- **m1. Analisis Data dan Hasil** — "Buah jeruk siam diperoleh dari satu pemasok di Kabupaten Karo pada Juni 2024 dalam tiga batch panen berbeda (ulangan biologis, n = 3)." · "Pengaruh suhu, waktu, dan interaksinya diuji dengan ANOVA dua arah, diikuti uji Tukey HSD (α = 0,05)." · [Absen di Draf] — perlakuan faktor batch dan struktur ketergantungan antarobservasi; seharusnya di Analisis Data → Setiap batch menyumbang sampel pada beberapa kombinasi suhu dan waktu. Derajat bebas residual yang dilaporkan sesuai dengan ANOVA faktorial sederhana, yakni 3 × 4 × (3 − 1) = 24. Perlakuan terhadap korelasi dalam batch belum dapat diverifikasi. Cantumkan formula model R dan dasar asumsi independensi. Jika struktur batch belum diakomodasi, lakukan analisis sensitivitas menggunakan batch sebagai blok atau efek acak dan laporkan perubahan hasil inferensi.
+
+- **m2. Analisis Data dan Tabel 1** — "Konstanta laju (k) diperoleh dari regresi linear ln(C/C₀) terhadap waktu untuk setiap ulangan biologis, lalu dirata-ratakan." · [Absen di Draf] — definisi retensi observasional atau prediksi model, metode agregasi R² dan perlakuan intersep regresi; seharusnya di Analisis Data → Nyatakan apakah retensi dihitung dari pengamatan setiap batch atau diturunkan dari model. Dengan asumsi model orde pertama tanpa intersep bebas, R₉ = 100 exp(−9k) menghasilkan 90,57%, 71,04% dan 47,81%, konsisten dengan Tabel 1. Kesesuaian ini belum menentukan asal nilai retensi. Jelaskan pula apakah R² merupakan rerata regresi individual atau hasil regresi data gabungan.
+
+- **m3. Tabel 1 dan Pembahasan** — "Parameter kinetika degradasi asam askorbat (rerata ± SD, n = 3)" · "63,0" · "18,2" · "8,5" → Kolom waktu paruh tidak menampilkan SD meskipun judul tabel menyatakan rerata ± SD. Menggunakan t½ = ln(2)/k diperoleh 0,693147/0,011 = 63,01 hari, 0,693147/0,038 = 18,24 hari dan 0,693147/0,082 = 8,45 hari. Ketiganya konsisten dengan pembulatan tabel. Beri catatan bahwa waktu paruh dihitung dari k rerata jika memang demikian, serta tandai estimasi pada 4 dan 25 °C sebagai ekstrapolasi melampaui pengamatan sembilan hari.
+
+- **m4. Hasil dan Gambar** — "Kadar pada hari ke-9 untuk penyimpanan 35 °C adalah 23,2 ± 1,3 mg/100ml (Gambar 2)." · "**Gambar 1.** Kurva ln(C/C₀) terhadap waktu penyimpanan pada 4, 25, dan 35 °C." · [Absen di Draf] — visual Gambar 1 dan Gambar 2; seharusnya di Hasil → Kedua visual tidak ada pada teks yang diserahkan, lampirkan bila ada di berkas asli atau tambahkan bila belum dibuat. Periksa apakah rujukan Gambar 2 seharusnya mengarah ke Gambar 1 atau Tabel 1. Nilai akhir masih dapat diperiksa melalui 48,6 × (47,8/100) = 23,2308 ≈ 23,2 mg/100 mL, sehingga ketidaksesuaian rujukan ini tidak membatalkan hasil utama.
+
+- **m5. Abstrak dan Pembahasan** — "Dalam kondisi penelitian ini, laju degradasi pada 4 °C sekitar 7,5 kali lebih lambat dibanding 35 °C." · "Rasio konstanta laju antara 35 dan 4 °C adalah 7,5" → Rasio k₃₅/k₄ = 0,082/0,011 = 7,4545 ≈ 7,5. Gunakan arah perbandingan yang sama dengan Kesimpulan untuk menghindari ambiguitas ungkapan kelipatan. *Dalam kondisi penelitian ini, konstanta laju degradasi pada 35 °C sekitar 7,5 kali nilai pada 4 °C.*
+
+- **m6. Pembahasan** — "Nilai k pada 25 °C berada dalam rentang yang dilaporkan untuk jus jeruk pasteurisasi pada suhu serupa (Polydera dkk., 2003), meskipun perbandingan langsung terbatas oleh perbedaan perlakuan panas." → Kesesuaian rentang tersebut perlu verifikasi ke sumber primer. Cantumkan rentang k dari artikel rujukan, suhu pengujian dan satuannya setelah dikonfirmasi. Pertahankan pembatas mengenai perbedaan perlakuan panas.
+
+- **m7. Hasil** — "23,2 ± 1,3 mg/100ml" → Seragamkan notasi konsentrasi menjadi 23,2 ± 1,3 mg/100 mL sesuai bagian lainnya.
+
+## 5. Checklist Revisi
+
+- [ ] **O1** — Batasi klaim dominasi penelitian jus pasteurisasi sesuai cakupan pustaka yang tersedia.
+- [ ] **O2** — Sertakan bukti praktik penyimpanan pedagang kaki lima atau gunakan pernyataan bersyarat.
+- [ ] **m1** — Cantumkan formula ANOVA, perlakuan faktor batch dan hasil analisis sensitivitas bila diperlukan.
+- [ ] **m2** — Definisikan sumber retensi, agregasi R² dan perlakuan intersep regresi.
+- [ ] **m3** — Sesuaikan keterangan statistik Tabel 1 dan tandai waktu paruh hasil ekstrapolasi.
+- [ ] **m4** — Lengkapi visual yang dirujuk serta cocokkan nomor gambar dengan isi dan rujukan teks.
+- [ ] **m5** — Seragamkan arah perbandingan konstanta laju menjadi k₃₅/k₄ ≈ 7,5.
+- [ ] **m6** — Verifikasi rentang konstanta laju pembanding terhadap sumber primer dan cantumkan kondisi pengujiannya.
+- [ ] **m7** — Seragamkan satuan konsentrasi menjadi mg/100 mL.

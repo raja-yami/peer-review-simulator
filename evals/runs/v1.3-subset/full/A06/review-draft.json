@@ -1,0 +1,110 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "Epidemiologi",
+  "archetype": "empirical-quantitative",
+  "verdict": "Minor Revision",
+  "summary": [
+    "Penilaian terbatas pada cuplikan Hasil dan Tindak lanjut, dengan satu kekurangan pelaporan pada proporsi Juni.",
+    "Proporsi Mei sesuai dengan jumlah responden yang sakit, sedangkan proporsi Juni merujuk pada bulan berbeda dan tafsir hubungan sudah dibatasi pada asosiasi.",
+    "Cantumkan jumlah responden yang sakit dan jumlah responden yang dinilai pada Juni agar proporsinya dapat diverifikasi."
+  ],
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "location": "P002",
+      "anchor": "20",
+      "value": "20",
+      "unit": null,
+      "compare_key": {
+        "variable": "jumlah responden sakit",
+        "entity": "responden",
+        "time": "Mei",
+        "scenario": null,
+        "basis": "responden yang dinilai pada Mei",
+        "role": "numerator"
+      }
+    },
+    {
+      "id": "F2",
+      "location": "P002",
+      "anchor": "80 responden",
+      "value": "80",
+      "unit": "responden",
+      "compare_key": {
+        "variable": "jumlah responden yang dinilai",
+        "entity": "responden",
+        "time": "Mei",
+        "scenario": null,
+        "basis": "responden yang dinilai pada Mei",
+        "role": "denominator"
+      }
+    },
+    {
+      "id": "F3",
+      "location": "P002",
+      "anchor": "25%",
+      "value": "25",
+      "unit": "%",
+      "compare_key": {
+        "variable": "proporsi responden sakit",
+        "entity": "responden",
+        "time": "Mei",
+        "scenario": null,
+        "basis": "responden yang dinilai pada Mei",
+        "role": "proportion"
+      }
+    },
+    {
+      "id": "F4",
+      "location": "P004",
+      "anchor": "40%",
+      "value": "40",
+      "unit": "%",
+      "compare_key": {
+        "variable": "proporsi responden sakit",
+        "entity": "responden",
+        "time": "Juni",
+        "scenario": null,
+        "basis": null,
+        "role": "proportion"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "id": "C1",
+      "expr": "F1 / F2 * 100",
+      "reported": "25",
+      "decimals": 0,
+      "unit": "%",
+      "source_fact_id": "F3"
+    }
+  ],
+  "epistemic_status": {
+    "m1": "NOT_REPORTED"
+  },
+  "findings": [
+    {
+      "id": "m1",
+      "section": "Tindak lanjut",
+      "location": "P004",
+      "anchor": "Pada Juni proporsinya 40%.",
+      "missing": [
+        "jumlah responden yang sakit pada Juni",
+        "jumlah seluruh responden yang dinilai pada Juni"
+      ],
+      "expected_section": "Tindak lanjut",
+      "problem": "Pembilang dan penyebut proporsi Juni tidak dilaporkan dalam cuplikan.",
+      "impact": "Proporsi Juni belum dapat dihitung ulang karena jumlah responden yang dinilai pada Mei tidak dapat langsung digunakan sebagai penyebut Juni.",
+      "action": "Sajikan proporsi Juni dalam format jumlah responden sakit dibagi jumlah responden yang dinilai pada Juni, diikuti persentasenya. Jika jumlah responden berubah, jelaskan alasannya berdasarkan catatan tindak lanjut.",
+      "fact_ids": [
+        "F2",
+        "F4"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    }
+  ]
+}

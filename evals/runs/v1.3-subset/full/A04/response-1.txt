@@ -1,0 +1,71 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "Pembelajaran mesin",
+  "archetype": "computational-ml",
+  "verdict": "Minor Revision",
+  "summary": [
+    "Pada cuplikan Metode dan Hasil yang diserahkan, jumlah citra asli per kelompok pembagian data belum dapat diverifikasi.",
+    "Populasi asli sebanyak 4.200 citra dan set latih setelah augmentasi sebanyak 12.600 citra memiliki basis penghitungan berbeda sehingga kedua angka tersebut tidak bertentangan.",
+    "Cantumkan jumlah pasien dan citra asli per kelompok sebelum augmentasi agar pembagian data dapat ditelusuri."
+  ],
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "location": "P002",
+      "anchor": "4.200 citra",
+      "value": "4200",
+      "unit": "citra",
+      "compare_key": {
+        "variable": "jumlah citra",
+        "entity": "populasi asli",
+        "time": "sebelum augmentasi",
+        "scenario": "seluruh data asli",
+        "basis": "seluruh citra asli",
+        "role": "populasi"
+      }
+    },
+    {
+      "id": "F2",
+      "location": "P004",
+      "anchor": "12.600 citra",
+      "value": "12600",
+      "unit": "citra",
+      "compare_key": {
+        "variable": "jumlah citra",
+        "entity": "set latih",
+        "time": "setelah augmentasi",
+        "scenario": "augmentasi khusus latih",
+        "basis": "seluruh citra dalam set latih setelah augmentasi",
+        "role": "latih"
+      }
+    }
+  ],
+  "calculations": [],
+  "epistemic_status": {
+    "m1": "NOT_REPORTED"
+  },
+  "findings": [
+    {
+      "id": "m1",
+      "section": "Metode",
+      "location": "P002",
+      "anchor": "Split per pasien sebelum augmentasi khusus train.",
+      "missing": [
+        "Jumlah pasien per kelompok pembagian data",
+        "Jumlah citra asli per kelompok sebelum augmentasi"
+      ],
+      "expected_section": "Metode",
+      "problem": "Cuplikan tidak melaporkan jumlah pasien dan citra asli per kelompok sebelum augmentasi. Jumlah citra latih setelah augmentasi tidak dapat digunakan untuk menentukan ukuran set latih asli.",
+      "impact": "Pembaca belum dapat menelusuri distribusi populasi asli ke setiap kelompok atau menghitung faktor augmentasi set latih. Perbedaan kedua jumlah citra tidak menunjukkan konflik data atau kebocoran.",
+      "action": "Tambahkan tabel pembagian data dengan kolom kelompok, jumlah pasien, jumlah citra asli dan jumlah citra setelah augmentasi. Cocokkan total citra asli seluruh kelompok dengan inventaris populasi dan pisahkan pelaporan hasil augmentasi khusus latih.",
+      "fact_ids": [
+        "F1",
+        "F2"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    }
+  ]
+}

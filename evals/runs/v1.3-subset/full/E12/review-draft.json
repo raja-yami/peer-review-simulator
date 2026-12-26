@@ -1,0 +1,140 @@
+{
+  "mode": "coursework",
+  "stage": null,
+  "language": "id",
+  "domain": "Fisika eksperimental",
+  "archetype": "stem-experimental",
+  "verdict": "Minor Revision",
+  "summary": [
+    "Rancangan eksplorasi awal sesuai dengan batas tiga panjang yang disediakan modul, tetapi rencana analisis ketidakpastian perlu dilengkapi.",
+    "Pengukuran waktu 15 ayunan penuh dengan tiga ulangan pada setiap panjang memungkinkan estimasi periode rata-rata dan sebarannya.",
+    "Rancangan siap digunakan setelah prosedur pengukuran panjang efektif dan pengolahan ketidakpastian dicantumkan."
+  ],
+  "fact_ledger": [
+    {
+      "id": "L1",
+      "location": "P001",
+      "anchor": "0,30 m",
+      "value": "0.30",
+      "unit": "m",
+      "compare_key": {
+        "variable": "panjang efektif",
+        "entity": "bandul",
+        "time": null,
+        "scenario": "panjang pertama",
+        "basis": null,
+        "role": "variabel bebas"
+      }
+    },
+    {
+      "id": "L2",
+      "location": "P001",
+      "anchor": "0,50 m",
+      "value": "0.50",
+      "unit": "m",
+      "compare_key": {
+        "variable": "panjang efektif",
+        "entity": "bandul",
+        "time": null,
+        "scenario": "panjang kedua",
+        "basis": null,
+        "role": "variabel bebas"
+      }
+    },
+    {
+      "id": "L3",
+      "location": "P001",
+      "anchor": "0,70 m",
+      "value": "0.70",
+      "unit": "m",
+      "compare_key": {
+        "variable": "panjang efektif",
+        "entity": "bandul",
+        "time": null,
+        "scenario": "panjang ketiga",
+        "basis": null,
+        "role": "variabel bebas"
+      }
+    },
+    {
+      "id": "A",
+      "location": "P001",
+      "anchor": "5°",
+      "value": "5",
+      "unit": "°",
+      "compare_key": {
+        "variable": "simpangan awal",
+        "entity": "bandul",
+        "time": "awal setiap ulangan",
+        "scenario": "semua panjang",
+        "basis": null,
+        "role": "variabel kontrol"
+      }
+    },
+    {
+      "id": "N",
+      "location": "P001",
+      "anchor": "15 ayunan",
+      "value": "15",
+      "unit": "ayunan",
+      "compare_key": {
+        "variable": "jumlah ayunan penuh",
+        "entity": "bandul",
+        "time": null,
+        "scenario": "semua panjang",
+        "basis": "per ulangan",
+        "role": "pembagi waktu total"
+      }
+    }
+  ],
+  "calculations": [],
+  "epistemic_status": {
+    "m1": "NOT_REPORTED",
+    "m2": "NOT_REPORTED"
+  },
+  "findings": [
+    {
+      "id": "m1",
+      "section": "Metode dan rencana analisis",
+      "location": "P001",
+      "anchor": "Lakukan tiga ulangan. Setiap ulangan, bagi waktu 15 ayunan penuh dengan 15. Sajikan T² terhadap L.",
+      "missing": [
+        "resolusi alat ukur panjang dan waktu",
+        "rencana penghitungan rata-rata dan sebaran periode",
+        "rencana perambatan ketidakpastian periode ke T²"
+      ],
+      "expected_section": "Metode dan rencana analisis",
+      "problem": "Rencana pengolahan ketidakpastian dari resolusi alat dan variasi antarulangan belum dilaporkan.",
+      "impact": "Tanpa estimasi ketidakpastian, praktikan akan kesulitan menilai apakah perubahan periode antarpanjang cukup besar dibandingkan dengan variasi pengukuran.",
+      "action": "Catat resolusi alat ukur panjang dan waktu. Untuk setiap panjang, hitung periode tiap ulangan dengan T = t/15, lalu laporkan rata-rata dan simpangan bakunya. Gabungkan ketidakpastian rata-rata dengan kontribusi alat yang relevan, gunakan u(T²) ≈ 2T u(T), dan tampilkan batang galat pada grafik T² (s²) terhadap L (m). Pertahankan interpretasi sebagai eksplorasi awal pada tiga panjang sesuai modul.",
+      "fact_ids": [
+        "L1",
+        "L2",
+        "L3",
+        "N"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "m2",
+      "section": "Metode",
+      "location": "P001",
+      "anchor": "Panjang efektif 0,30 m, 0,50 m, dan 0,70 m.",
+      "missing": [
+        "titik awal dan titik akhir pengukuran panjang efektif"
+      ],
+      "expected_section": "Metode",
+      "problem": "Cara menentukan panjang efektif belum dilaporkan secara operasional.",
+      "impact": "Perbedaan titik acuan pengukuran dapat menghasilkan pergeseran sistematis pada nilai panjang yang digunakan dalam grafik.",
+      "action": "Nyatakan bahwa panjang efektif diukur dari titik tumpu hingga pusat massa beban bandul dan gunakan acuan yang sama pada setiap pengaturan panjang.",
+      "fact_ids": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    }
+  ]
+}

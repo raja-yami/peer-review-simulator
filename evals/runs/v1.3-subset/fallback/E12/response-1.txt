@@ -1,0 +1,19 @@
+## 1. Vonis Editorial
+**Vonis**: Minor Revision · **Mode**: coursework · **Domain**: Fisika eksperimental
+**Variable Ledger**: L = 0,30 m, 0,50 m, dan 0,70 m (Metode, panjang efektif untuk sumbu horizontal), θ₀ = 5° (Metode, simpangan awal setiap percobaan), n = 3 ulangan per panjang (Metode, dasar estimasi sebaran), N = 15 ayunan penuh per ulangan (Metode, dasar perhitungan T = t/15), T² (Metode, variabel sumbu vertikal).
+
+Rancangan sesuai dengan tujuan eksplorasi awal dan batas tiga panjang yang disediakan modul, tetapi rencana pengolahan ketidakpastian perlu dilengkapi. Tiga ulangan pada setiap panjang memungkinkan estimasi sebaran periode. Rancangan dapat diterima setelah prosedur penentuan panjang efektif dan penyajian ketidakpastian ditentukan secara eksplisit.
+
+## 2. Masalah Mayor (Blocker)
+Tidak ada blocker.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+Tidak ada klaim yang melampaui bukti.
+
+## 4. Masalah Minor
+- **m1. Metode** — "Lakukan tiga ulangan." · "Sajikan T² terhadap L." · [Absen di Draf] — rencana pengolahan ketidakpastian dan resolusi alat ukur; seharusnya di Metode → Tentukan resolusi alat ukur panjang dan waktu. Hitung rerata periode serta simpangan baku dari tiga ulangan pada setiap panjang. Sajikan grafik kuadrat rerata periode terhadap panjang dalam satuan s² dan m, disertai batang galat dengan definisi yang dicantumkan.
+- **m2. Metode** — "Panjang efektif 0,30 m, 0,50 m, dan 0,70 m." → Nyatakan bahwa panjang efektif diukur dari titik tumpu hingga pusat massa beban agar pemasangan bandul dapat diulang secara konsisten.
+
+## 5. Checklist Revisi
+- [ ] **m1** — Cantumkan resolusi alat, prosedur perhitungan rerata dan simpangan baku, serta penyajian ketidakpastian pada grafik T² terhadap L.
+- [ ] **m2** — Tetapkan titik awal dan akhir pengukuran panjang efektif bandul.

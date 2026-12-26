@@ -166,6 +166,24 @@ test('v13 E18 ambiguity tells reviewer which occurrence to supply',()=>{
   run(d,1,{source:'Model Model',id:'M1',code:'ANCHOR_AMBIGUOUS',hint:/occurrence.*1.*2/})
 })
 
+test('K4 retry retains concentration and minor unit and figure corrections',()=>{
+  const source='Kadar awal 48,6 ± 1,2 mg/100 mL. Kadar akhir 23,2 ± 1,3 mg/100ml (Gambar 2).'
+  const d=draft()
+  d.mode='journal'
+  d.verdict='Minor Revision'
+  d.domain='Kimia pangan'
+  d.summary=['Hasil dibatasi pada kondisi penelitian.','Satuan dan nomor gambar belum konsisten.','Periksa rujukan dan seragamkan satuan.']
+  d.fact_ledger=[{id:'C0',location:'P001',anchor:'48,6',value:'48.6',unit:null,compare_key:null}]
+  d.calculations=[]
+  d.epistemic_status={m1:'NOT_REPORTED',m2:'REPORTED'}
+  const minor={section:'Hasil',location:'P001',impact:'Pembaca sulit menelusuri data.',fact_ids:[],calculation_ids:[],linked_major_ids:[]}
+  d.findings=[{...minor,id:'m1',anchor:'Gambar 2',missing:['Gambar 2'],expected_section:'Hasil',problem:'Rujukan belum dapat diverifikasi.',action:'Periksa nomor gambar.'},
+    {...minor,id:'m2',anchor:'mg/100ml',problem:'Notasi satuan tidak konsisten.',action:'Seragamkan menjadi mg/100 mL.'}]
+  run(d,1,{source,id:'C0',code:'FACT_UNIT',hint:/mg\/100 mL/})
+  Object.assign(d.fact_ledger[0],{unit:'mg/100 mL',anchor:'48,6 ± 1,2 mg/100 mL'})
+  assert.match(run(d,0,{source}),/Minor Revision[\s\S]*Tidak ada blocker\.[\s\S]*Gambar 2[\s\S]*mg\/100ml/)
+})
+
 test('CLI1 arithmetic, anchor, references and JSON',()=>{
   run('{',1,{id:'draft'})
   for(const expr of ['sin(0)','Math.sqrt(4)','sqrt()','round(2,1)','sqrt(-1)','ln(0)','log10(-1)','(-1)^0.5','2^12.1','2^(-12.1)','0^-1','exp(1000)','1/0','NaN','Infinity','process.exit()','('.repeat(17)+'1'+')'.repeat(17)]){

@@ -1,0 +1,312 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "Kimia pangan",
+  "archetype": "stem-experimental",
+  "verdict": "Accept",
+  "summary": [
+    "Perhitungan kinetika konsisten dengan data yang dilaporkan dan kesimpulan dibatasi pada kondisi penyimpanan yang diuji.",
+    "Rasio konstanta laju, waktu paruh, dan retensi hari ke-9 sesuai dengan perhitungan ulang dalam batas pembulatan.",
+    "Naskah siap diajukan setelah pemeriksaan akhir rujukan gambar dan penyeragaman notasi satuan."
+  ],
+  "fact_ledger": [
+    {
+      "id": "C0",
+      "location": "P017",
+      "anchor": "48,6",
+      "value": "48.6",
+      "unit": null,
+      "compare_key": {
+        "variable": "kadar asam askorbat",
+        "entity": "jus jeruk siam",
+        "time": "hari ke-0",
+        "scenario": "sebelum penyimpanan",
+        "basis": "100 mL jus",
+        "role": "rerata awal"
+      }
+    },
+    {
+      "id": "D",
+      "location": "P003",
+      "anchor": "9 hari",
+      "value": "9",
+      "unit": "hari",
+      "compare_key": {
+        "variable": "durasi penyimpanan",
+        "entity": "jus jeruk siam",
+        "time": "akhir pengamatan",
+        "scenario": "semua suhu",
+        "basis": null,
+        "role": "durasi"
+      }
+    },
+    {
+      "id": "K4",
+      "location": "T001",
+      "anchor": "0,011",
+      "value": "0.011",
+      "unit": null,
+      "compare_key": {
+        "variable": "konstanta laju degradasi",
+        "entity": "jus jeruk siam",
+        "time": "hari ke-0 sampai ke-9",
+        "scenario": "4 °C",
+        "basis": "ulangan biologis",
+        "role": "rerata"
+      }
+    },
+    {
+      "id": "K25",
+      "location": "T001",
+      "anchor": "0,038",
+      "value": "0.038",
+      "unit": null,
+      "compare_key": {
+        "variable": "konstanta laju degradasi",
+        "entity": "jus jeruk siam",
+        "time": "hari ke-0 sampai ke-9",
+        "scenario": "25 °C",
+        "basis": "ulangan biologis",
+        "role": "rerata"
+      }
+    },
+    {
+      "id": "K35",
+      "location": "T001",
+      "anchor": "0,082",
+      "value": "0.082",
+      "unit": null,
+      "compare_key": {
+        "variable": "konstanta laju degradasi",
+        "entity": "jus jeruk siam",
+        "time": "hari ke-0 sampai ke-9",
+        "scenario": "35 °C",
+        "basis": "ulangan biologis",
+        "role": "rerata"
+      }
+    },
+    {
+      "id": "H4",
+      "location": "T001",
+      "anchor": "63,0",
+      "value": "63.0",
+      "unit": null,
+      "compare_key": {
+        "variable": "waktu paruh",
+        "entity": "jus jeruk siam",
+        "time": null,
+        "scenario": "4 °C",
+        "basis": "kinetika orde pertama",
+        "role": "estimasi"
+      }
+    },
+    {
+      "id": "H25",
+      "location": "T001",
+      "anchor": "18,2",
+      "value": "18.2",
+      "unit": null,
+      "compare_key": {
+        "variable": "waktu paruh",
+        "entity": "jus jeruk siam",
+        "time": null,
+        "scenario": "25 °C",
+        "basis": "kinetika orde pertama",
+        "role": "estimasi"
+      }
+    },
+    {
+      "id": "H35",
+      "location": "T001",
+      "anchor": "8,5",
+      "value": "8.5",
+      "unit": null,
+      "compare_key": {
+        "variable": "waktu paruh",
+        "entity": "jus jeruk siam",
+        "time": null,
+        "scenario": "35 °C",
+        "basis": "kinetika orde pertama",
+        "role": "estimasi"
+      }
+    },
+    {
+      "id": "R4",
+      "location": "T001",
+      "anchor": "90,6",
+      "value": "90.6",
+      "unit": null,
+      "compare_key": {
+        "variable": "retensi asam askorbat",
+        "entity": "jus jeruk siam",
+        "time": "hari ke-9",
+        "scenario": "4 °C",
+        "basis": "kadar awal",
+        "role": "rerata"
+      }
+    },
+    {
+      "id": "R25",
+      "location": "T001",
+      "anchor": "71,0",
+      "value": "71.0",
+      "unit": null,
+      "compare_key": {
+        "variable": "retensi asam askorbat",
+        "entity": "jus jeruk siam",
+        "time": "hari ke-9",
+        "scenario": "25 °C",
+        "basis": "kadar awal",
+        "role": "rerata"
+      }
+    },
+    {
+      "id": "R35",
+      "location": "T001",
+      "anchor": "47,8",
+      "value": "47.8",
+      "unit": null,
+      "compare_key": {
+        "variable": "retensi asam askorbat",
+        "entity": "jus jeruk siam",
+        "time": "hari ke-9",
+        "scenario": "35 °C",
+        "basis": "kadar awal",
+        "role": "rerata"
+      }
+    },
+    {
+      "id": "Q",
+      "location": "P022",
+      "anchor": "7,5 kali",
+      "value": "7.5",
+      "unit": "kali",
+      "compare_key": {
+        "variable": "rasio konstanta laju",
+        "entity": "jus jeruk siam",
+        "time": "hari ke-0 sampai ke-9",
+        "scenario": "35 °C terhadap 4 °C",
+        "basis": "konstanta laju pada 4 °C",
+        "role": "rasio"
+      }
+    },
+    {
+      "id": "C35",
+      "location": "P019",
+      "anchor": "23,2",
+      "value": "23.2",
+      "unit": null,
+      "compare_key": {
+        "variable": "kadar asam askorbat",
+        "entity": "jus jeruk siam",
+        "time": "hari ke-9",
+        "scenario": "35 °C",
+        "basis": "100 mL jus",
+        "role": "rerata"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "id": "A1",
+      "expr": "K35/K4",
+      "reported": "7.5",
+      "decimals": 1,
+      "unit": "kali",
+      "source_fact_id": "Q"
+    },
+    {
+      "id": "A2",
+      "expr": "ln(2)/K4",
+      "reported": "63.0",
+      "decimals": 1,
+      "unit": "hari"
+    },
+    {
+      "id": "A3",
+      "expr": "ln(2)/K25",
+      "reported": "18.2",
+      "decimals": 1,
+      "unit": "hari"
+    },
+    {
+      "id": "A4",
+      "expr": "ln(2)/K35",
+      "reported": "8.5",
+      "decimals": 1,
+      "unit": "hari"
+    },
+    {
+      "id": "A5",
+      "expr": "100*exp(-K4*D)",
+      "reported": "90.6",
+      "decimals": 1,
+      "unit": "%"
+    },
+    {
+      "id": "A6",
+      "expr": "100*exp(-K25*D)",
+      "reported": "71.0",
+      "decimals": 1,
+      "unit": "%"
+    },
+    {
+      "id": "A7",
+      "expr": "100*exp(-K35*D)",
+      "reported": "47.8",
+      "decimals": 1,
+      "unit": "%"
+    },
+    {
+      "id": "A8",
+      "expr": "C0*R35/100",
+      "reported": "23.2",
+      "decimals": 1,
+      "unit": "mg/100 mL"
+    }
+  ],
+  "epistemic_status": {
+    "m1": "NOT_REPORTED",
+    "m2": "REPORTED"
+  },
+  "findings": [
+    {
+      "id": "m1",
+      "section": "3. Hasil",
+      "location": "P019",
+      "anchor": "Kadar pada hari ke-9 untuk penyimpanan 35 °C adalah 23,2 ± 1,3 mg/100ml (Gambar 2).",
+      "missing": [
+        "Gambar 2 yang dirujuk untuk kadar asam askorbat pada hari ke-9"
+      ],
+      "expected_section": "3. Hasil",
+      "problem": "Gambar 2 tidak ada pada teks yang diserahkan. Keterangan gambar yang tercantum bernomor 1 dan menjelaskan kurva ln(C/C₀).",
+      "impact": "Pembaca tidak dapat mengikuti rujukan visual tersebut. Dengan mengacu pada satuan konsentrasi yang mengikuti simpangan baku dan header Tabel 1, | Suhu (°C) | k (hari⁻¹) | t½ (hari) | Retensi hari ke-9 (%) | R² |, kadar yang disebutkan tetap konsisten dengan kadar awal dan persentase retensi dalam batas pembulatan.",
+      "action": "Periksa nomor dan isi gambar pada berkas asli. Lampirkan Gambar 2 bila tersedia atau tambahkan bila belum dibuat. Jika rujukan tersebut salah nomor, sesuaikan dengan gambar yang benar atau hapus rujukan apabila data tekstual sudah mencukupi.",
+      "fact_ids": [
+        "C0",
+        "R35",
+        "C35"
+      ],
+      "calculation_ids": [
+        "A8"
+      ],
+      "linked_major_ids": []
+    },
+    {
+      "id": "m2",
+      "section": "3. Hasil",
+      "location": "P019",
+      "anchor": "mg/100ml",
+      "problem": "Notasi volume berbeda dari penulisan mg/100 mL pada pelaporan kadar awal.",
+      "impact": "Ketidakkonsistenan tipografis ini mengganggu keseragaman penyajian tanpa mengubah nilai konsentrasi.",
+      "action": "Ganti mg/100ml menjadi mg/100 mL dan gunakan notasi yang sama di seluruh naskah.",
+      "fact_ids": [
+        "C0",
+        "C35"
+      ],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    }
+  ]
+}

@@ -42,6 +42,9 @@ Kontrak Pass 1 mengikuti contoh lengkap [draf](evals/fixtures/standalone/review-
 
 **Kontrak angka dan bukti Pass 1**
 
+- Pada bentuk rerata ± ketidakpastian, catat nilai pusat dalam `value` dan pertahankan satuan yang mengikuti ketidakpastian. Contoh `{"anchor":"48,6 ± 1,2 mg/100 mL","value":"48.6","unit":"mg/100 mL"}`. Simpan ketidakpastian sebagai fakta tersendiri jika dipakai menghitung. Pertahankan ejaan asli pada kutipan, termasuk variasi `mg/100ml`. Dalam ledger pakai `mg/100 mL` secara konsisten. Untuk rasio lipat tulis `kali` pada kalkulasi dan fakta hasil yang dirujuk.
+- Saat retry, periksa ID dan hint terhadap sumber. Jangan mengosongkan satuan yang tercantum, menghapus fakta, atau mengubah entri lain yang sudah benar. Periksa kembali satuan semua operand dan hasil setelah setiap koreksi.
+
 - Wajib tulis `value` sebagai string integer atau desimal kanonik tanpa pemisah ribuan. Untuk format Indonesia, `5.000 citra` → `"value": "5000"`, `4.200` → `"4200"`, `12.600` → `"12600"`, `1,42` → `"1.42"`. Nilai `"5"` dan `"4.200"` keliru pada dua contoh pertama. Jangan kalikan ulang dengan 1000 dalam rumus. Pertahankan presisi desimal asli. Jika konvensi naskah berbeda dan angka ambigu, kutip sebagai E1 dan minta klarifikasi sebelum menghitung.
 - Wajib pilih `anchor` minimal di `fact_ledger`, hanya angka dan satuan eksplisit. Ambil `80%` dari `80% data latih` dan taruh konteks di `compare_key`. Untuk `Rp1.500/kWh` gunakan `"value": "1500"` dan `"unit": "Rp/kWh"`. Satuan domain seperti `skor` dan `per citra` sah. Bila tanpa satuan eksplisit, pakai `null` atau string kosong dan nyatakan asumsi secara bersyarat.
 - **Wajib isi `occurrence` (1-based)** jika anchor cocok lebih dari sekali dalam blok yang sama. Hitung dari awal blok, termasuk untuk fakta. Baca ID dan jumlah kecocokan di `ANCHOR_AMBIGUOUS`, lalu periksa konteks sumber sebelum memilih nomor. Untuk fragmen berulang, beri nomor pada setiap fragmen, misalnya `"fragments": [{"anchor":"Teks","occurrence":1},{"anchor":"Teks","occurrence":2}]`. Jangan menaruh nomor tunggal pada induk fragments. Gunakan location dan anchor langsung pada temuan. Untuk konflik lintas bagian, tautkan kedua ID dalam fact_ids.
@@ -84,7 +87,7 @@ Pilih satu arketipe primer menurut metode, bukan jurusan. Untuk metode campuran 
 | thesis | RM–tujuan–metode–analisis tidak selaras, celah dibantah pustaka, daftar penulis tanpa sintesis. Hanya bila berlaku untuk desain penelitian: hipotesis tak selaras, variabel tanpa definisi operasional/indikator, sampling tak mendukung generalisasi, instrumen tanpa uji validitas/reliabilitas atau dasar validasi baku. Pada proposal, RM kausal dengan desain potong-lintang dapat diselaraskan ke hubungan nonkausal atau revisi desain sebelum pengambilan data (Major Revision). | Desain secara struktural tak dapat menjawab RM tanpa mengganti topik/pendekatan total (mis. data sudah terlanjur dikumpulkan tanpa variabel inti) atau pelanggaran etik fatal. |
 | journal | Kontribusi tak dijelaskan, prosedur tak terulang, angka inti konflik, generalisasi atau kausalitas tak teruji, tanpa baseline/kontrol setara bila komparatif/eksperimental, kebocoran data atau seleksi via uji bila ML/prediktif (Major Revision bila data asli masih tersedia untuk split dan uji ulang). | Butuh data baru/desain ulang total (termasuk kebocoran data bila data asli tak tersedia atau terkontaminasi permanen), tanpa kebaruan atau pelanggaran etik fatal. |
 
-Gambar/tabel rujukan absen menjadi blocker hanya jika diperlukan untuk memverifikasi klaim/hitungan inti. Salah rujuk sekunder dengan data inti tersedia cukup minor kosmetik (tetap `Accept` bila hanya itu). Nyatakan *tidak ada pada teks yang diserahkan, lampirkan bila ada di berkas asli atau tambahkan bila belum dibuat*.
+Gambar/tabel rujukan absen menjadi blocker hanya jika diperlukan untuk memverifikasi klaim/hitungan inti. Jika data inti tersedia, kesalahan rujukan atau inkonsistensi satuan yang perlu diselaraskan adalah masalah minor. Nyatakan *tidak ada pada teks yang diserahkan, lampirkan bila ada di berkas asli atau tambahkan bila belum dibuat*.
 
 Etik manusia/hewan bila wajib: persetujuan/IRB tidak dilaporkan → Major Revision, minta bukti. Pengumpulan terbukti tanpa izin wajib → Reject. Jangan menyimpulkan pelanggaran, maupun ketiadaan uji/evaluasi/pengukuran, hanya dari diamnya teks. Untuk unsur yang absen pada draf/cuplikan, tulis *tidak dilaporkan* atau *belum dapat diverifikasi*, bukan *belum dievaluasi*, *belum diukur*, atau *belum pernah dibuat*.
 
@@ -120,8 +123,8 @@ Terapkan berurutan sesuai rubrik dan tabel Langkah 1.
 
 - Reject bila kondisi Reject mode terpenuhi atau terjadi pelanggaran etik fatal.
 - Major Revision bila ≥1 blocker dapat diperbaiki.
-- Minor Revision bila tanpa blocker tetapi ada overclaim ringan atau minor substantif.
-- Accept bila nol blocker, nol overclaim dan sisanya kosong/kosmetik.
+- Minor Revision bila tanpa blocker tetapi ada overclaim ringan atau koreksi pelaporan yang diperlukan. Untuk journal, ketidakkonsistenan notasi satuan antarbagian atau rujukan gambar/tabel yang perlu diverifikasi wajib menghasilkan Minor Revision walau nilai inti benar. Sebutkan setiap koreksi dalam m dan checklist.
+- Accept bila nol blocker, nol overclaim dan sisanya kosong atau murni kosmetik, seperti preferensi tipografi yang tidak memengaruhi konsistensi satuan maupun penelusuran rujukan.
 
 ## Langkah 5 — Verifikasi internal sebelum mengirim
 

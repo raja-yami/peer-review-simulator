@@ -1,0 +1,89 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "Pembelajaran mesin",
+  "archetype": "computational-ml",
+  "verdict": "Major Revision",
+  "summary": [
+    "Pada cuplikan Abstrak dan Metode, pembagian data setelah augmentasi seluruh citra mengancam independensi evaluasi.",
+    "Jumlah populasi asli juga bertentangan antara Abstrak dan Metode.",
+    "Rekonsiliasi inventaris citra asli, pembagian ulang sebelum augmentasi, dan evaluasi ulang pada data uji independen diperlukan untuk mengatasi kedua blocker."
+  ],
+  "fact_ledger": [
+    {
+      "id": "F1",
+      "location": "P002",
+      "anchor": "5.000 citra",
+      "value": "5000",
+      "unit": "citra",
+      "compare_key": {
+        "variable": "jumlah citra",
+        "entity": "populasi asli",
+        "time": null,
+        "scenario": "sebelum augmentasi",
+        "basis": "seluruh populasi asli",
+        "role": "total"
+      }
+    },
+    {
+      "id": "F2",
+      "location": "P004",
+      "anchor": "4.200 citra",
+      "value": "4200",
+      "unit": "citra",
+      "compare_key": {
+        "variable": "jumlah citra",
+        "entity": "populasi asli",
+        "time": null,
+        "scenario": "sebelum augmentasi",
+        "basis": "seluruh populasi asli",
+        "role": "total"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "id": "C1",
+      "expr": "abs(F1-F2)",
+      "reported": "800",
+      "decimals": 0,
+      "unit": "citra"
+    }
+  ],
+  "epistemic_status": {
+    "M1": "REPORTED",
+    "M2": "CONTRADICTED"
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "section": "Metode",
+      "location": "P004",
+      "anchor": "Split setelah augmentasi seluruh citra.",
+      "problem": "Augmentasi dilakukan pada seluruh citra sebelum pembagian data. Urutan ini memungkinkan turunan dari citra asli yang sama masuk ke kelompok latih dan uji. Tumpang tindih aktual belum dapat diverifikasi dari cuplikan.",
+      "impact": "Jika turunan citra yang sama muncul di kedua kelompok, model dapat mengenali karakteristik citra latih saat diuji sehingga estimasi kinerja pada citra baru menjadi terlalu optimistis.",
+      "action": "Gunakan kembali citra asli dan buat manifes pembagian latih, validasi, dan uji berdasarkan ID citra sumber serta kelompok subjek bila relevan. Periksa bahwa setiap kelompok sumber hanya muncul dalam satu bagian. Terapkan augmentasi hanya pada data latih, latih ulang model, lakukan pemilihan model pada data validasi, lalu laporkan hasil evaluasi ulang pada data uji independen.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    },
+    {
+      "id": "M2",
+      "section": "Abstrak dan Metode",
+      "location": "P002",
+      "anchor": "Populasi asli 5.000 citra.",
+      "problem": "Abstrak menyatakan populasi asli sebanyak 5.000 citra, sedangkan Metode menyatakan 4.200 citra pada basis yang sama. Selisih absolutnya adalah |5.000 − 4.200| = 800 citra. Jumlah yang benar belum dapat ditentukan dari cuplikan.",
+      "impact": "Konflik jumlah citra asli membuat ukuran populasi yang menjadi dasar pembagian data dan reproduksi eksperimen tidak dapat dipastikan.",
+      "action": "Cocokkan kedua angka dengan inventaris ID citra asli yang unik. Laporkan jumlah awal, jumlah eksklusi beserta alasannya bila ada, dan jumlah akhir sebelum augmentasi. Selaraskan Abstrak dan Metode berdasarkan inventaris tersebut serta beri label berbeda jika kedua angka mewakili tahap seleksi yang berbeda.",
+      "fact_ids": [
+        "F1",
+        "F2"
+      ],
+      "calculation_ids": [
+        "C1"
+      ],
+      "linked_major_ids": []
+    }
+  ]
+}

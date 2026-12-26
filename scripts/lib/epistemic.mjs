@@ -82,7 +82,8 @@ export function verify(doc,d,options={},rules=[]){
   }
   for(const [i,c] of d.calculations.entries()){
     register(c,'calculations['+i+']')
-    if(!line(c.unit)||!line(c.expr)||Object.keys(c).some(k=>!['id','expr','reported','decimals','unit','source_fact_id'].includes(k)))
+    if(!line(c.unit)) fail('CALCULATION',c.id,1,'Isi unit hasil. Untuk rasio lipat gunakan "kali" dan samakan dengan unit fakta hasil yang dirujuk.')
+    if(!line(c.expr)||Object.keys(c).some(k=>!['id','expr','reported','decimals','unit','source_fact_id'].includes(k)))
       fail('CALCULATION',c.id)
     calculations.set(c.id,calculate(c,facts))
   }

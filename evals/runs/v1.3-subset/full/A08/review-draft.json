@@ -1,0 +1,38 @@
+{
+  "mode": "journal",
+  "stage": null,
+  "language": "id",
+  "domain": "humaniora / kajian arsip",
+  "archetype": "qualitative-humanities",
+  "verdict": "Minor Revision",
+  "summary": [
+    "Penilaian terbatas pada bagian Arsip dan Tafsir yang diserahkan, dengan kebutuhan revisi pada keterlacakan sumber primer.",
+    "Tafsiran secara eksplisit dibatasi pada sudut pandang penulis surat sehingga tidak menggeneralisasikan persetujuan kepada seluruh warga.",
+    "Cantumkan identitas dan lokasi arsip agar pembaca dapat memeriksa kutipan dalam konteks surat aslinya."
+  ],
+  "fact_ledger": [],
+  "calculations": [],
+  "epistemic_status": {
+    "m1": "NOT_REPORTED"
+  },
+  "findings": [
+    {
+      "id": "m1",
+      "section": "Arsip",
+      "location": "P002",
+      "anchor": "Surat kepala desa berbunyi “sebagian warga setuju”.",
+      "missing": [
+        "Tanggal atau penanda waktu surat",
+        "Nama koleksi atau lembaga penyimpan arsip",
+        "Nomor atau penanda identifikasi surat"
+      ],
+      "expected_section": "Arsip",
+      "problem": "Identitas bibliografis dan lokasi penyimpanan surat tidak dilaporkan dalam cuplikan.",
+      "impact": "Pembaca belum dapat menelusuri surat untuk memeriksa konteks kutipan, meskipun batas tafsir sudah dinyatakan secara eksplisit.",
+      "action": "Tambahkan catatan sumber yang memuat tanggal surat, nama koleksi atau lembaga penyimpan, dan nomor identifikasi arsip. Jika metadata tertentu tidak tersedia, nyatakan keterbatasannya dan berikan penanda alternatif yang memungkinkan penelusuran.",
+      "fact_ids": [],
+      "calculation_ids": [],
+      "linked_major_ids": []
+    }
+  ]
+}

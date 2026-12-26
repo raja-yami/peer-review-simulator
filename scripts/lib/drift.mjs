@@ -27,9 +27,23 @@ function canonical(token,id){
   return signed.replace(',','.').replace(/^(-?)0+(?=\d)/,'$1')
 }
 
+// The unit may follow the uncertainty even when the anchor ends at the mean.
+// Preserve the denominator and SI prefixes. Only spacing and litre notation vary.
+function concentration(text){
+  const m=/^[ \t]*(?:±[ \t]*\d+(?:[.,]\d+)?[ \t]*)?((?:µ|μ|m|k)?g)[ \t]*\/[ \t]*(\d+(?:[.,]\d+)?)?[ \t]*([mµμ]?)[lL](?=$|[\s.,;:|)])/u.exec(text)
+  return m && m[1]+'/'+(m[2]?m[2]+' ':'')+m[3]+'L'
+}
+
 function checkUnit(id,unit,suffix,after){
   if(unit!=null && (typeof unit!=='string'||/[\r\n]/.test(unit))) fail('FACT_UNIT',id)
   const declared=unit?.trim()??''
+  const measured=concentration(suffix+after)
+  if(measured){
+    if(declared.replace(/\s+/g,'').replace(/l$/,'L')!==measured.replaceAll(' ','') ||
+       (suffix && concentration(suffix)!==measured))
+      fail('FACT_UNIT',id,1,'Pertahankan unit '+measured+' dari sumber, termasuk bila satuan mengikuti ±.')
+    return
+  }
   if(suffix.startsWith('%') && declared!=='%')
     fail('FACT_UNIT',id,1,'Gunakan unit %. Simpan keterangan setelah persen sebagai konteks.')
   if(!suffix){
@@ -49,7 +63,8 @@ export function readFact(doc,f){
   // An exact substring can still start inside a different number.
   const offset=bytes.byteOffset-doc.buffer.byteOffset
   const before=doc.buffer.toString('utf8',Math.max(0,offset-6),offset)
-  const after=doc.buffer.toString('utf8',offset+bytes.length,offset+bytes.length+64)
+  const after=doc.buffer.toString('utf8',offset+bytes.length,
+    Math.min(doc.byId.get(f.location).end,offset+bytes.length+64))
   if(/^[0-9]/.test(bytes.toString()) && /(?:\d[.,]?|[−+-])$/.test(before) ||
      /\d$/.test(bytes.toString()) && /^[.,]?\d/.test(after)) fail('FACT_BOUNDARY',id)
   const raw=bytes.toString().trim()

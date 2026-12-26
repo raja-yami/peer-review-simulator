@@ -10,6 +10,20 @@ const fixture = name => readFileSync(new URL('fixtures/standalone/'+name,import.
 const doc = (s,fmt='txt') => buildBlocks(Buffer.from(s),fmt)
 const get = (d,anchor,occurrence,location='P001') => quote(d,{id:'M1',location,anchor,occurrence})[0]
 const expr = s => evaluate(s,new Map([['x',9]]),'A1')
+test('K4 concentration after uncertainty stays attached to the mean',()=>{
+  for(const [source,value] of [['48,6 ± 1,2 mg/100 mL','48.6'],['23,2 ± 1,3 mg/100ml','23.2']]){
+    for(const anchor of [source,source.split(' ')[0]]){
+      const f={id:'C0',location:'P001',anchor,value,unit:'mg/100 mL'}
+      const result=readFact(doc(source+'.'),f)
+      assert.equal(result.unit,'mg/100 mL')
+      assert.equal(result.bytes.toString(),anchor)
+      assert.equal(result.radius,0.05)
+      for(const unit of [null,'','mg/L','mg/10 mL','g/100 mL','mg/100 mL kg']){
+        assert.throws(()=>readFact(doc(source),{...f,unit}),{code:'FACT_UNIT',id:'C0'})
+      }
+    }
+  }
+})
 test('A03/A04 grouped counts reject the archived decimal interpretations',()=>{
   for(const [anchor,wrong,expected] of [['5.000 citra','5','5000'],['4.200 citra','4.2','4200'],
     ['4.200 citra','4.200','4200'],['12.600 citra','12.600','12600']]){

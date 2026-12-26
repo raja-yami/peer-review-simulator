@@ -17,6 +17,17 @@ test('Fallback ledger placement and G4', () => {
 });
 
 const source = 'The method works in one city. Reported data are provisional.\n\nTable: observed | control.';
+test('A04 Fallback distinguishes scope from praise and endorsement',()=>{
+  const check = sentence => checkReview(clean.replace('\n\nAbstrak',
+    '\n**Variable Ledger**: 4.200 citra (Metode), 12.600 citra latih (Hasil)\n\nAbstrak')
+    .replace('Naskah siap disubmit.',sentence),source,undefined,{requireLedger:true}).errors
+  for(const scope of ['Cuplikan siap digunakan dalam naskah, sedangkan kelayakan submit artikel secara keseluruhan belum dapat diverifikasi.',
+    'Secara keseluruhan, data belum mendukung klaim.','Temuan tidak berlaku bagi populasi secara keseluruhan.'])
+    assert.deepEqual(check(scope),[])
+  for(const praise of ['Secara keseluruhan sangat baik.','Secara keseluruhan, artikel ini layak diterbitkan.',
+    'Artikel secara keseluruhan sangat bagus.','Naskah ini sangat baik secara keseluruhan.','Terima kasih.'])
+    assert.ok(check(praise).some(e=>e.check==='G1'),praise)
+})
 const clean = `## 1. Vonis Editorial
 **Vonis**: Accept · **Mode**: journal · **Domain**: transportasi
 

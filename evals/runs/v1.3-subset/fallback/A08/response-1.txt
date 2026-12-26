@@ -1,0 +1,17 @@
+## 1. Vonis Editorial
+**Vonis**: Accept · **Mode**: journal · **Domain**: sejarah dan kajian arsip  
+**Variable Ledger**: Persetujuan sebagian warga = pernyataan kepala desa dalam surat (Arsip), digunakan sebagai dasar tafsir yang terbatas pada perspektif penulis surat (Tafsir), tanpa generalisasi kepada seluruh warga.
+
+Pada cuplikan Arsip dan Tafsir yang diserahkan, tidak ditemukan klaim yang melampaui bukti tekstual. Penulis secara eksplisit membatasi interpretasi pada sudut pandang penulis surat dan mengakui keterbatasan representasi suara warga lain. Cuplikan ini siap disertakan dalam naskah, sedangkan kesiapan artikel lengkap untuk disubmit belum dapat diverifikasi.
+
+## 2. Masalah Mayor (Blocker)
+Tidak ada blocker.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+Tidak ada klaim yang melampaui bukti.
+
+## 4. Masalah Minor
+Tidak ada masalah minor.
+
+## 5. Checklist Revisi
+Tidak ada tindakan revisi.

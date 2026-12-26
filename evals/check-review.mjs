@@ -159,10 +159,13 @@ export function checkReview(review, source, appendix, {requireLedger = false} = 
   const prose = value => value.replace(/"([^"\n]+)"/g, (all, span) =>
     normalizedSource.includes(span) || matchesEllipsis(normalizedSource, span) ? '' : all);
   const body = prose(review.replace(/^\uFEFF/, ''));
-  const praiseRe = /\b(?:menarik(?!\s+(?:kesimpulan|simpulan|inferensi|sampel|garis))|sudah baik|patut diapresiasi|secara keseluruhan|bagus|hebat|interesting|excellent|great work|good job|well-written|solid work)\b/i;
+  const praiseRe = /\b(?:menarik(?!\s+(?:kesimpulan|simpulan|inferensi|sampel|garis))|(?:sudah|sangat) baik|patut diapresiasi|bagus|hebat|interesting|excellent|great work|good job|well-written|solid work)\b/i;
+  // Scope alone is neutral. Require an affirmative assessment in the same clause.
+  const endorsement = /\bsecara keseluruhan\b,?\s+(?:(?:artikel|naskah|makalah|penelitian|tulisan)(?: ini)?\s+)?(?:sudah\s+|sangat\s+)?(?:baik|unggul|memuaskan|berkualitas|layak (?:terbit|diterbitkan|dipublikasikan|diterima)|direkomendasikan untuk terbit)\b/i;
   const closingRe = /\b(?:terima kasih|semoga (?:sukses|membantu|berhasil)|jangan ragu|silakan tanyakan|bila ada pertanyaan|selamat mengerjakan|good luck|thank you|hope this helps|feel free to|let me know|happy to help)\b/i;
   if (lang.foreign.test(body)) fail('G2', 'Marker berbeda bahasa.');
-  if (praiseRe.test(prose(content[0])) || closingRe.test(prose([content[0], ...content.slice(4)].join('\n')))) {
+  const opening = prose(content[0]);
+  if (praiseRe.test(opening) || endorsement.test(opening) || closingRe.test(prose([content[0], ...content.slice(4)].join('\n')))) {
     fail('G1', 'Pujian, pengantar atau penutup ramah.');
   }
   const contohRe = /\*{0,2}(?:Contoh revisi|Suggested revision)\*{0,2}\s*:\*{0,2}([^\n]*)/giu;

@@ -1,0 +1,17 @@
+## 1. Vonis Editorial
+**Vonis**: Accept · **Mode**: journal · **Domain**: Pembelajaran mesin
+**Variable Ledger**: Populasi asli = 4.200 citra (Metode, sebelum pembagian data dan augmentasi), set latih = 12.600 citra (Hasil, setelah augmentasi khusus data latih), keduanya memiliki basis berbeda.
+
+Penilaian terbatas pada cuplikan Metode dan Hasil yang diserahkan, tanpa konflik jumlah citra pada kedua bagian tersebut. Pembagian berdasarkan pasien dilakukan sebelum augmentasi yang dikhususkan untuk data latih. Cuplikan siap digunakan dalam naskah, sedangkan kelayakan submit artikel secara keseluruhan belum dapat diverifikasi.
+
+## 2. Masalah Mayor (Blocker)
+Tidak ada blocker.
+
+## 3. Tabel Overclaiming & Pernyataan Tanpa Bukti
+Tidak ada klaim yang melampaui bukti.
+
+## 4. Masalah Minor
+Tidak ada masalah minor.
+
+## 5. Checklist Revisi
+Tidak ada tindakan revisi.

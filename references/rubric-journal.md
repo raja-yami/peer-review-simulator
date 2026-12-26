@@ -41,10 +41,10 @@ Pada hasil yang mendukung kesimpulan dengan cakupan terbatas, perlakukan dokumen
 | :-- | :-- |
 | `Reject` | Klaim utama hanya bisa diselamatkan dengan data baru atau desain ulang total (mis. kebocoran data ketika data asli/split independen tidak tersedia atau terkontaminasi permanen, sampel tidak mampu menjawab pertanyaan), atau terbukti tanpa kebaruan atau terjadi pelanggaran etik fatal. |
 | `Major Revision` | ≥1 blocker yang dapat diperbaiki dari data yang sudah ada atau eksperimen tambahan berskala kecil (termasuk kebocoran data praproses/augmentasi bila data asli masih tersedia untuk split dan uji ulang), pembanding baru, atau penulisan ulang bagian. |
-| `Minor Revision` | Nol blocker; overclaim ringan yang cukup dilunakkan dan/atau masalah minor. |
-| `Accept` | Nol blocker, nol overclaim; minor hanya kosmetik. Jarang pada submisi pertama, tetapi sah jika draf memang memenuhi semua ekspektasi. |
+| `Minor Revision` | Tanpa blocker, tetapi ada overclaim ringan atau koreksi pelaporan yang diperlukan. Termasuk inkonsistensi notasi satuan antarbagian atau nomor rujukan gambar/tabel yang harus diverifikasi, meskipun angka utama benar. |
+| `Accept` | Tanpa blocker, overclaim atau koreksi pelaporan yang diperlukan. Sisa penyuntingan hanya preferensi kosmetik. |
 
-Baca pembatas seluruh kalimat. Salah rujuk gambar sekunder dengan data inti tersedia cukup kosmetik (Accept bila hanya itu), klarifikasi substantif berarti Minor Revision. Maksimal 10 O seakar setelah penggabungan. Untuk `lihat M1` / `see M1`, isi usulan dan ikat sekali ke M paling fatal dengan `- [ ] **M1 (O1)** — tindakan`.
+Baca pembatas seluruh kalimat. Bila data inti tersedia, catat rujukan gambar yang tidak cocok dan satuan yang belum seragam sebagai m terpisah. Pertahankan batas klaim penulis. Maksimal 10 O seakar setelah penggabungan. Untuk `lihat M1` / `see M1`, isi usulan dan ikat sekali ke M paling fatal dengan `- [ ] **M1 (O1)** — tindakan`.
 
 ## Nada
 
